@@ -1,0 +1,4718 @@
+[
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1",
+    "name_cn": "安妮",
+    "name_en": "Annie",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "黑暗之女 · 法师 / 辅助。基础技能关键词：冷却时间、召唤、护盾、晕眩、法力值、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 嗜火 — 晕眩",
+      "Q · 碎裂之火 — 魔法伤害、冷却时间、法力值",
+      "W · 焚烧 — 锥形范围伤害",
+      "E · 熔岩护盾 — 护盾、移动速度",
+      "R · 提伯斯之怒 — 召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "提伯斯"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "10",
+    "name_cn": "凯尔",
+    "name_en": "Kayle",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "正义天使 · 射手 / 法师。基础技能关键词：传送、免疫、减速、召唤、攻击距离、攻击速度、治疗、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 登神长阶 — 攻击速度、移动速度、攻击距离",
+      "Q · 耀焰冲击 — 减速、传送、召唤",
+      "W · 星界恩典 — 治疗、移动速度",
+      "E · 星火符刃 — 额外伤害",
+      "R · 圣裁之刻 — 免疫"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "101",
+    "name_cn": "泽拉斯",
+    "name_en": "Xerath",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "远古巫灵 · 法师 / 辅助。基础技能关键词：冷却时间、减速、晕眩、普通攻击、法力值、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 法力澎湃 — 普通攻击、冷却时间、法力值",
+      "Q · 奥能脉冲 — 魔法伤害",
+      "W · 毁灭之眼 — 魔法伤害、减速、额外伤害",
+      "E · 冲击法球 — 魔法伤害、晕眩",
+      "R · 奥术仪式 — 原地多次远程炮击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "102",
+    "name_cn": "希瓦娜",
+    "name_en": "Shyvana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "龙血武姬 · 战士 / 坦克。基础技能关键词：减速、层数、恐惧、护盾、治疗、移动速度",
+    "abilities": [
+      "被动 · 龙鳞铁衣 — 层数",
+      "Q · 焚焰打击 — 强化下一击并波及周围",
+      "W · 烈火圣盾 — 护盾、治疗、移动速度",
+      "E · 爆炎吐息 — 减速",
+      "R · 魔龙降世 — 恐惧"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "103",
+    "name_cn": "阿狸",
+    "name_en": "Ahri",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "九尾妖狐 · 法师 / 刺客。基础技能关键词：治疗、真实伤害、移动速度、魅惑、魔法伤害",
+    "abilities": [
+      "被动 · 摄魂夺魄 — 治疗",
+      "Q · 欺诈宝珠 — 魔法伤害、真实伤害",
+      "W · 妖异狐火 — 移动速度",
+      "E · 魅惑妖术 — 魅惑",
+      "R · 灵魄突袭 — 位移并发射追踪弹"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "104",
+    "name_cn": "格雷福斯",
+    "name_en": "Graves",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "法外狂徒 · 射手。基础技能关键词：冲刺、冷却时间、击退、护甲、普通攻击、移动速度、穿透、视野、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 新命运 — 击退、穿透",
+      "Q · 穷途末路 — 延时爆炸弹",
+      "W · 烟幕弹 — 魔法伤害、移动速度、视野",
+      "E · 快速拔枪 — 冲刺、普通攻击、冷却时间、护甲、魔法抗性",
+      "R · 终极爆弹 — 命中首个敌人后爆炸"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "105",
+    "name_cn": "菲兹",
+    "name_en": "Fizz",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "潮汐海灵 · 刺客 / 战士。基础技能关键词：减速、击飞、攻击特效、流血、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 伶俐斗士 — 穿过单位、减伤",
+      "Q · 淘气打击 — 魔法伤害、攻击特效",
+      "W · 海石三叉戟 — 魔法伤害、额外伤害、流血",
+      "E · 古灵/精怪 — 跳跃、不可选取",
+      "R · 巨鲨强袭 — 魔法伤害、击飞、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "106",
+    "name_cn": "沃利贝尔",
+    "name_en": "Volibear",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不灭狂雷 · 战士 / 坦克。基础技能关键词：减速、召唤、护盾、攻击特效、攻击速度、晕眩、标记、治疗、移动速度、跃向、额外伤害、额外生命值、魔法伤害",
+    "abilities": [
+      "被动 · 狂雷渐起 — 魔法伤害、攻击速度",
+      "Q · 擂首一击 — 晕眩、移动速度",
+      "W · 暴怒撕咬 — 治疗、攻击特效、标记、额外伤害",
+      "E · 霹天雳地 — 魔法伤害、减速、护盾、召唤",
+      "R · 天声震落 — 减速、跃向、额外生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "107",
+    "name_cn": "雷恩加尔",
+    "name_en": "Rengar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "傲之追猎者 · 刺客 / 战士。基础技能关键词：伪装、回复生命、护甲、攻击力、攻击速度、普通攻击、禁锢、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 无形掠食者 — 普通攻击、攻击力",
+      "Q · 残忍无情 — 攻击速度、额外伤害",
+      "W · 战争咆哮 — 回复生命",
+      "E · 套索打击 — 禁锢、移动速度",
+      "R · 狩猎律动 — 伪装、移动速度、护甲"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "11",
+    "name_cn": "易",
+    "name_en": "Master Yi",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "无极剑圣 · 战士 / 刺客。基础技能关键词：免疫、冷却时间、减速、回复生命、攻击速度、普通攻击、暴击、物理伤害、真实伤害、移动速度",
+    "abilities": [
+      "被动 · 双重打击 — 周期双击",
+      "Q · 阿尔法突袭 — 物理伤害、普通攻击、暴击、冷却时间",
+      "W · 冥想 — 回复生命",
+      "E · 无极剑道 — 真实伤害",
+      "R · 高原血统 — 减速、免疫、攻击速度、移动速度、冷却时间"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "110",
+    "name_cn": "韦鲁斯",
+    "name_en": "Varus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "惩戒之箭 · 射手 / 法师。基础技能关键词：攻击力、攻击速度、普通攻击、最大生命值、治疗、法术强度、物理伤害、禁锢、移动速度、蓄力、魔法伤害",
+    "abilities": [
+      "被动 · 复仇之欲 — 攻击速度、法术强度、攻击力",
+      "Q · 穿刺之箭 — 蓄力",
+      "W · 枯萎箭袋 — 魔法伤害、普通攻击、最大生命值",
+      "E · 恶灵箭雨 — 物理伤害、治疗、移动速度",
+      "R · 腐败锁链 — 禁锢"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "111",
+    "name_cn": "诺提勒斯",
+    "name_en": "Nautilus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "深海泰坦 · 坦克 / 辅助。基础技能关键词：减速、护盾、持续伤害、晕眩、物理伤害、禁锢、魔法伤害",
+    "abilities": [
+      "被动 · 排山倒海 — 物理伤害、禁锢",
+      "Q · 疏通航道 — 魔法伤害",
+      "W · 泰坦之怒 — 持续伤害、护盾",
+      "E · 暗流涌动 — 减速",
+      "R · 深海冲击 — 晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "112",
+    "name_cn": "维克托",
+    "name_en": "Viktor",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "奥术先驱 · 法师。基础技能关键词：减速、召唤、引导、护盾、晕眩、普通攻击、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 光荣进化 — 收集碎片升级技能",
+      "Q · 虹吸能量 — 魔法伤害、护盾、普通攻击、移动速度",
+      "W · 重力场 — 减速、晕眩",
+      "E · 海克斯射线 — 魔法伤害",
+      "R · 奥术风暴 — 魔法伤害、移动速度、召唤、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "113",
+    "name_cn": "瑟庄妮",
+    "name_en": "Sejuani",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "北地之怒 · 坦克。基础技能关键词：免疫、减速、击飞、层数、护甲、晕眩、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 北地之怒 — 魔法伤害、减速、晕眩、免疫、护甲、魔法抗性",
+      "Q · 极寒突袭 — 击飞",
+      "W · 凛冬之怒 — 减速、层数",
+      "E · 永冻领域 — 晕眩、层数",
+      "R · 极冰寒狱 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "114",
+    "name_cn": "菲奥娜",
+    "name_en": "Fiora",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "无双剑姬 · 战士 / 刺客。基础技能关键词：冲刺、减速、回复生命、攻击特效、攻击速度、晕眩、暴击、治疗、物理伤害、禁锢、移动速度",
+    "abilities": [
+      "被动 · 决斗之舞 — 回复生命、移动速度",
+      "Q · 破空斩 — 物理伤害、冲刺、攻击特效",
+      "W · 劳伦特心眼刀 — 禁锢、减速、晕眩",
+      "E · 夺命连刺 — 减速、暴击、攻击速度",
+      "R · 无双挑战 — 治疗、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "115",
+    "name_cn": "吉格斯",
+    "name_en": "Ziggs",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "爆破鬼才 · 法师。基础技能关键词：冷却时间、减速、击退、普通攻击、魔法伤害",
+    "abilities": [
+      "被动 · 一触即发 — 魔法伤害、普通攻击、冷却时间",
+      "Q · 弹跳炸弹 — 魔法伤害",
+      "W · 定点爆破 — 魔法伤害、击退",
+      "E · 海克斯爆破雷区 — 魔法伤害、减速",
+      "R · 科学的地狱火炮 — 远距离范围爆炸"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "117",
+    "name_cn": "璐璐",
+    "name_en": "Lulu",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "仙灵女巫 · 辅助 / 法师。基础技能关键词：减速、击飞、攻击速度、移动速度、视野",
+    "abilities": [
+      "被动 · 皮克斯，仙灵伙伴 — 精灵协同攻击",
+      "Q · 闪耀长枪 — 减速",
+      "W · 奇思妙想 — 攻击速度、移动速度",
+      "E · 帮忙，皮克斯！ — 视野",
+      "R · 狂野生长 — 击飞"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "119",
+    "name_cn": "德莱文",
+    "name_en": "Draven",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "荣耀行刑官 · 射手。基础技能关键词：冲刺、减速、击退、层数、攻击速度、物理伤害、移动速度",
+    "abilities": [
+      "被动 · 德莱文联盟 — 接斧积累崇拜值",
+      "Q · 旋转飞斧 — 物理伤害",
+      "W · 血性冲刺 — 冲刺、攻击速度、移动速度",
+      "E · 开道利斧 — 物理伤害、击退、减速",
+      "R · 冷血追命 — 物理伤害、层数"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "12",
+    "name_cn": "阿利斯塔",
+    "name_en": "Alistar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "牛头酋长 · 坦克 / 辅助。基础技能关键词：击退、层数、晕眩、治疗、魔法伤害",
+    "abilities": [
+      "被动 · 凯旋怒吼 — 晕眩、治疗、层数",
+      "Q · 大地粉碎 — 魔法伤害",
+      "W · 野蛮冲撞 — 击退",
+      "E · 践踏 — 魔法伤害、晕眩",
+      "R · 坚定意志 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "120",
+    "name_cn": "赫卡里姆",
+    "name_en": "Hecarim",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "战争之影 · 战士 / 坦克。基础技能关键词：冷却时间、击退、召唤、恢复生命、护甲、攻击力、物理伤害、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 征战之路 — 移动速度、攻击力",
+      "Q · 暴走 — 物理伤害、冷却时间",
+      "W · 恐惧之灵 — 魔法伤害、恢复生命、护甲",
+      "E · 毁灭冲锋 — 物理伤害、击退、移动速度",
+      "R · 暗影冲击 — 魔法伤害、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "121",
+    "name_cn": "卡兹克",
+    "name_en": "Kha'Zix",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空掠夺者 · 刺客。基础技能关键词：冷却时间、减速、回复生命、恐惧、普通攻击、标记、物理伤害、移动速度、隐形、魔法伤害",
+    "abilities": [
+      "被动 · 无形威胁 — 魔法伤害、减速、普通攻击、标记",
+      "Q · 品尝恐惧 — 物理伤害、恐惧、普通攻击、冷却时间",
+      "W · 虚空突刺 — 物理伤害、减速、回复生命",
+      "E · 跃击 — 物理伤害、冷却时间",
+      "R · 虚空来袭 — 隐形、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "122",
+    "name_cn": "德莱厄斯",
+    "name_en": "Darius",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "诺克萨斯之手 · 战士 / 坦克。基础技能关键词：冷却时间、叠加、层数、护甲、攻击力、治疗、流血、物理伤害、真实伤害、移动速度、蓄力、跃向",
+    "abilities": [
+      "被动 · 出血 — 物理伤害、叠加、层数、攻击力、流血",
+      "Q · 大杀四方 — 治疗、蓄力",
+      "W · 致残打击 — 移动速度、流血",
+      "E · 无情铁手 — 物理伤害、护甲",
+      "R · 诺克萨斯断头台 — 真实伤害、跃向、冷却时间"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "126",
+    "name_cn": "杰斯",
+    "name_en": "Jayce",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "未来守护者 · 战士 / 射手。基础技能关键词：减速、击退、护甲、攻击速度、物理伤害、移动速度、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 海克斯科技电容 — 移动速度",
+      "Q · 苍穹之跃 / 电能震荡 — 物理伤害、减速",
+      "W · 闪电领域 / 超能电荷 — 攻击速度",
+      "E · 雷霆一击 / 加速之门 — 魔法伤害、击退、移动速度",
+      "R · 墨丘利之炮 / 墨丘利之锤 — 魔法伤害、护甲、魔法抗性"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "127",
+    "name_cn": "丽桑卓",
+    "name_en": "Lissandra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "冰霜女巫 · 法师。基础技能关键词：传送、免疫、减速、召唤、晕眩、治疗、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 冰脉驱役 — 魔法伤害、移动速度",
+      "Q · 寒冰碎片 — 魔法伤害、减速",
+      "W · 冰霜之环 — 魔法伤害",
+      "E · 冰川之径 — 魔法伤害、传送、召唤",
+      "R · 冰封陵墓 — 魔法伤害、减速、晕眩、治疗、免疫"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "13",
+    "name_cn": "瑞兹",
+    "name_en": "Ryze",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "符文法师 · 法师。基础技能关键词：传送、冷却时间、减速、弹射、法力值、法术强度、禁锢、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 奥术专精 — 额外伤害、法术强度、法力值",
+      "Q · 超负荷 — 移动速度、冷却时间、额外伤害、弹射",
+      "W · 符文禁锢 — 禁锢、减速",
+      "E · 法术涌动 — 能量球、法术涌动",
+      "R · 曲境折跃 — 传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "131",
+    "name_cn": "黛安娜",
+    "name_en": "Diana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "皎月女神 · 战士 / 刺客。基础技能关键词：冲刺、冷却时间、减速、护盾、攻击速度、潜行、范围伤害、视野、魔法伤害",
+    "abilities": [
+      "被动 · 月银之刃 — 魔法伤害、攻击速度",
+      "Q · 新月打击 — 潜行、视野",
+      "W · 苍白之瀑 — 范围伤害、护盾",
+      "E · 月神冲刺 — 魔法伤害、冲刺、冷却时间",
+      "R · 月之降临 — 魔法伤害、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "133",
+    "name_cn": "奎因",
+    "name_en": "Quinn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "德玛西亚之翼 · 射手 / 刺客。基础技能关键词：攻击距离、攻击速度、标记、物理伤害、移动速度、视野",
+    "abilities": [
+      "被动 · 侵扰 — 物理伤害、标记",
+      "Q · 炫目攻势 — 标记、视野",
+      "W · 敏锐感知 — 攻击速度、移动速度",
+      "E · 旋翔掠杀 — 物理伤害、移动速度、攻击距离",
+      "R · 深入敌后 — 标记"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "134",
+    "name_cn": "辛德拉",
+    "name_en": "Syndra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暗黑元首 · 法师。基础技能关键词：减速、击退、晕眩、真实伤害、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 卓尔不凡 — 真实伤害、减速",
+      "Q · 暗黑法球 — 魔法伤害",
+      "W · 驱使念力 — 魔法伤害、移动速度",
+      "E · 弱者退散 — 魔法伤害、击退、晕眩",
+      "R · 能量倾泻 — 法球集火单体"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "136",
+    "name_cn": "奥瑞利安索尔",
+    "name_en": "Aurelion Sol",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "铸星龙王 · 法师。基础技能关键词：冷却时间、减速、击飞、召唤、引导、晕眩、最大生命值、眩晕、蓄力、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 星海焕然 — 收集星尘强化技能",
+      "Q · 星河冲荡 — 额外伤害、引导",
+      "W · 星穹流丽 — 冷却时间、蓄力",
+      "E · 星芒凝汇 — 召唤、最大生命值",
+      "R · 星天落瀑 — 魔法伤害、击飞、减速、晕眩、眩晕、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "14",
+    "name_cn": "赛恩",
+    "name_en": "Sion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "亡灵战神 · 坦克 / 战士。基础技能关键词：减速、击退、击飞、护甲、护盾、晕眩、最大生命值、生命偷取、移动速度、蓄力、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 死亡荣耀 — 额外伤害、最大生命值、生命偷取",
+      "Q · 残虐猛击 — 击飞、晕眩、蓄力",
+      "W · 灵魂熔炉 — 魔法伤害、护盾、最大生命值",
+      "E · 杀手怒吼 — 击退、减速、护甲",
+      "R · 蛮横冲撞 — 击飞、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "141",
+    "name_cn": "凯隐",
+    "name_en": "Kayn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "影流之镰 · 战士 / 刺客。基础技能关键词：冲刺、减速、治疗、额外伤害",
+    "abilities": [
+      "被动 · 暗裔魔镰 — 治疗、额外伤害",
+      "Q · 巨镰横扫 — 冲刺",
+      "W · 利刃纵贯 — 减速",
+      "E · 掠影步 — 穿越地形",
+      "R · 裂舍影 — 附身后脱离造成伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "142",
+    "name_cn": "佐伊",
+    "name_en": "Zoe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暮光星灵 · 法师。基础技能关键词：施放召唤师技能、闪烁、魔法伤害",
+    "abilities": [
+      "被动 · 烟火四射！ — 魔法伤害",
+      "Q · 飞星乱入！ — 飞弹可改变方向",
+      "W · 窃法巧手 — 施放召唤师技能",
+      "E · 催眠气泡 — 困倦后进入睡眠",
+      "R · 折返跃迁 — 闪烁"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "143",
+    "name_cn": "婕拉",
+    "name_en": "Zyra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "荆棘之兴 · 法师 / 辅助。基础技能关键词：击飞、召唤、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 荆棘花园 — 周期播种",
+      "Q · 致命棘刺 — 魔法伤害",
+      "W · 狂野生长 — 布置种子",
+      "E · 缠绕之根 — 移动速度",
+      "R · 绞杀之藤 — 击飞、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "植物"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "145",
+    "name_cn": "卡莎",
+    "name_en": "Kai'Sa",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空之女 · 射手 / 法师。基础技能关键词：冷却时间、叠加、定身、攻击速度、普通攻击、标记、移动速度、突进、隐形、魔法伤害",
+    "abilities": [
+      "被动 · 体表活肤 — 魔法伤害、定身、普通攻击、叠加",
+      "Q · 艾卡西亚暴雨 — 多枚弹体寻找附近目标",
+      "W · 虚空索敌 — 冷却时间、标记",
+      "E · 极限超载 — 隐形、攻击速度、移动速度",
+      "R · 猎手本能 — 突进"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "147",
+    "name_cn": "萨勒芬妮",
+    "name_en": "Seraphine",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "星籁歌姬 · 辅助 / 法师。基础技能关键词：护盾、攻击距离、普通攻击、治疗、魅惑、魔法伤害",
+    "abilities": [
+      "被动 · 星光漫射 — 魔法伤害、普通攻击、攻击距离",
+      "Q · 清籁穿云 — 区域伤害",
+      "W · 聚和心声 — 护盾、治疗",
+      "E · 增幅节拍 — 直线伤害、限制移动",
+      "R · 炫音返场 — 魅惑"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "15",
+    "name_cn": "希维尔",
+    "name_en": "Sivir",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "战争女神 · 射手。基础技能关键词：冷却时间、回复生命、弹射、攻击速度、普通攻击、移动速度",
+    "abilities": [
+      "被动 · 敏锐疾行 — 移动速度",
+      "Q · 回旋之刃 — 往返路径伤害",
+      "W · 弹射 — 普通攻击、攻击速度、弹射",
+      "E · 法术护盾 — 回复生命、移动速度",
+      "R · 狩猎 — 移动速度、冷却时间"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "150",
+    "name_cn": "纳尔",
+    "name_en": "Gnar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "迷失之牙 · 战士 / 坦克。基础技能关键词：冷却时间、减速、晕眩、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 狂怒基因 — 怒气积累变身",
+      "Q · 投掷回力标 / 投掷顽石 — 减速、冷却时间",
+      "W · 亢奋 /  痛殴 — 晕眩、移动速度、额外伤害",
+      "E · 轻跳 / 猛踏 — 跳跃、踩踏弹跳",
+      "R · 呐啊！ — 减速、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "154",
+    "name_cn": "扎克",
+    "name_en": "Zac",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "生化魔人 · 坦克 / 战士。基础技能关键词：冷却时间、减速、击飞、回复生命、护甲、最大生命值、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 细胞分裂 — 回复生命、冷却时间、护甲、魔法抗性、最大生命值",
+      "Q · 延伸打击 — 抓取两名目标碰撞",
+      "W · 不稳定物质 — 魔法伤害、最大生命值",
+      "E · 橡筋弹弓 — 弹射位移",
+      "R · 动感弹球 — 击飞、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "157",
+    "name_cn": "亚索",
+    "name_en": "Yasuo",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "疾风剑豪 · 战士 / 刺客。基础技能关键词：击飞、层数、护甲、护盾、普通攻击、暴击、物理伤害、穿透、突进、闪烁、魔法伤害",
+    "abilities": [
+      "被动 · 浪客之道 — 护盾、暴击",
+      "Q · 斩钢闪 — 击飞、普通攻击",
+      "W · 风之障壁 — 生成持续4秒的屏障拦截飞行道具",
+      "E · 踏前斩 — 魔法伤害、突进",
+      "R · 狂风绝息斩 — 物理伤害、闪烁、暴击、层数、护甲、穿透"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "16",
+    "name_cn": "索拉卡",
+    "name_en": "Soraka",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "众星之子 · 辅助 / 法师。基础技能关键词：减速、回复生命、沉默、治疗、禁锢、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 拯救 — 移动速度",
+      "Q · 流星坠落 — 魔法伤害、减速、回复生命",
+      "W · 星之灌注 — 治疗",
+      "E · 星体结界 — 禁锢、沉默",
+      "R · 祈愿 — 回复生命"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "161",
+    "name_cn": "维克兹",
+    "name_en": "Vel'Koz",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空之眼 · 法师 / 辅助。基础技能关键词：减速、击退、击飞、引导、真实伤害、魔法伤害",
+    "abilities": [
+      "被动 · 有机体解构 — 真实伤害",
+      "Q · 等离子裂变 — 减速",
+      "W · 虚空裂隙 — 裂隙两段伤害",
+      "E · 构造分解 — 击飞、击退",
+      "R · 生命形态瓦解射线 — 魔法伤害、真实伤害、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "163",
+    "name_cn": "塔莉垭",
+    "name_en": "Taliyah",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "岩雀 · 法师 / 辅助。基础技能关键词：冲刺、减速、晕眩、移动速度",
+    "abilities": [
+      "被动 · 浮石冲 — 移动速度",
+      "Q · 石穿 — 减速",
+      "W · 岩突 — 区域强制位移",
+      "E · 撒石阵 — 减速、晕眩、冲刺",
+      "R · 墙幔 — 造墙、沿墙移动"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "164",
+    "name_cn": "卡蜜尔",
+    "name_en": "Camille",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "青钢影 · 战士 / 刺客。基础技能关键词：减速、击飞、护盾、普通攻击、最大生命值、治疗、物理伤害、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 适应性防御 — 护盾、最大生命值",
+      "Q · 精准礼仪 — 物理伤害、普通攻击、移动速度、额外伤害",
+      "W · 战术横扫 — 减速、治疗、额外伤害",
+      "E · 钩索 — 击飞",
+      "R · 海克斯最后通牒 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "166",
+    "name_cn": "阿克尚",
+    "name_en": "Akshan",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "影哨 · 射手 / 刺客。基础技能关键词：伪装、复活、护盾、标记、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 无所不用 — 护盾、移动速度、额外伤害",
+      "Q · 去而复还 — 回旋镖往返伤害",
+      "W · 赴险夺人 — 伪装、复活、移动速度、标记",
+      "E · 骄行荡寇 — 钩爪绕地形摆动",
+      "R · 恩怨相抵 — 锁定英雄、储弹射击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "17",
+    "name_cn": "提莫",
+    "name_en": "Teemo",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "迅捷斥候 · 射手 / 法师。基础技能关键词：冲刺、减速、持续伤害、攻击特效、攻击速度、移动速度、致盲、视野、隐形",
+    "abilities": [
+      "被动 · 游击队军备 — 隐形、攻击速度",
+      "Q · 致盲吹箭 — 致盲、视野",
+      "W · 小莫快跑 — 冲刺、移动速度",
+      "E · 毒性射击 — 攻击特效",
+      "R · 种蘑菇 — 持续伤害、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "18",
+    "name_cn": "崔丝塔娜",
+    "name_en": "Tristana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "麦林炮手 · 射手 / 刺客。基础技能关键词：减速、击退、攻击速度",
+    "abilities": [
+      "被动 · 瞄准 — 等级提升射程",
+      "Q · 急速射击 — 攻击速度",
+      "W · 火箭跳跃 — 减速",
+      "E · 爆炸火花 — 击杀溅射、延时爆炸",
+      "R · 毁灭射击 — 击退"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "19",
+    "name_cn": "沃里克",
+    "name_en": "Warwick",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "祖安怒兽 · 战士 / 坦克。基础技能关键词：压制、恐惧、最大生命值、治疗、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 血之饥渴 — 魔法伤害、治疗",
+      "Q · 野兽之口 — 治疗、最大生命值",
+      "W · 鲜血追猎 — 移动速度",
+      "E · 远祖嗥叫 — 恐惧",
+      "R · 无尽束缚 — 压制、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2",
+    "name_cn": "奥拉夫",
+    "name_en": "Olaf",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "狂战士 · 战士 / 坦克。基础技能关键词：免疫、冷却时间、护甲、护盾、攻击速度、生命偷取、真实伤害、移动速度、魔法抗性",
+    "abilities": [
+      "被动 · 狂战之怒 — 攻击速度、生命偷取",
+      "Q · 逆流投掷 — 移动速度、冷却时间、护甲",
+      "W · 挺过去 — 护盾、攻击速度",
+      "E · 鲁莽挥击 — 真实伤害、护甲",
+      "R · 诸神黄昏 — 免疫、护甲、魔法抗性"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "20",
+    "name_cn": "努努和威朗普",
+    "name_en": "Nunu & Willump",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "雪原双子 · 坦克 / 法师。基础技能关键词：减速、击飞、攻击速度、禁锢、移动速度",
+    "abilities": [
+      "被动 · 弗雷尔卓德的召唤 — 攻击速度、移动速度",
+      "Q · 吞噬 — 近身吞噬、生命恢复",
+      "W · 史上最大雪球！ — 击飞",
+      "E · 雪球飞射 — 禁锢",
+      "R · 绝对零度 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "200",
+    "name_cn": "卑尔维斯",
+    "name_en": "Bel'Veth",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空女皇 · 战士。基础技能关键词：减速、击飞、召唤、引导、攻击距离、攻击速度、最大生命值、生命偷取、禁锢、突进",
+    "abilities": [
+      "被动 · 溶烛化紫  — 攻击速度",
+      "Q · 虚空激流 — 突进",
+      "W · 上觐沉渊 — 击飞、减速",
+      "E · 搠面皇锋 — 禁锢、引导、生命偷取",
+      "R · 万载豪筵 — 攻击速度、攻击距离、召唤、最大生命值"
+    ],
+    "balance_adjustments": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "201",
+    "name_cn": "布隆",
+    "name_en": "Braum",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "弗雷尔卓德之心 · 坦克 / 辅助。基础技能关键词：减速、击飞、叠加、层数、护甲、普通攻击、跃向、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 震荡猛击 — 魔法伤害、普通攻击、叠加、层数",
+      "Q · 寒冬之咬 — 魔法伤害、减速",
+      "W · 挺身而出 — 跃向、护甲、魔法抗性",
+      "E · 坚不可摧 — 定向举盾拦截飞行道具",
+      "R · 冰川裂隙 — 击飞、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "202",
+    "name_cn": "烬",
+    "name_en": "Jhin",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "戏命师 · 射手 / 法师。基础技能关键词：减速、引导、斩杀、暴击、禁锢、移动速度、穿透、隐形",
+    "abilities": [
+      "被动 · 低语 — 暴击、移动速度、斩杀",
+      "Q · 曼舞手雷 — 最多命中四个目标",
+      "W · 致命华彩 — 禁锢、穿透",
+      "E · 万众倾倒 — 减速、隐形",
+      "R · 完美谢幕 — 减速、暴击、斩杀、引导、穿透"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "203",
+    "name_cn": "千珏",
+    "name_en": "Kindred",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "永猎双子 · 射手。基础技能关键词：减速、层数、标记、治疗",
+    "abilities": [
+      "被动 · 千珏之印 — 标记",
+      "Q · 乱箭之舞 — 翻滚并射出至多三箭",
+      "W · 狼灵狂热 — 层数",
+      "E · 横生惧意 — 减速",
+      "R · 羊灵生息 — 治疗"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "21",
+    "name_cn": "厄运小姐",
+    "name_en": "Miss Fortune",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "赏金猎人 · 射手 / 法师。基础技能关键词：引导、攻击速度、暴击、物理伤害、移动速度、视野",
+    "abilities": [
+      "被动 · 厄运的眷顾 — 物理伤害",
+      "Q · 一箭双雕 — 子弹可弹至后方敌人",
+      "W · 大步流星 — 攻击速度、移动速度",
+      "E · 枪林弹雨 — 移动速度、视野",
+      "R · 弹幕时间 — 暴击、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "22",
+    "name_cn": "艾希",
+    "name_en": "Ashe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "寒冰射手 · 射手 / 辅助。基础技能关键词：减速、攻击速度、晕眩、暴击、额外伤害",
+    "abilities": [
+      "被动 · 冰霜射击 — 减速、暴击、额外伤害",
+      "Q · 射手的专注 — 攻击速度",
+      "W · 万箭齐发 — 额外伤害",
+      "E · 鹰击长空 — 远距离侦察",
+      "R · 魔法水晶箭 — 减速、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "221",
+    "name_cn": "泽丽",
+    "name_en": "Zeri",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "祖安花火 · 射手。基础技能关键词：冲刺、减速、叠加、攻击力、物理伤害、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 内能迁转 — 魔法伤害、额外伤害",
+      "Q · 电火迸射 — 物理伤害、攻击力",
+      "W · 强穿激光 — 减速",
+      "E · 灿丽花火 — 冲刺",
+      "R · 超限爆闪 — 移动速度、叠加"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "222",
+    "name_cn": "金克丝",
+    "name_en": "Jinx",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暴走萝莉 · 射手。基础技能关键词：减速、攻击距离、攻击速度、普通攻击、法力值、移动速度、范围伤害、视野、隐形",
+    "abilities": [
+      "被动 · 罪恶快感 — 攻击速度、移动速度",
+      "Q · 枪炮交响曲！ — 范围伤害、普通攻击、攻击速度、攻击距离、法力值",
+      "W · 震荡电磁波！ — 减速、隐形、视野",
+      "E · 嚼火者手雷！ — 布置一排延时爆炸陷阱",
+      "R · 超究极死神飞弹！ — 超远程飞弹"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "223",
+    "name_cn": "塔姆",
+    "name_en": "Tahm Kench",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "河流之王 · 坦克 / 辅助。基础技能关键词：减速、击飞、叠加、层数、护盾、晕眩、治疗、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 培养品味 — 叠加、层数、额外伤害",
+      "Q · 巨舌鞭笞 — 减速、晕眩、治疗、叠加、层数",
+      "W · 深渊潜航 — 魔法伤害、击飞",
+      "E · 厚实表皮 — 护盾、治疗",
+      "R · 大快朵颐 — 魔法伤害、护盾"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "23",
+    "name_cn": "泰达米尔",
+    "name_en": "Tryndamere",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "蛮族之王 · 战士 / 刺客。基础技能关键词：减速、攻击力、暴击、治疗",
+    "abilities": [
+      "被动 · 战斗狂怒 — 暴击",
+      "Q · 嗜血杀戮 — 治疗、攻击力",
+      "W · 蔑视 — 减速、攻击力",
+      "E · 旋风斩 — 旋转冲锋、路径伤害",
+      "R · 无尽怒火 — 暂时免死"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "233",
+    "name_cn": "贝蕾亚",
+    "name_en": "Briar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "狂厄蔷薇 · 战士 / 刺客。基础技能关键词：减速、击退、叠加、引导、恐惧、护甲、攻击速度、晕眩、最大生命值、治疗、流血、生命偷取、移动速度、蓄力、跃向、额外伤害",
+    "abilities": [
+      "被动 · 猩红诅咒 — 治疗、叠加、流血",
+      "Q · 冲头 — 晕眩、跃向、护甲",
+      "W · 血莽 / 噬击 — 治疗、攻击速度、移动速度、额外伤害",
+      "E · 惊吼 — 击退、减速、晕眩、额外伤害、引导、蓄力、最大生命值",
+      "R · 毙除 — 恐惧、移动速度、护甲、生命偷取"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "234",
+    "name_cn": "佛耶戈",
+    "name_en": "Viego",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "破败之王 · 战士 / 刺客。基础技能关键词：传送、伪装、冲刺、击退、攻击特效、攻击速度、晕眩、最大生命值、治疗、移动速度、蓄力",
+    "abilities": [
+      "被动 · 君命已决 — 治疗、最大生命值",
+      "Q · 破败王剑 — 攻击特效",
+      "W · 千载幽咽 — 晕眩、冲刺、蓄力",
+      "E · 茫茫焦土 — 伪装、攻击速度、移动速度",
+      "R · 痛贯天灵 — 击退、传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "235",
+    "name_cn": "赛娜",
+    "name_en": "Senna",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "涤魂圣枪 · 辅助 / 射手。基础技能关键词：伪装、召唤、护盾、攻击力、攻击距离、暴击、治疗、禁锢、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 赦除 — 暴击、移动速度、攻击距离、额外伤害、攻击力",
+      "Q · 黑暗洞灭 — 治疗",
+      "W · 无尽厮守 — 禁锢",
+      "E · 黑雾咒附 — 伪装、移动速度",
+      "R · 暗影燎原 — 护盾、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "236",
+    "name_cn": "卢锡安",
+    "name_en": "Lucian",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "圣枪游侠 · 射手 / 刺客。基础技能关键词：冲刺、冷却时间、定身、护盾、普通攻击、标记、治疗、移动速度、穿透、魔法伤害",
+    "abilities": [
+      "被动 · 圣光银弹 — 魔法伤害、定身、护盾、治疗、普通攻击",
+      "Q · 透体圣光 — 穿透",
+      "W · 热诚烈弹 — 移动速度、标记",
+      "E · 冷酷追击 — 冲刺、冷却时间",
+      "R · 圣枪洗礼 — 连续发射弹幕"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "238",
+    "name_cn": "劫",
+    "name_en": "Zed",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "影流之主 · 刺客。基础技能关键词：减速、攻击力、普通攻击、突进、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 影忍法！灭魂劫 — 魔法伤害、普通攻击",
+      "Q · 影奥义！诸刃 — 本体与影子同步投掷",
+      "W · 影奥义！分身 — 突进",
+      "E · 影奥义！鬼斩 — 减速",
+      "R · 禁奥义！瞬狱影杀阵 — 额外伤害、攻击力、突进"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "24",
+    "name_cn": "贾克斯",
+    "name_en": "Jax",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "武器大师 · 战士。基础技能关键词：护甲、攻击速度、普通攻击、额外伤害、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 无情连打 — 普通攻击、攻击速度",
+      "Q · 跳斩 — 额外伤害",
+      "W · 蓄力一击 — 额外伤害",
+      "E · 反击风暴 — 普通攻击",
+      "R · 武器大师 — 魔法伤害、护甲、魔法抗性"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "240",
+    "name_cn": "克烈",
+    "name_en": "Kled",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暴怒骑士 · 战士。基础技能关键词：击退、护盾、物理伤害、突进、额外生命值",
+    "abilities": [
+      "被动 · 怯战蜥蜴斯嘎尔 — 额外生命值",
+      "Q · 飞索捕熊器 — 物理伤害、击退",
+      "W · 暴烈秉性 — 加速四次攻击，第四击强化",
+      "E · 比武 — 物理伤害、突进",
+      "R · 冲啊——！！ — 护盾"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "245",
+    "name_cn": "艾克",
+    "name_en": "Ekko",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "时间刺客 · 刺客 / 法师。基础技能关键词：传送、减速、护盾、晕眩、治疗、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · Z型驱动共振 — 魔法伤害、移动速度",
+      "Q · 时间卷曲器 — 减速",
+      "W · 时光交错 — 魔法伤害、减速、晕眩、护盾",
+      "E · 相位俯冲 — 魔法伤害、传送",
+      "R · 时空断裂 — 治疗、传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "246",
+    "name_cn": "奇亚娜",
+    "name_en": "Qiyana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "元素女皇 · 刺客。基础技能关键词：晕眩、突进、额外伤害",
+    "abilities": [
+      "被动 · 凌人贵气 — 额外伤害",
+      "Q · 元素之怒 / 以绪塔尔之锋 — 攻击附带所持元素效果",
+      "W · 方圆塑令 — 额外伤害、突进",
+      "E · 天纵之勇 — 突进",
+      "R · 惊才绝景 — 晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "25",
+    "name_cn": "莫甘娜",
+    "name_en": "Morgana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "堕落天使 · 辅助 / 法师。基础技能关键词：减速、晕眩、治疗、禁锢、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 灵魂吸取 — 治疗",
+      "Q · 暗之禁锢 — 魔法伤害、禁锢",
+      "W · 折磨之影 — 魔法伤害",
+      "E · 黑暗之盾 — 魔法伤害",
+      "R · 灵魂镣铐 — 减速、晕眩、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "254",
+    "name_cn": "蔚",
+    "name_en": "Vi",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "皮城执法官 · 战士 / 刺客。基础技能关键词：击退、击飞、护甲、护盾、攻击速度、额外伤害",
+    "abilities": [
+      "被动 · 爆裂护盾 — 护盾",
+      "Q · 强能冲拳 — 击退",
+      "W · 爆弹重拳 — 攻击速度、额外伤害、护甲",
+      "E · 透体之劲 — 强化下一击并波及目标身后",
+      "R · 天霸横空烈轰 — 击飞、击退"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "26",
+    "name_cn": "基兰",
+    "name_en": "Zilean",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "时光守护者 · 辅助 / 法师。基础技能关键词：冷却时间、晕眩、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 瓶中时光 — 储存经验分享给队友",
+      "Q · 定时炸弹 — 魔法伤害、晕眩",
+      "W · 穿梭未来 — 冷却时间",
+      "E · 时光发条 — 移动速度",
+      "R · 时光倒流 — 限时死亡回溯"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "266",
+    "name_cn": "亚托克斯",
+    "name_en": "Aatrox",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暗裔剑魔 · 战士。基础技能关键词：恐惧、攻击力、最大生命值、治疗、物理伤害、移动速度、突进、魔法伤害",
+    "abilities": [
+      "被动 · 赐死剑气 — 魔法伤害、治疗、最大生命值",
+      "Q · 暗裔利刃 — 物理伤害",
+      "W · 恶火束链 — 命中后形成束缚区域",
+      "E · 暗影冲决 — 治疗、突进",
+      "R · 大灭 — 恐惧、治疗、移动速度、攻击力"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "267",
+    "name_cn": "娜美",
+    "name_en": "Nami",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "唤潮鲛姬 · 辅助 / 法师。基础技能关键词：减速、击飞、召唤、晕眩、普通攻击、治疗、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 踏浪之行 — 移动速度",
+      "Q · 碧波之牢 — 晕眩",
+      "W · 冲击之潮 — 治疗",
+      "E · 唤潮之佑 — 减速、普通攻击、额外伤害",
+      "R · 怒涛之啸 — 击飞、减速、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "268",
+    "name_cn": "阿兹尔",
+    "name_en": "Azir",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "沙漠皇帝 · 法师 / 射手。基础技能关键词：减速、击退、召唤、护盾、攻击距离、魔法伤害",
+    "abilities": [
+      "被动 · 恕瑞玛的传承 — 召唤",
+      "Q · 狂沙猛攻 — 魔法伤害、减速",
+      "W · 沙兵现身 — 魔法伤害、攻击距离、召唤",
+      "E · 流沙移形 — 护盾",
+      "R · 禁军之墙 — 击退、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "黄沙士兵"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "27",
+    "name_cn": "辛吉德",
+    "name_en": "Singed",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "炼金术士 · 坦克 / 法师。基础技能关键词：减速、持续伤害、禁锢、移动速度",
+    "abilities": [
+      "被动 · 剧毒冲流 — 移动速度",
+      "Q · 剧毒踪迹 — 持续伤害",
+      "W · 强力粘胶 — 减速",
+      "E · 过肩摔 — 禁锢",
+      "R · 疯狂药剂 — 临时提高多项属性"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "28",
+    "name_cn": "伊芙琳",
+    "name_en": "Evelynn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "痛苦之拥 · 刺客 / 法师。基础技能关键词：伪装、治疗、移动速度、魅惑",
+    "abilities": [
+      "被动 · 恶魔魅影 — 治疗、伪装",
+      "Q · 憎恨之刺 — 尖刺命中后可追击",
+      "W · 引诱 — 魅惑",
+      "E · 鞭笞 — 移动速度",
+      "R · 最终抚慰 — 暂时不可选取、后撤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "29",
+    "name_cn": "图奇",
+    "name_en": "Twitch",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "瘟疫之源 · 射手 / 刺客。基础技能关键词：伪装、冷却时间、减速、攻击特效、攻击速度、真实伤害、移动速度、穿透",
+    "abilities": [
+      "被动 · 死亡毒液 — 真实伤害、攻击特效",
+      "Q · 埋伏 — 伪装、攻击速度、移动速度、冷却时间",
+      "W · 剧毒之桶 — 减速",
+      "E · 毒性爆发 — 引爆目标身上毒素",
+      "R · 火力全开 — 穿透"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3",
+    "name_cn": "加里奥",
+    "name_en": "Galio",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "正义巨像 · 坦克 / 法师。基础技能关键词：击退、击飞、嘲讽、护盾、持续伤害、移动速度、蓄力、魔法伤害",
+    "abilities": [
+      "被动 · 巨像重击 — 魔法伤害",
+      "Q · 战争罡风 — 持续伤害",
+      "W · 杜朗护盾 — 嘲讽、移动速度、蓄力",
+      "E · 正义冲拳 — 击飞",
+      "R · 英雄登场 — 击退、护盾"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "30",
+    "name_cn": "卡尔萨斯",
+    "name_en": "Karthus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "死亡颂唱者 · 法师。基础技能关键词：引导、移动速度、魔法抗性",
+    "abilities": [
+      "被动 · 死亡契约 — 死后短时间仍能施法",
+      "Q · 荒芜 — 延时小范围爆炸",
+      "W · 痛苦之墙 — 移动速度、魔法抗性",
+      "E · 亵渎 — 周围持续伤害",
+      "R · 安魂曲 — 引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "31",
+    "name_cn": "科加斯",
+    "name_en": "Cho'Gath",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空恐惧 · 坦克 / 法师。基础技能关键词：减速、回复生命、最大生命值、沉默、法力值、真实伤害、魔法伤害",
+    "abilities": [
+      "被动 · 肉食者 — 回复生命、法力值",
+      "Q · 破裂 — 减速",
+      "W · 野性尖叫 — 魔法伤害、沉默",
+      "E · 恐惧之刺 — 减速",
+      "R · 盛宴 — 真实伤害、最大生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "32",
+    "name_cn": "阿木木",
+    "name_en": "Amumu",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "殇之木乃伊 · 坦克 / 辅助。基础技能关键词：冷却时间、晕眩、普通攻击、最大生命值、物理伤害、真实伤害、眩晕、魔法伤害",
+    "abilities": [
+      "被动 · 诅咒之触 — 魔法伤害、真实伤害、普通攻击",
+      "Q · 绷带牵引 — 眩晕",
+      "W · 绝望光环 — 最大生命值",
+      "E · 阿木木的愤怒 — 物理伤害、冷却时间",
+      "R · 木乃伊之咒 — 晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "33",
+    "name_cn": "拉莫斯",
+    "name_en": "Rammus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "披甲龙龟 · 坦克。基础技能关键词：冲刺、减速、击飞、嘲讽、护甲、攻击力、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 锥刺甲壳 — 攻击力、护甲、魔法抗性",
+      "Q · 动力冲刺 — 魔法伤害、减速",
+      "W · 尖刺防御 — 护甲、魔法抗性",
+      "E · 狂乱嘲讽 — 嘲讽",
+      "R · 冲天猛撞 — 魔法伤害、击飞、减速、冲刺"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "34",
+    "name_cn": "艾尼维亚",
+    "name_en": "Anivia",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "冰晶凤凰 · 法师。基础技能关键词：减速、召唤、复活、晕眩",
+    "abilities": [
+      "被动 · 寒霜涅槃 — 复活",
+      "Q · 寒冰闪耀 — 晕眩",
+      "W · 寒冰屏障 — 召唤",
+      "E · 霜寒刺骨 — 单体冰霜攻击",
+      "R · 冰川风暴 — 减速、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "35",
+    "name_cn": "萨科",
+    "name_en": "Shaco",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "恶魔小丑 · 刺客。基础技能关键词：传送、恐惧、暴击、移动速度、隐形、额外伤害",
+    "abilities": [
+      "被动 · 背刺 — 额外伤害",
+      "Q · 欺诈魔术 — 传送、隐形、暴击、额外伤害",
+      "W · 惊吓魔盒 — 恐惧、隐形",
+      "E · 双面毒刃 — 移动速度、额外伤害",
+      "R · 幻像 — 制造分身"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "惊吓魔盒"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "350",
+    "name_cn": "悠米",
+    "name_en": "Yuumi",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "魔法猫咪 · 辅助 / 法师。基础技能关键词：减速、回复生命、引导、护盾、攻击速度、治疗、移动速度、突进、额外伤害",
+    "abilities": [
+      "被动 · 猫的博爱 — 回复生命",
+      "Q · 摸鱼飞弹 — 减速、额外伤害",
+      "W · 悠米出动！ — 护盾、治疗、突进",
+      "E · 旺盛精力 — 护盾、攻击速度、移动速度",
+      "R · 魔典终章 — 治疗、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "36",
+    "name_cn": "蒙多医生",
+    "name_en": "Dr. Mundo",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "祖安狂人 · 坦克 / 战士。基础技能关键词：冷却时间、减速、回复生命、定身、持续伤害、攻击力、最大生命值、治疗、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 想去哪就去哪 — 定身、回复生命、冷却时间",
+      "Q · 病毒屠刀 — 魔法伤害、减速",
+      "W · 电击疗法 — 持续伤害",
+      "E · 大力行医 — 额外伤害、攻击力、最大生命值",
+      "R · 极限剂量 — 治疗、移动速度、最大生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "360",
+    "name_cn": "莎弥拉",
+    "name_en": "Samira",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "沙漠玫瑰 · 射手 / 刺客。基础技能关键词：冲刺、冷却时间、击飞、定身、攻击距离、攻击速度、魔法伤害",
+    "abilities": [
+      "被动 · 悍勇本色 — 魔法伤害、击飞、定身、冲刺、攻击距离",
+      "Q · 交火 — 按距离切换近身或远程攻击",
+      "W · 锋旋 — 旋转斩击、拦截飞行道具",
+      "E · 狂飙 — 冲刺、攻击速度、冷却时间",
+      "R · 炼狱扳机 — 持续范围射击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "37",
+    "name_cn": "娑娜",
+    "name_en": "Sona",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "琴瑟仙女 · 辅助 / 法师。基础技能关键词：冷却时间、护盾、晕眩、治疗、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 能量和弦 — 魔法伤害、冷却时间",
+      "Q · 英勇赞美诗 — 魔法伤害",
+      "W · 坚毅咏叹调 — 护盾、治疗",
+      "E · 迅捷奏鸣曲 — 移动速度",
+      "R · 狂舞终乐章 — 魔法伤害、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "38",
+    "name_cn": "卡萨丁",
+    "name_en": "Kassadin",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空行者 · 刺客 / 法师。基础技能关键词：传送、减速、引导、护盾、普通攻击、法力值、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 虚空之石 — 魔法伤害",
+      "Q · 虚无法球 — 魔法伤害、护盾、引导",
+      "W · 虚空之刃 — 魔法伤害、普通攻击、法力值",
+      "E · 能量脉冲 — 减速",
+      "R · 虚空行走 — 传送、额外伤害、法力值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "39",
+    "name_cn": "艾瑞莉娅",
+    "name_en": "Irelia",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "刀锋舞者 · 战士 / 刺客。基础技能关键词：冷却时间、减速、叠加、攻击速度、晕眩、标记、治疗、物理伤害、突进、蓄力",
+    "abilities": [
+      "被动 · 艾欧尼亚热诚 — 攻击速度、叠加",
+      "Q · 利刃冲击 — 治疗、冷却时间、标记、突进",
+      "W · 距破之舞 — 物理伤害、蓄力",
+      "E · 比翼双刃 — 晕眩、标记",
+      "R · 先锋之刃 — 减速、标记"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4",
+    "name_cn": "崔斯特",
+    "name_en": "Twisted Fate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "卡牌大师 · 法师 / 射手。基础技能关键词：传送、引导、攻击速度、额外伤害",
+    "abilities": [
+      "被动 · 灌铅骰子 — 击杀单位获得额外金币",
+      "Q · 万能牌 — 扇形投掷三张牌",
+      "W · 选牌 — 选择牌色强化下一击",
+      "E · 卡牌骗术 — 攻击速度、额外伤害",
+      "R · 命运 — 传送、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "40",
+    "name_cn": "迦娜",
+    "name_en": "Janna",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "风暴之怒 · 辅助 / 法师。基础技能关键词：减速、击退、击飞、召唤、攻击力、治疗、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 顺风而行 — 魔法伤害、移动速度",
+      "Q · 飓风呼啸 — 击飞、召唤",
+      "W · 和风守护 — 减速、移动速度、召唤",
+      "E · 风暴之眼 — 攻击力",
+      "R · 复苏季风 — 击退、治疗、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "41",
+    "name_cn": "普朗克",
+    "name_en": "Gangplank",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "海洋之灾 · 战士。基础技能关键词：减速、回复生命",
+    "abilities": [
+      "被动 · 烈火审讯 — 周期强化普攻、点燃",
+      "Q · 枪火谈判 — 单体射击",
+      "W · 坏血病疗法 — 回复生命",
+      "E · 火药桶 — 减速",
+      "R · 加农炮幕 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "412",
+    "name_cn": "锤石",
+    "name_en": "Thresh",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "魂锁典狱长 · 辅助 / 坦克。基础技能关键词：减速、护甲、护盾、法术强度",
+    "abilities": [
+      "被动 · 地狱诅咒 — 法术强度、护甲",
+      "Q · 死亡判决 — 钩中目标、再次施放接近",
+      "W · 魂引之灯 — 护盾",
+      "E · 厄运钟摆 — 使目标沿指定方向位移",
+      "R · 幽冥监牢 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "42",
+    "name_cn": "库奇",
+    "name_en": "Corki",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "英勇投弹手 · 射手 / 法师。基础技能关键词：护甲、普通攻击、真实伤害、隐形、额外伤害、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 海克斯科技军备 — 真实伤害、普通攻击",
+      "Q · 磷光炸弹 — 魔法伤害、隐形",
+      "W · 瓦尔基里俯冲 — 冲向目标区域并留下烈焰",
+      "E · 格林机枪 — 护甲、魔法抗性",
+      "R · 火箭轰击 — 额外伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "420",
+    "name_cn": "俄洛伊",
+    "name_en": "Illaoi",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "海兽祭司 · 战士 / 坦克。基础技能关键词：治疗、物理伤害、跃向",
+    "abilities": [
+      "被动 · 古神先知 — 物理伤害、治疗",
+      "Q · 触手猛击 — 物理伤害",
+      "W · 严酷训诫 — 物理伤害、跃向",
+      "E · 灵魂试炼 — 拉出敌人灵魂",
+      "R · 过界信仰 — 物理伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "触手"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "421",
+    "name_cn": "雷克塞",
+    "name_en": "Rek'Sai",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空遁地兽 · 战士 / 坦克。基础技能关键词：击飞、回复生命、最大生命值、标记、物理伤害、真实伤害、移动速度、视野",
+    "abilities": [
+      "被动 · 艾克塞之怒 — 回复生命",
+      "Q · 女王之怒 / 猎物搜寻 — 物理伤害",
+      "W · 遁地 / 破土而出 — 击飞、移动速度、视野",
+      "E · 狂野之噬 / 挖掘隧道 — 物理伤害、真实伤害",
+      "R · 虚空猛冲 — 标记、最大生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "427",
+    "name_cn": "艾翁",
+    "name_en": "Ivern",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "翠神 · 辅助 / 法师。基础技能关键词：减速、召唤、护盾、禁锢、突进、魔法伤害",
+    "abilities": [
+      "被动 · 森林之友 — 基础被动的海斗替代效果待核实",
+      "Q · 根深敌固 — 禁锢、召唤、突进",
+      "W · 揠苗助攻 — 魔法伤害",
+      "E · 种豆得瓜 — 减速、护盾",
+      "R · 小菊！ — 召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "小菊"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "429",
+    "name_cn": "卡莉丝塔",
+    "name_en": "Kalista",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "复仇之矛 · 射手。基础技能关键词：传送、减速、击退、视野、额外伤害",
+    "abilities": [
+      "被动 · 武术姿态 — 攻击后可跳跃位移",
+      "Q · 穿刺 — 直线投矛",
+      "W · 哨兵 — 额外伤害、视野",
+      "E · 撕裂 — 减速",
+      "R · 命运的召唤 — 击退、传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "43",
+    "name_cn": "卡尔玛",
+    "name_en": "Karma",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "天启者 · 法师 / 辅助。基础技能关键词：冷却时间、召唤、护盾、治疗、禁锢、移动速度",
+    "abilities": [
+      "被动 · 聚能之炎 — 冷却时间",
+      "Q · 心灵烈焰 — 飞弹撞击后爆炸",
+      "W · 坚定不移 — 禁锢、治疗",
+      "E · 鼓舞 — 护盾、移动速度、召唤",
+      "R · 梵咒 — 强化下一次基础技能"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "432",
+    "name_cn": "巴德",
+    "name_en": "Bard",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "星界游神 · 辅助 / 法师。基础技能关键词：传送、减速、晕眩、治疗、法力值、移动速度、范围伤害、魔法伤害",
+    "abilities": [
+      "被动 · 旅者的召唤 — 魔法伤害、范围伤害、减速、移动速度、法力值",
+      "Q · 星界束缚 — 减速、晕眩",
+      "W · 游神圣坛 — 治疗",
+      "E · 神奇旅程 — 传送",
+      "R · 调和命运 — 区域凝滞"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "44",
+    "name_cn": "塔里克",
+    "name_en": "Taric",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "瓦洛兰之盾 · 辅助 / 坦克。基础技能关键词：免疫、冷却时间、护甲、护盾、晕眩、治疗、魔法伤害",
+    "abilities": [
+      "被动 · 正气凌人 — 魔法伤害、冷却时间",
+      "Q · 星光之触 — 治疗",
+      "W · 坚毅壁垒 — 护盾、护甲",
+      "E · 炫光 — 魔法伤害、晕眩",
+      "R · 宇宙之辉 — 免疫"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "45",
+    "name_cn": "维迦",
+    "name_en": "Veigar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "邪恶小法师 · 法师。基础技能关键词：冷却时间、召唤、层数、晕眩、法术强度、魔法伤害",
+    "abilities": [
+      "被动 · 超凡邪力 — 法术强度",
+      "Q · 黑暗祭祀 — 魔法伤害、法术强度",
+      "W · 黑暗物质 — 魔法伤害、层数、冷却时间、召唤",
+      "E · 扭曲空间 — 晕眩",
+      "R · 能量爆裂 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "48",
+    "name_cn": "特朗德尔",
+    "name_en": "Trundle",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "巨魔之王 · 战士 / 坦克。基础技能关键词：召唤、护甲、攻击力、攻击速度、最大生命值、治疗、移动速度",
+    "abilities": [
+      "被动 · 国王的贡品 — 治疗、最大生命值",
+      "Q · 利齿撕咬 — 移动速度、攻击力",
+      "W · 冰封领域 — 治疗、攻击速度、移动速度",
+      "E · 寒冰之柱 — 移动速度、召唤",
+      "R · 强权至上 — 护甲"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "497",
+    "name_cn": "洛",
+    "name_en": "Rakan",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "幻翎 · 辅助。基础技能关键词：击飞、护盾、治疗、移动速度、魅惑、魔法伤害",
+    "abilities": [
+      "被动 · 异色羽裳 — 护盾",
+      "Q · 微光飞翎 — 魔法伤害、治疗",
+      "W · 盛大登场 — 击飞",
+      "E · 轻舞成双 — 护盾",
+      "R · 惊鸿过隙 — 魔法伤害、魅惑、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "498",
+    "name_cn": "霞",
+    "name_en": "Xayah",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "逆羽 · 射手。基础技能关键词：攻击速度、禁锢、移动速度",
+    "abilities": [
+      "被动 · 锐切 — 施法后强化攻击并留下羽毛",
+      "Q · 双刃 — 投掷两枚羽刃",
+      "W · 致死羽衣 — 攻击速度、移动速度",
+      "E · 倒钩 — 禁锢",
+      "R · 暴风羽刃 — 升空并散射羽刃"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "5",
+    "name_cn": "赵信",
+    "name_en": "Xin Zhao",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "德邦总管 · 战士 / 坦克。基础技能关键词：减速、击退、击飞、攻击速度、治疗、额外伤害",
+    "abilities": [
+      "被动 · 果决 — 治疗、额外伤害",
+      "Q · 三重爪击 — 击飞、额外伤害",
+      "W · 风斩电刺 — 减速",
+      "E · 无畏冲锋 — 减速、攻击速度",
+      "R · 新月护卫 — 击退"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "50",
+    "name_cn": "斯维因",
+    "name_en": "Swain",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "诺克萨斯统领 · 法师 / 辅助。基础技能关键词：冷却时间、减速、最大生命值、治疗、禁锢、穿透",
+    "abilities": [
+      "被动 · 狂食鸦群 — 治疗、最大生命值",
+      "Q · 解脱之触 — 穿透",
+      "W · 帝国视界 — 减速",
+      "E · 永不复行 — 禁锢、冷却时间",
+      "R · 恶魔升华 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "51",
+    "name_cn": "凯特琳",
+    "name_en": "Caitlyn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "皮城女警 · 射手。基础技能关键词：减速、攻击距离、暴击、物理伤害、穿透、额外伤害",
+    "abilities": [
+      "被动 · 爆头 — 暴击、攻击距离、额外伤害",
+      "Q · 和平使者 — 物理伤害、穿透",
+      "W · 约德尔诱捕器 — 陷阱限制移动",
+      "E · 90口径绳网 — 减速",
+      "R · 让子弹飞 — 锁定单体远距离射击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "516",
+    "name_cn": "奥恩",
+    "name_en": "Ornn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "山隐之焰 · 坦克。基础技能关键词：减速、击飞、召唤、护甲",
+    "abilities": [
+      "被动 · 活体锻炉 — 护甲",
+      "Q · 火山突堑 — 减速",
+      "W · 风箱炎息 — 向前喷火、施加易碎",
+      "E · 炽烈冲锋 — 击飞",
+      "R · 熔铸之神的召唤 — 击飞、减速、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "517",
+    "name_cn": "塞拉斯",
+    "name_en": "Sylas",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "解脱者 · 法师 / 刺客。基础技能关键词：减速、攻击速度、治疗、突进、跃向、魔法伤害",
+    "abilities": [
+      "被动 · 破敌禁法 — 魔法伤害、攻击速度",
+      "Q · 锁链鞭击 — 减速",
+      "W · 弑君突刺 — 治疗、跃向",
+      "E · 潜掠/强掳 — 突进",
+      "R · 其人之道 — 窃取敌方大招"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "518",
+    "name_cn": "妮蔻",
+    "name_en": "Neeko",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "万花通灵 · 法师 / 辅助。基础技能关键词：击飞、定身、晕眩、禁锢、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 天生幻魅 — 定身",
+      "Q · 盛开花种 — 种子可连续爆炸",
+      "W · 两生花影 — 魔法伤害、移动速度",
+      "E · 缠结倒刺 — 禁锢",
+      "R · 怒放 — 击飞、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "523",
+    "name_cn": "厄斐琉斯",
+    "name_en": "Aphelios",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "残月之肃 · 射手。基础技能关键词：减速、召唤、标记、禁锢",
+    "abilities": [
+      "被动 · 传知者与真知者 — 召唤",
+      "Q · 武器技能 — 禁锢、减速、标记",
+      "W · 月相轮转 — 主副手切换",
+      "E · 武器队列系统 — 显示武器队列，无主动施放",
+      "R · 清辉夜凝 — 月光爆炸并触发主手效果"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "526",
+    "name_cn": "芮尔",
+    "name_en": "Rell",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "镕铁少女 · 坦克 / 辅助。基础技能关键词：击飞、护甲、护盾、攻击距离、攻击速度、晕眩、移动速度、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 溃敌沉力 — 魔法伤害、护甲、魔法抗性",
+      "Q · 裂阵 — 魔法伤害、晕眩、护盾",
+      "W · 驭铁术：轰落 — 击飞、护盾、攻击速度、移动速度、攻击距离、护甲、魔法抗性",
+      "E · 全速冲锋 — 魔法伤害、移动速度",
+      "R · 极涌 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "53",
+    "name_cn": "布里茨",
+    "name_en": "Blitzcrank",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "蒸汽机器人 · 坦克 / 辅助。基础技能关键词：减速、击飞、护盾、攻击速度、标记、沉默、法力值、移动速度",
+    "abilities": [
+      "被动 · 法力屏障 — 护盾、法力值",
+      "Q · 机械飞爪 — 抓取首个命中目标",
+      "W · 过载运转 — 减速、攻击速度、移动速度",
+      "E · 能量铁拳 — 击飞",
+      "R · 静电力场 — 沉默、护盾、标记"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "54",
+    "name_cn": "墨菲特",
+    "name_en": "Malphite",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "熔岩巨兽 · 坦克 / 法师。基础技能关键词：击飞、护甲、护盾、攻击速度、最大生命值、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 花岗岩护盾 — 护盾、最大生命值",
+      "Q · 地震碎片 — 移动速度",
+      "W · 雷霆拍击 — 强化攻击、范围震荡",
+      "E · 大地震颤 — 魔法伤害、攻击速度、护甲",
+      "R · 势不可挡 — 击飞"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "55",
+    "name_cn": "卡特琳娜",
+    "name_en": "Katarina",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不祥之刃 · 刺客 / 法师。基础技能关键词：冷却时间、弹射、移动速度、闪烁、魔法伤害",
+    "abilities": [
+      "被动 · 贪婪 — 魔法伤害、冷却时间",
+      "Q · 弹射之刃 — 弹射",
+      "W · 伺机待发 — 移动速度",
+      "E · 瞬步 — 闪烁",
+      "R · 死亡莲华 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "555",
+    "name_cn": "派克",
+    "name_en": "Pyke",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "血港鬼影 · 辅助 / 刺客。基础技能关键词：伪装、攻击力、晕眩、最大生命值、移动速度、突进、视野、闪烁",
+    "abilities": [
+      "被动 · 溺水之幸 — 攻击力、视野、最大生命值",
+      "Q · 透骨尖钉 — 近身刺击或蓄力拉回",
+      "W · 幽潭潜行 — 伪装、移动速度",
+      "E · 魅影浪洄 — 晕眩、突进",
+      "R · 涌泉之恨 — 闪烁"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "56",
+    "name_cn": "魔腾",
+    "name_en": "Nocturne",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "永恒梦魇 · 战士 / 刺客。基础技能关键词：冷却时间、恐惧、护盾、攻击力、攻击速度、普通攻击、治疗、物理伤害、移动速度、突进、视野",
+    "abilities": [
+      "被动 · 暗影之刃 — 物理伤害、治疗、普通攻击、冷却时间",
+      "Q · 梦魇之径 — 移动速度、攻击力",
+      "W · 黑暗庇护 — 护盾、攻击速度",
+      "E · 无言恐惧 — 恐惧",
+      "R · 鬼影重重 — 视野、突进"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "57",
+    "name_cn": "茂凯",
+    "name_en": "Maokai",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "扭曲树精 · 坦克 / 辅助。基础技能关键词：冷却时间、减速、击退、召唤、普通攻击、治疗、禁锢、突进、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 吸元秘术 — 治疗、普通攻击、冷却时间、额外伤害",
+      "Q · 荆棘重击 — 魔法伤害、击退、减速",
+      "W · 扭曲突刺 — 禁锢、突进",
+      "E · 树苗投掷 — 投出树苗，草丛强化",
+      "R · 自然之握 — 禁锢、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "树苗"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "58",
+    "name_cn": "雷克顿",
+    "name_en": "Renekton",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "荒漠屠夫 · 战士 / 坦克。基础技能关键词：护甲、护盾、晕眩、治疗、物理伤害、额外伤害、额外生命值",
+    "abilities": [
+      "被动 · 怒之领域 — 攻击产生怒气",
+      "Q · 巨鳄狂袭 — 物理伤害、治疗",
+      "W · 冷酷捕猎 — 物理伤害、晕眩、护盾",
+      "E · 横冲直撞 — 额外伤害、护甲",
+      "R · 终极统治 — 额外生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "59",
+    "name_cn": "嘉文四世",
+    "name_en": "Jarvan IV",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "德玛西亚皇子 · 战士 / 坦克。基础技能关键词：减速、击飞、召唤、护甲、护盾、攻击速度、物理伤害、穿透、跃向、魔法伤害",
+    "abilities": [
+      "被动 · 战争律动 — 物理伤害",
+      "Q · 巨龙撞击 — 物理伤害、击飞、护甲、穿透",
+      "W · 黄金圣盾 — 减速、护盾、召唤",
+      "E · 德邦军旗 — 魔法伤害、攻击速度",
+      "R · 天崩地裂 — 物理伤害、跃向"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6",
+    "name_cn": "厄加特",
+    "name_en": "Urgot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "无畏战车 · 战士 / 坦克。基础技能关键词：减速、护盾、物理伤害",
+    "abilities": [
+      "被动 · 回响烈焰 — 物理伤害",
+      "Q · 腐蚀电荷 — 物理伤害、减速",
+      "W · 净除 — 减速",
+      "E · 鄙弃 — 护盾",
+      "R · 超越死亡的恐惧 — 命中后可处决低血量目标"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "60",
+    "name_cn": "伊莉丝",
+    "name_en": "Elise",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "蜘蛛女皇 · 刺客 / 法师。基础技能关键词：召唤、攻击距离、攻击速度、晕眩、治疗、潜行、移动速度、视野、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 蜘蛛女皇 — 魔法伤害",
+      "Q · 神经毒素 / 剧毒之蜇 — 按形态和目标生命状态造成伤害",
+      "W · 自爆蜘蛛 / 掠行狂暴 — 攻击速度、召唤",
+      "E · 结茧 / 盘丝 — 晕眩、治疗、潜行、额外伤害、视野",
+      "R · 蜘蛛形态 — 移动速度、攻击距离"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "小蜘蛛"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "61",
+    "name_cn": "奥莉安娜",
+    "name_en": "Orianna",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "发条魔灵 · 法师 / 辅助。基础技能关键词：减速、护甲、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 发条协奏 — 魔法伤害",
+      "Q · 指令：攻击 — 魔法伤害",
+      "W · 指令：杂音 — 魔法伤害、减速",
+      "E · 指令：防卫 — 魔法伤害、护甲、魔法抗性",
+      "R · 指令：冲击波 — 魔法伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "62",
+    "name_cn": "孙悟空",
+    "name_en": "Wukong",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "齐天大圣 · 战士 / 坦克。基础技能关键词：击飞、叠加、护甲、最大生命值、移动速度、突进、隐形、额外伤害",
+    "abilities": [
+      "被动 · 金刚不坏 — 叠加、护甲、最大生命值",
+      "Q · 粉碎打击 — 额外伤害、护甲",
+      "W · 真假猴王 — 隐形、突进",
+      "E · 腾云突击 — 突进",
+      "R · 大闹天宫 — 击飞、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "63",
+    "name_cn": "布兰德",
+    "name_en": "Brand",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "复仇焰魂 · 法师 / 辅助。基础技能关键词：减速、叠加、晕眩、法力值、魔法伤害",
+    "abilities": [
+      "被动 · 炽热之焰 — 叠加、法力值",
+      "Q · 火焰烙印 — 魔法伤害、晕眩",
+      "W · 烈焰之柱 — 魔法伤害",
+      "E · 烈火燃烧 — 魔法伤害",
+      "R · 烈焰风暴 — 魔法伤害、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "64",
+    "name_cn": "李青",
+    "name_en": "Lee Sin",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "盲僧 · 战士 / 刺客。基础技能关键词：击退、击飞、护盾、物理伤害、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 疾风骤雨 — 施法后强化后续两次攻击",
+      "Q · 天音波/回音击 — 物理伤害",
+      "W · 金钟罩/铁布衫 — 护盾",
+      "E · 天雷破/摧筋断骨 — 魔法伤害、移动速度",
+      "R · 猛龙摆尾 — 物理伤害、击飞、击退"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "67",
+    "name_cn": "薇恩",
+    "name_en": "Vayne",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暗夜猎手 · 射手 / 刺客。基础技能关键词：冷却时间、击退、攻击力、晕眩、最大生命值、真实伤害、移动速度、隐形、额外伤害",
+    "abilities": [
+      "被动 · 暗夜猎手 — 移动速度",
+      "Q · 闪避突袭 — 额外伤害",
+      "W · 圣银弩箭 — 真实伤害、最大生命值",
+      "E · 恶魔审判 — 击退、晕眩、额外伤害",
+      "R · 终极时刻 — 隐形、移动速度、冷却时间、攻击力"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "68",
+    "name_cn": "兰博",
+    "name_en": "Rumble",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "机械公敌 · 战士 / 法师。基础技能关键词：减速、护盾、攻击速度、普通攻击、移动速度、额外伤害、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 机械重组 — 普通攻击、攻击速度、额外伤害",
+      "Q · 纵火盛宴 — 持续锥形喷火",
+      "W · 破碎护盾 — 护盾、移动速度",
+      "E · 电子鱼叉 — 魔法伤害、减速、魔法抗性",
+      "R · 恒温灼烧 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "69",
+    "name_cn": "卡西奥佩娅",
+    "name_en": "Cassiopeia",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "魔蛇之拥 · 法师。基础技能关键词：减速、晕眩、治疗、法力值、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 优雅蛇行 — 移动速度",
+      "Q · 瘟毒爆炸 — 移动速度",
+      "W · 剧毒迷雾 — 减速",
+      "E · 双生毒牙 — 治疗、额外伤害、法力值",
+      "R · 石化凝视 — 减速、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "7",
+    "name_cn": "乐芙兰",
+    "name_en": "LeBlanc",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "诡术妖姬 · 刺客 / 法师。基础技能关键词：冷却时间、最大生命值、标记、禁锢、隐形、魔法伤害",
+    "abilities": [
+      "被动 · 镜花水月 — 隐形、最大生命值",
+      "Q · 恶意魔印 — 魔法伤害、冷却时间、标记",
+      "W · 魔影迷踪 — 位移并伤害落点附近敌人",
+      "E · 幻影锁链 — 魔法伤害、禁锢",
+      "R · 故技重施 — 复制施放技能"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "711",
+    "name_cn": "薇古丝",
+    "name_en": "Vex",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "愁云使者 · 法师。基础技能关键词：冲刺、冷却时间、减速、召唤、恐惧、护盾、标记、额外伤害",
+    "abilities": [
+      "被动 · 终焉暮气 — 恐惧、冲刺、冷却时间、标记、额外伤害",
+      "Q · 寒心波云 — 飞行途中加速的弹体",
+      "W · 生人勿近 — 护盾",
+      "E · 溟濛渐染 — 减速、召唤",
+      "R · 愁煞 — 冲刺、标记"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "72",
+    "name_cn": "斯卡纳",
+    "name_en": "Skarner",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "上古领主 · 坦克 / 战士。基础技能关键词：减速、压制、护盾、晕眩、普通攻击、最大生命值、魔法伤害",
+    "abilities": [
+      "被动 · 战栗 — 魔法伤害、普通攻击、最大生命值",
+      "Q · 撼地 / 擎天 — 举石强化攻击",
+      "W · 震地壁垒 — 减速、护盾",
+      "E · 以绪塔尔冲击 — 晕眩",
+      "R · 毒刺贯体 — 压制"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "74",
+    "name_cn": "黑默丁格",
+    "name_en": "Heimerdinger",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "大发明家 · 法师 / 辅助。基础技能关键词：减速、晕眩、移动速度、穿透",
+    "abilities": [
+      "被动 · 海克斯科技亲和 — 移动速度",
+      "Q · H-28 G 进化炮台 — 穿透",
+      "W · 海克斯科技微型导弹 — 多枚导弹集中轰击",
+      "E · CH-2电子风暴手雷 — 减速、晕眩",
+      "R · 升级！！！ — 升级下一次基础技能"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "炮台"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "75",
+    "name_cn": "内瑟斯",
+    "name_en": "Nasus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "沙漠死神 · 战士 / 坦克。基础技能关键词：冷却时间、护甲、攻击距离、攻击速度、生命偷取、移动速度、额外生命值、魔法抗性",
+    "abilities": [
+      "被动 · 吞噬灵魂 — 生命偷取",
+      "Q · 汲魂痛击 — 击杀目标永久强化技能",
+      "W · 枯萎 — 攻击速度、移动速度",
+      "E · 灵魂烈焰 — 区域伤害、削弱防御",
+      "R · 死神降临 — 攻击距离、冷却时间、护甲、魔法抗性、额外生命值"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "76",
+    "name_cn": "奈德丽",
+    "name_en": "Nidalee",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "狂野女猎手 · 刺客 / 法师。基础技能关键词：引导、攻击速度、治疗、移动速度、视野",
+    "abilities": [
+      "被动 · 寻觅 — 移动速度、视野",
+      "Q · 标枪投掷 / 推倒 — 人形远程投矛、美洲狮形态近身攻击",
+      "W · 丛林伏击 / 猛扑 — 视野",
+      "E · 野性奔腾 / 挥击 — 治疗、攻击速度、引导",
+      "R · 美洲狮形态 — 切换形态及技能组"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "77",
+    "name_cn": "乌迪尔",
+    "name_en": "Udyr",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "兽灵行者 · 战士 / 坦克。基础技能关键词：免疫、减速、召唤、回复生命、定身、护盾、攻击速度、晕眩、最大生命值、治疗、物理伤害、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 众灵纽带 — 攻击速度",
+      "Q · 狂暴爪击 — 物理伤害、攻击速度、召唤",
+      "W · 坚铁甲胄 — 护盾、治疗、回复生命、最大生命值",
+      "E · 踏火蛮冲 — 定身、晕眩、免疫、移动速度",
+      "R · 极凌飓风 — 减速、额外伤害、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "777",
+    "name_cn": "永恩",
+    "name_en": "Yone",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "封魔剑魂 · 战士 / 刺客。基础技能关键词：冲刺、冷却时间、击飞、护盾、攻击速度、暴击、移动速度、闪烁、魔法伤害",
+    "abilities": [
+      "被动 · 狩人之道 — 魔法伤害、暴击",
+      "Q · 错玉切 — 击飞、冲刺",
+      "W · 凛神斩 — 护盾、攻击速度、冷却时间",
+      "E · 破障之锋 — 移动速度",
+      "R · 封尘绝念斩 — 闪烁"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "78",
+    "name_cn": "波比",
+    "name_en": "Poppy",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "圣锤之毅 · 坦克 / 战士。基础技能关键词：减速、击飞、引导、护甲、护盾、晕眩、移动速度、突进、魔法抗性",
+    "abilities": [
+      "被动 · 钢铁大使 — 护盾",
+      "Q · 圣锤猛击 — 减速",
+      "W · 坚定风采 — 减速、移动速度、护甲、魔法抗性、突进",
+      "E · 英勇冲锋 — 晕眩",
+      "R · 持卫的裁决 — 击飞、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "79",
+    "name_cn": "古拉加斯",
+    "name_en": "Gragas",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "酒桶 · 战士 / 法师。基础技能关键词：击退、晕眩、普通攻击、治疗、移动速度",
+    "abilities": [
+      "被动 · 欢乐时光 — 治疗",
+      "Q · 滚动酒桶 — 移动速度",
+      "W · 醉酒狂暴 — 普通攻击",
+      "E · 肉弹冲击 — 晕眩",
+      "R · 爆破酒桶 — 击退"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "799",
+    "name_cn": "安蓓萨",
+    "name_en": "Ambessa",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "铁血狼母 · 战士 / 刺客。基础技能关键词：冲刺、减速、压制、护盾、攻击距离、攻击速度、晕眩、额外伤害",
+    "abilities": [
+      "被动 · 龙犬诡步 — 冲刺、攻击速度、攻击距离",
+      "Q · 暗袭 / 裂斩 — 额外伤害",
+      "W · 铁令 — 护盾、额外伤害",
+      "E · 血戮 — 减速、冲刺",
+      "R · 公开处刑 — 压制、晕眩"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "8",
+    "name_cn": "弗拉基米尔",
+    "name_en": "Vladimir",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "猩红收割者 · 法师 / 战士。基础技能关键词：减速、叠加、治疗、法术强度、魔法伤害",
+    "abilities": [
+      "被动 · 血色契约 — 叠加、法术强度",
+      "Q · 鲜血转换 — 治疗",
+      "W · 血红之池 — 减速",
+      "E · 血之潮汐 — 消耗生命蓄力",
+      "R · 血之瘟疫 — 魔法伤害、治疗"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "80",
+    "name_cn": "潘森",
+    "name_en": "Pantheon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不屈之枪 · 战士 / 刺客。基础技能关键词：免疫、晕眩、跃向",
+    "abilities": [
+      "被动 · 矢志不退 — 多次攻击或施法后强化技能",
+      "Q · 贯星长枪 — 近身戳刺或远投",
+      "W · 斗盾跃击 — 晕眩、跃向",
+      "E · 神佑枪阵 — 免疫",
+      "R · 大荒星陨 — 远距离跃迁、降落打击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "800",
+    "name_cn": "梅尔",
+    "name_en": "Mel",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "流光镜影 · 法师 / 辅助。基础技能关键词：冷却时间、减速、叠加、层数、护盾、持续伤害、禁锢、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 灼灼之光 — 叠加、层数",
+      "Q · 耀光弹幕 — 魔法伤害、冷却时间",
+      "W · 灵魂折镜 — 护盾、移动速度",
+      "E · 阳炎涡旋 — 持续伤害、禁锢、减速",
+      "R · 鎏金蚀日 — 层数、额外伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "804",
+    "name_cn": "芸阿娜",
+    "name_en": "Yunara",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不破之誓 · 射手。基础技能关键词：冲刺、减速、攻击速度、暴击、移动速度、魔法伤害",
+    "abilities": [
+      "被动 · 初生之誓 — 魔法伤害、暴击",
+      "Q · 灵蕴拳 — 攻击速度",
+      "W · 善恶轮 | 寂灭掌 — 减速",
+      "E · 明踪步 | 夜影翻 — 冲刺、移动速度",
+      "R · 定圣诀 — 变身并升级基础技能"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "805",
+    "name_cn": "洛克",
+    "name_en": "Locke",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "灰烬驱魔人 · 刺客 / 法师。基础技能关键词：传送、冲刺、攻击速度、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 圣银穿心 — 魔法伤害",
+      "Q · 伏魔三钉 — 额外伤害",
+      "W · 灵焰仪式 — 攻击速度、移动速度",
+      "E · 灰猎无影 — 冲刺、传送",
+      "R · 万魔狱 — 范围伤害、条件处决"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "81",
+    "name_cn": "伊泽瑞尔",
+    "name_en": "Ezreal",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "探险家 · 射手 / 法师。基础技能关键词：传送、冷却时间、叠加、攻击速度、蓄力",
+    "abilities": [
+      "被动 · 咒能高涨 — 攻击速度、叠加",
+      "Q · 秘术射击 — 冷却时间",
+      "W · 精华跃动 — 法球附着、后续引爆",
+      "E · 奥术跃迁 — 传送",
+      "R · 精准弹幕 — 蓄力"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "82",
+    "name_cn": "莫德凯撒",
+    "name_en": "Mordekaiser",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "铁铠冥魂 · 战士 / 法师。基础技能关键词：复活、护盾、治疗、移动速度",
+    "abilities": [
+      "被动 · 黑暗起兮 — 移动速度",
+      "Q · 破灭之锤 — 范围重击",
+      "W · 不坏之身 — 护盾、治疗",
+      "E · 断魂一扼 — 区域拉拽",
+      "R · 轮回绝境 — 复活"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "83",
+    "name_cn": "约里克",
+    "name_en": "Yorick",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "牧魂人 · 战士 / 坦克。基础技能关键词：减速、召唤、护甲、标记、治疗、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 牧魂人 — 召唤",
+      "Q · 临终仪式 — 治疗、额外伤害",
+      "W · 暗灵缠身 — 召唤",
+      "E · 哀伤之雾 — 减速、移动速度、标记、护甲、召唤",
+      "R · 海屿悼词 — 额外伤害、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "雾行者",
+      "迷雾室女"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "84",
+    "name_cn": "阿卡丽",
+    "name_en": "Akali",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "离群之刺 · 刺客。基础技能关键词：减速、攻击力、标记、法术强度、移动速度、突进、隐形、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 我流忍法！潜龙印 — 技能命中英雄后生成圆环",
+      "Q · 我流奥义！寒影 — 减速、法术强度、攻击力",
+      "W · 我流奥义！霞阵 — 隐形、移动速度",
+      "E · 我流奥义！隼舞 — 魔法伤害、标记、额外伤害、突进",
+      "R · 我流秘奥义！表里杀缭乱 — 突进"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "85",
+    "name_cn": "凯南",
+    "name_en": "Kennen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "狂暴之心 · 法师。基础技能关键词：召唤、攻击速度、晕眩、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 【忍法！雷缚印】 — 晕眩",
+      "Q · 奥义！千鸟 — 手里剑命中首个敌人",
+      "W · 奥义！电刃 — 额外伤害",
+      "E · 奥义！雷铠 — 攻击速度、移动速度",
+      "R · 秘奥义！万雷天牢引 — 魔法伤害、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "86",
+    "name_cn": "盖伦",
+    "name_en": "Garen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "德玛西亚之力 · 战士 / 坦克。基础技能关键词：减速、召唤、护甲、护盾、沉默、物理伤害、移动速度、额外伤害、魔法抗性",
+    "abilities": [
+      "被动 · 坚韧 — 脱离伤害后持续回血",
+      "Q · 致命打击 — 沉默、减速、移动速度、额外伤害",
+      "W · 勇气 — 护盾、护甲、魔法抗性",
+      "E · 审判 — 物理伤害",
+      "R · 德玛西亚正义 — 召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "875",
+    "name_cn": "瑟提",
+    "name_en": "Sett",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "腕豪 · 战士 / 坦克。基础技能关键词：减速、护盾、晕眩、普通攻击、最大生命值、物理伤害、真实伤害、移动速度、额外伤害",
+    "abilities": [
+      "被动 · 沙场豪情 — 普通攻击",
+      "Q · 屈人之威 — 移动速度、额外伤害、最大生命值",
+      "W · 蓄意轰拳 — 物理伤害、真实伤害、护盾",
+      "E · 强手裂颅 — 减速、晕眩",
+      "R · 叹为观止 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "876",
+    "name_cn": "莉莉娅",
+    "name_en": "Lillia",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "含羞蓓蕾 · 战士 / 法师。基础技能关键词：减速、最大生命值、真实伤害、移动速度、额外伤害、魔法伤害",
+    "abilities": [
+      "被动 · 梦满枝 — 最大生命值",
+      "Q · 飞花挞 — 魔法伤害、真实伤害、移动速度",
+      "W · 惊惶木 — 区域打击，中心强化",
+      "E · 流涡种 — 减速",
+      "R · 夜阑谣 — 额外伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "887",
+    "name_cn": "格温",
+    "name_en": "Gwen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "灵罗娃娃 · 战士。基础技能关键词：冲刺、冷却时间、减速、召唤、攻击特效、攻击距离、攻击速度、治疗、真实伤害、魔法伤害",
+    "abilities": [
+      "被动 · 千穿百孔 — 魔法伤害、治疗",
+      "Q · 快刀剪乱 — 魔法伤害、真实伤害",
+      "W · 丝缕缠流 — 召唤",
+      "E · 断续疾走 — 魔法伤害、冲刺、攻击特效、攻击速度、攻击距离、冷却时间",
+      "R · 引针簇射 — 魔法伤害、减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "888",
+    "name_cn": "烈娜塔 · 戈拉斯克",
+    "name_en": "Renata Glasc",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "炼金男爵 · 辅助 / 法师。基础技能关键词：减速、护盾、标记、禁锢、额外伤害",
+    "abilities": [
+      "被动 · 物尽其用 — 标记、额外伤害",
+      "Q · 铁腕竞合 — 禁锢",
+      "W · 及时救难 — 强化队友、延缓死亡",
+      "E · 忠诚激励 — 减速、护盾",
+      "R · 恶意收购 — 波形攻击、狂暴"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "89",
+    "name_cn": "蕾欧娜",
+    "name_en": "Leona",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "曙光女神 · 坦克 / 辅助。基础技能关键词：减速、召唤、护甲、晕眩、普通攻击、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 日光 — 魔法伤害",
+      "Q · 破晓之盾 — 魔法伤害、晕眩、普通攻击",
+      "W · 日蚀 — 魔法伤害、护甲、魔法抗性",
+      "E · 天顶之刃 — 魔法伤害",
+      "R · 日炎耀斑 — 减速、晕眩、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "893",
+    "name_cn": "阿萝拉",
+    "name_en": "Aurora",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "双界灵兔 · 法师 / 刺客。基础技能关键词：传送、减速、治疗、移动速度、隐形",
+    "abilities": [
+      "被动 · 驱灵奇术 — 治疗",
+      "Q · 飞去来咒 — 穿行飞弹施加诅咒",
+      "W · 灵纱洞开 — 隐形、移动速度",
+      "E · 怪奇喷涌 — 减速",
+      "R · 双界合一 — 减速、传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "895",
+    "name_cn": "尼菈",
+    "name_en": "Nilah",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不羁之悦 · 战士 / 刺客。基础技能关键词：冲刺、护盾、攻击距离、治疗、移动速度",
+    "abilities": [
+      "被动 · 喜色川流 — 护盾、治疗",
+      "Q · 游刃万变 — 攻击距离",
+      "W · 轻纱飞漾 — 移动速度",
+      "E · 纵情逐流 — 冲刺",
+      "R · 神恩激荡 — 周围鞭击"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "897",
+    "name_cn": "奎桑提",
+    "name_en": "K'Sante",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "纳祖芒荣耀 · 坦克 / 战士。基础技能关键词：冲刺、冷却时间、减速、击退、护盾、晕眩、标记、治疗、蓄力",
+    "abilities": [
+      "被动 · 血性本能 — 标记",
+      "Q · 无双陀斧 — 减速、冷却时间",
+      "W · 辟路先锋 — 击退、晕眩、冲刺、蓄力",
+      "E · 大步驰援 — 护盾、冲刺、冷却时间",
+      "R · 傲岸雄姿 — 击退、治疗、冲刺"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "9",
+    "name_cn": "费德提克",
+    "name_en": "Fiddlesticks",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "远古恐惧 · 法师 / 辅助。基础技能关键词：减速、恐惧、沉默",
+    "abilities": [
+      "被动 · 巫骇草人 — 饰品改为草间人",
+      "Q · 恐惧 — 恐惧",
+      "W · 五骨丰登 — 范围吸取生命",
+      "E · 夜割 — 沉默、减速",
+      "R · 群鸦风暴 — 持续范围鸦群伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "90",
+    "name_cn": "玛尔扎哈",
+    "name_en": "Malzahar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "虚空先知 · 法师。基础技能关键词：传送、免疫、压制、召唤、引导、持续伤害、沉默、法力值、魔法伤害",
+    "abilities": [
+      "被动 · 虚空穿越 — 免疫",
+      "Q · 虚空召唤 — 魔法伤害、沉默、传送",
+      "W · 虚空虫群 — 召唤",
+      "E · 煞星幻象 — 持续伤害、法力值",
+      "R · 冥府之握 — 压制、引导"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "虚灵"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "901",
+    "name_cn": "斯莫德",
+    "name_en": "Smolder",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "炽炎雏龙 · 射手 / 法师。基础技能关键词：减速、召唤、层数、额外伤害",
+    "abilities": [
+      "被动 · 龙之研习 — 层数",
+      "Q · 超级灼热龙息 — 层数",
+      "W · 阿嚏！ — 喷嚏命中后爆炸",
+      "E · 扑棱，扑棱，扑棱！ — 飞越地形、优先攻击低血量目标",
+      "R · 妈----！ — 减速、额外伤害、召唤"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "902",
+    "name_cn": "米利欧",
+    "name_en": "Milio",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "明烛 · 辅助 / 法师。基础技能关键词：减速、击退、护盾、攻击距离、治疗、移动速度",
+    "abilities": [
+      "被动 · 热情洋溢！ — 强化队友下一次攻击或技能",
+      "Q · 火爆飞踢 — 击退、减速",
+      "W · 依依不舍 — 治疗、攻击距离",
+      "E · 融融情谊 — 护盾、移动速度",
+      "R · 生生不息 — 治疗"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "904",
+    "name_cn": "亚恒",
+    "name_en": "Zaahen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "不落魔锋 · 战士。基础技能关键词：冲刺、击飞、复活、层数、攻击力、治疗、额外伤害",
+    "abilities": [
+      "被动 · 不落之志 — 复活、层数、攻击力",
+      "Q · 暗裔长刀 — 击飞、治疗、额外伤害",
+      "W · 厄影回锋 — 定向刺击后拉回敌人",
+      "E · 赤金突袭 — 冲刺",
+      "R · 大赦 — 治疗"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "91",
+    "name_cn": "泰隆",
+    "name_en": "Talon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "刀锋之影 · 刺客。基础技能关键词：冷却时间、减速、叠加、持续伤害、流血、物理伤害、移动速度、跃向、隐形、额外伤害",
+    "abilities": [
+      "被动 · 刀锋之末 — 持续伤害、叠加、流血",
+      "Q · 诺克萨斯式外交 — 跃向、冷却时间",
+      "W · 斩草除根 — 物理伤害、减速、额外伤害",
+      "E · 刺客之道 — 冷却时间",
+      "R · 暗影突袭 — 物理伤害、隐形、移动速度"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "910",
+    "name_cn": "彗",
+    "name_en": "Hwei",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "异画师 · 法师 / 辅助。基础技能关键词：减速、魔法伤害",
+    "abilities": [
+      "被动 · 落款 — 魔法伤害",
+      "Q · 主题：灾 — 伤害类绘法",
+      "W · 主题：靖 — 支援类绘法",
+      "E · 主题：悚 — 控制类绘法",
+      "R · 焚心绚华绘 — 减速"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "92",
+    "name_cn": "锐雯",
+    "name_en": "Riven",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "放逐之刃 · 战士 / 刺客。基础技能关键词：击飞、攻击力、晕眩、普通攻击、额外伤害",
+    "abilities": [
+      "被动 · 符文之刃 — 普通攻击、额外伤害",
+      "Q · 折翼之舞 — 击飞",
+      "W · 震魂怒吼 — 晕眩",
+      "E · 勇往直前 — 短距离冲锋并格挡伤害",
+      "R · 放逐之锋 — 攻击力"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "950",
+    "name_cn": "纳亚菲利",
+    "name_en": "Naafiri",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "百裂冥犬 · 刺客 / 战士。基础技能关键词：冲刺、护盾、攻击力、流血、移动速度、跃向、额外伤害",
+    "abilities": [
+      "被动 · 狂烈种群 — 生成犬群协同攻击",
+      "Q · 暗裔犬牙 — 跃向、额外伤害、流血",
+      "W · 暴吼 — 移动速度、攻击力",
+      "E · 剔骨本能 — 冲刺",
+      "R · 猎狗血性 — 护盾、冲刺"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": [
+      "狗群伙伴"
+    ]
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "96",
+    "name_cn": "克格莫",
+    "name_en": "Kog'Maw",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "深渊巨口 · 射手 / 法师。基础技能关键词：减速、护甲、攻击特效、最大生命值、法力值、真实伤害、视野、魔法伤害、魔法抗性",
+    "abilities": [
+      "被动 · 来自艾卡西亚的惊喜 — 真实伤害",
+      "Q · 腐蚀唾液 — 魔法伤害、护甲、魔法抗性",
+      "W · 生化弹幕 — 魔法伤害、攻击特效、最大生命值",
+      "E · 虚空淤泥 — 减速",
+      "R · 活体大炮 — 魔法伤害、法力值、视野"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "98",
+    "name_cn": "慎",
+    "name_en": "Shen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "暮光之眼 · 坦克。基础技能关键词：传送、冲刺、冷却时间、减速、嘲讽、护盾、最大生命值、额外伤害",
+    "abilities": [
+      "被动 · 忍法！气合盾 — 护盾、冷却时间",
+      "Q · 奥义！暮临 — 减速、额外伤害、最大生命值",
+      "W · 奥义！魂佑 — 魂刃附近保护友军免受普攻",
+      "E · 奥义！影缚 — 嘲讽、冲刺",
+      "R · 秘奥义！慈悲度魂落 — 护盾、传送"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": false
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "99",
+    "name_cn": "拉克丝",
+    "name_en": "Lux",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "evidence_ids": [
+      "heroes",
+      "hero",
+      "en_USchampionFull"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "光辉女郎 · 法师 / 辅助。基础技能关键词：减速、魔法伤害",
+    "abilities": [
+      "被动 · 光芒四射 — 魔法伤害",
+      "Q · 光之束缚 — 最多束缚两个目标",
+      "W · 曲光屏障 — 往返魔杖保护队友",
+      "E · 透光奇点 — 减速",
+      "R · 终极闪光 — 蓄能后直线范围伤害"
+    ],
+    "balance_adjustments": [],
+    "uses_mana": true,
+    "combat_summons": []
+  }
+]

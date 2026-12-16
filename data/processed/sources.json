@@ -1,0 +1,234 @@
+[
+  {
+    "id": "kiwi",
+    "title": "腾讯 · 海克斯大乱斗强化表（动态地址）",
+    "url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "2a894531970eca6274806b6d4fde44c1f8b87ca588b6bbae2adf0f951ad8f0fe"
+  },
+  {
+    "id": "hero",
+    "title": "腾讯 · 英雄及检索词",
+    "url": "https://game.gtimg.cn/images/lol/act/img/js/heroList/hero_list.js",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "updated_at": "2026-12-09 16:29:55",
+    "sha256": "52b5408f75675cd3198f06917a807224f7b6d5655a71011bd8e6272b1f155a0b"
+  },
+  {
+    "id": "zh_CNchampionFull",
+    "title": "Riot Data Dragon 16.24.1 · 简中英雄",
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "1e933d333c1a7c5b95d7e9c878f7baaa0338b6d3d80a8f224d06f939e4e7872e"
+  },
+  {
+    "id": "zh_CNitem",
+    "title": "Riot Data Dragon 16.24.1 · 简中装备",
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "aa5ee972edc2e097fd6457ebfdffaba5bb82d407fc9339f53362b3386dec5f7a"
+  },
+  {
+    "id": "en_USchampionFull",
+    "title": "Riot Data Dragon 16.24.1 · 英文英雄",
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/championFull.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "2066acb17de237b49ded27069a28c526c5d0226d119527fac42a3c21f48654c2"
+  },
+  {
+    "id": "en_USitem",
+    "title": "Riot Data Dragon 16.24.1 · 英文装备",
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/item.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "3dcf9d7459ac6d05e3c3611aee1015700e603d9f85ca8a4c5346aa722d5faa68"
+  },
+  {
+    "id": "defaultcherry-augments",
+    "title": "CommunityDragon 16.24 · 英文强化 ID 对照（仅取已核对 KIWI 条目）",
+    "url": "https://raw.communitydragon.org/16.24/plugins/rcp-be-lol-game-data/global/default/v1/cherry-augments.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "3368c9963cb133823128899520457996f5aa37faf97bf4a2fe5e8a5715f406d5"
+  },
+  {
+    "id": "zh_cncherry-augments",
+    "title": "CommunityDragon 16.24 · 简中强化 ID 对照（仅取已核对 KIWI 条目）",
+    "url": "https://raw.communitydragon.org/16.24/plugins/rcp-be-lol-game-data/global/zh_cn/v1/cherry-augments.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "f30734d038a87e8549e63768302f9a5e9f64a3b4411e4523649dc8365e654e2a"
+  },
+  {
+    "id": "strings",
+    "title": "CommunityDragon 16.24 · 国服文本（仅查装备升级词条）",
+    "url": "https://raw.communitydragon.org/16.24/game/zh_cn/data/menu/en_us/lol.stringtable.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "304bbf30645153ec34da134525d493601f7d21c73fddc204c7b9079dc4f59c9f"
+  },
+  {
+    "id": "t22",
+    "title": "腾讯 · 26.22 国服更新公告，海克斯大乱斗小节",
+    "url": "https://lol.qq.com/gicp/news/410/37101296.html",
+    "patch": "26.22",
+    "checked_at": "2026-12-15",
+    "sha256": "15eff28726cfc940444fdf789734fcda25288abc32f5dcb7e8c3867d600ba1a4"
+  },
+  {
+    "id": "t23",
+    "title": "腾讯 · 26.23 国服更新公告，海克斯大乱斗小节",
+    "url": "https://lol.qq.com/gicp/news/410/37102797.html",
+    "patch": "26.23",
+    "checked_at": "2026-12-15",
+    "sha256": "d94dd55bc461f9d08cc170faee8a1d66f2b26bae65681dd52b53be05312e6972"
+  },
+  {
+    "id": "t24",
+    "title": "腾讯 · 26.24 国服更新公告，海克斯大乱斗小节",
+    "url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "470059f30e47643a79a15d2c125e6333d42d07ff711674f2daeacbf4dfddd4f9"
+  },
+  {
+    "id": "riot20",
+    "title": "Riot · 26.20 ARAM: Mayhem 版本说明",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-20-notes/",
+    "patch": "26.20",
+    "checked_at": "2026-12-15",
+    "sha256": "049b8e8856fb94fdf316c9d75a642a915370bf762c71dfbc0b98df45d7114cb2"
+  },
+  {
+    "id": "riot21",
+    "title": "Riot · 26.21 ARAM: Mayhem 版本说明",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-21-notes/",
+    "patch": "26.21",
+    "checked_at": "2026-12-15",
+    "sha256": "13cad04637ca9978a2c067b506c1eff4ffd7f7dcc89a8783d6f8178cffd931e0"
+  },
+  {
+    "id": "riot22",
+    "title": "Riot · 26.22 ARAM: Mayhem 版本说明",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-22-notes/",
+    "patch": "26.22",
+    "checked_at": "2026-12-15",
+    "sha256": "21b6dff30650c5ce1b81ffa33f37d6b1311402cbe8650bc73e84122fd8e5cd42"
+  },
+  {
+    "id": "riot23",
+    "title": "Riot · 26.23 ARAM: Mayhem 版本说明",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-23-notes/",
+    "patch": "26.23",
+    "checked_at": "2026-12-15",
+    "sha256": "e47bf621ea4e286e945e9390d3e27df2588342c15938dbd0a0c5a0b212fdab7a"
+  },
+  {
+    "id": "riot24",
+    "title": "Riot · 26.24 ARAM: Mayhem 版本说明",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-24-notes/",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "3a15c1894f342f79cae3abcd61f421250c845e13ac06a7a3a803e60f18146b30"
+  },
+  {
+    "id": "tagdata",
+    "title": "AramHex · 七区样本说明及校验清单",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/meta.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "d3bdffa40a1ac2faa7f25ba4a465bda53ab832dc8868816680199437a721893b",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "heroes",
+    "title": "AramHex · 英雄出场",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "875c361417b801cd5a36cdbbf9d5f2dc1cd3cf263d0cd911d875acdac3f22888",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "ghaug",
+    "title": "AramHex · 强化持有记录",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "3c4a9315a859756f5fbf58ece220f65559af2505830fa7cbd2c8d61ac3e4f222",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "augments",
+    "title": "AramHex · 强化名称及品质",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/augments.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "51c487b33dda8e59954720df759a968465291a90149a1f898fe99ac88e111a78",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "item_metadata",
+    "title": "AramHex · 装备分类",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/item_metadata.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "c80d2ab69e70e5b69b209903c1fabe277209bf0df7de741ff21344d8ed6861af",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "hero_item_holdings",
+    "title": "AramHex · 装备持有",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_item_holdings.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "495d2a4e22f8310c917a016edeb0c3de52d58f5d2f22f5a4d4fffcd23207f223",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "hero_items",
+    "title": "AramHex · 常用成装",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "e289ca6d07699c7423475be6d16189b58eddaa13f309246dd9c49aaf597cade0",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-13 11:00"
+  },
+  {
+    "id": "builds",
+    "title": "AramHex · 历史三件套（沿用16.23）",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/core_builds.json",
+    "patch": "26.23",
+    "checked_at": "2026-12-15",
+    "sha256": "630051beb7ee4fd4296d9601cbcf34a8adf7513d05338205ef7590a3b4c0d9e1",
+    "attribution": "海克斯大乱斗统计数据（github.com/czgreat/aramhex-data），CC BY-NC 4.0，已筛选与整理",
+    "updated_at": "2026-12-08 08:00"
+  },
+  {
+    "id": "wiki",
+    "title": "League of Legends Wiki · 模式基础规则（动态页面）",
+    "url": "https://wiki.leagueoflegends.com/en-us/ARAM%3A_Mayhem",
+    "patch": "26.24",
+    "checked_at": "2026-12-15"
+  },
+  {
+    "id": "policy",
+    "title": "AramHex · 数据时间与局限说明",
+    "url": "https://raw.githubusercontent.com/czgreat/aramhex-data/main/DATA-SOURCES-16.24.md",
+    "patch": "26.24",
+    "checked_at": "2026-12-15",
+    "sha256": "e5f2c5dd2ffe38e9d49d21a99508426719fcea0a0c5bd4c772019c68eae23f30"
+  }
+]

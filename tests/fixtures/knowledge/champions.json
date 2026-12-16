@@ -1,0 +1,21 @@
+[
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-c",
+    "name_cn": "测试角色丙",
+    "name_en": "Test Character Gamma",
+    "aliases": [
+      "角色丙"
+    ],
+    "abilities": [
+      "合成技能"
+    ],
+    "balance_adjustments": []
+  }
+]

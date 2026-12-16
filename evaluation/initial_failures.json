@@ -1,0 +1,184 @@
+{
+  "time_utc": "2026-12-15T16:24:57.300922+00:00",
+  "questions_sha256": "856c0fe9a604048dfd9c5950f9d8b984be87373e5fab0805e78b0dc1e17bf934",
+  "total": 40,
+  "passed": 37,
+  "failures": {
+    "工具": 3,
+    "来源": 2,
+    "意图": 1,
+    "回答要点": 1
+  },
+  "results": [
+    {
+      "id": "HA09",
+      "problems": [
+        "工具"
+      ],
+      "actual": {
+        "intent": {
+          "champion": null,
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null,
+          "intent": "item_build",
+          "intents": [
+            "item_build"
+          ],
+          "need_search": false,
+          "need_knowledge": true,
+          "need_scoring": false,
+          "need_clarification": false,
+          "clarification_question": null,
+          "new_match": false,
+          "confirmed_augment": null
+        },
+        "answer": "海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照\n属性！（白银）　获得2个属性锻造器\n中娅沙漏　样本出现的成装 · 105法术强度、50护甲、时间停止、主动进入2.5秒凝滞\n资料来源\nhttps://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json\nhttps://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+        "context": {
+          "champion": null,
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null
+        },
+        "rounds": 1,
+        "calls": [
+          "get_augment_info",
+          "get_item_info"
+        ],
+        "sources": [
+          "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+          "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json"
+        ],
+        "ratings": [],
+        "interactions": [],
+        "stop_reason": "completed"
+      }
+    },
+    {
+      "id": "HA10",
+      "problems": [
+        "工具",
+        "来源"
+      ],
+      "actual": {
+        "intent": {
+          "champion": null,
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null,
+          "intent": "item_build",
+          "intents": [
+            "item_build"
+          ],
+          "need_search": false,
+          "need_knowledge": true,
+          "need_scoring": false,
+          "need_clarification": false,
+          "clarification_question": null,
+          "new_match": false,
+          "confirmed_augment": null
+        },
+        "answer": "海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照\n属性！（白银）　获得2个属性锻造器\n「卡莉丝塔的黑色长矛」需要确认，可能是卡莉丝塔的黑色长矛（3599）、卡莉丝塔的黑色长矛（3600）。\n资料来源\nhttps://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+        "context": {
+          "champion": null,
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null
+        },
+        "rounds": 1,
+        "calls": [
+          "get_augment_info",
+          "get_item_info"
+        ],
+        "sources": [
+          "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json"
+        ],
+        "ratings": [],
+        "interactions": [],
+        "stop_reason": "completed"
+      }
+    },
+    {
+      "id": "HA34",
+      "problems": [
+        "意图",
+        "工具",
+        "回答要点",
+        "来源"
+      ],
+      "actual": {
+        "intent": {
+          "champion": "火男",
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null,
+          "intent": "champion_build",
+          "intents": [
+            "champion_build"
+          ],
+          "need_search": false,
+          "need_knowledge": true,
+          "need_scoring": false,
+          "need_clarification": false,
+          "clarification_question": null,
+          "new_match": false,
+          "confirmed_augment": null
+        },
+        "answer": "海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照\n布兰德　复仇焰魂 · 法师 / 辅助。基础技能关键词：减速、叠加、晕眩、法力值、魔法伤害\n被动 · 炽热之焰 — 叠加、法力值\nQ · 火焰烙印 — 魔法伤害、晕眩\nW · 烈焰之柱 — 魔法伤害\nE · 烈火燃烧 — 魔法伤害\nR · 烈焰风暴 — 魔法伤害、减速\n单件持有记录（不表示出装顺序）　兰德里的折磨、黯炎火炬、瑞莱的冰晶节杖、影焰、灭世者的死亡之帽\n资料来源\nhttps://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json\nhttps://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json",
+        "context": {
+          "champion": "火男",
+          "candidate_augments": [],
+          "owned_augments": [],
+          "items": [],
+          "ally_team": [],
+          "enemy_team": [],
+          "server": null,
+          "patch": null,
+          "stage": null,
+          "playstyle": null
+        },
+        "rounds": 1,
+        "calls": [
+          "get_champion_info"
+        ],
+        "sources": [
+          "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json",
+          "https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json"
+        ],
+        "ratings": [],
+        "interactions": [],
+        "stop_reason": "completed"
+      }
+    }
+  ]
+}

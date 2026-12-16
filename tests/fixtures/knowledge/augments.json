@@ -1,0 +1,212 @@
+[
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-a",
+    "name_cn": "测试方块甲",
+    "name_en": "Test Block Alpha",
+    "aliases": [
+      "甲块",
+      "共享别名"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-b",
+    "name_cn": "测试方块乙",
+    "name_en": "Test Block Beta",
+    "aliases": [
+      "共享别名",
+      "测试方块甲"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.1",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "合成测试旧版记录",
+    "id": "synthetic-a",
+    "name_cn": "测试方块甲",
+    "name_en": "Test Block Alpha",
+    "aliases": [
+      "旧版专用"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-B",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "合成测试其他服务器记录",
+    "id": "synthetic-a",
+    "name_cn": "测试方块甲",
+    "name_en": "Test Block Alpha",
+    "aliases": [
+      "乙服专用"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "OTHER_TEST_MODE",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "合成测试非目标模式记录",
+    "id": "synthetic-a",
+    "name_cn": "测试方块甲",
+    "name_en": "Test Block Alpha",
+    "aliases": [
+      "其他模式专用"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "disabled",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-disabled",
+    "name_cn": "状态测试disabled",
+    "name_en": "Status disabled",
+    "aliases": [
+      "disabled别名"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "removed",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-removed",
+    "name_cn": "状态测试removed",
+    "name_en": "Status removed",
+    "aliases": [
+      "removed别名"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "unverified",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": null,
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-unverified",
+    "name_cn": "状态测试unverified",
+    "name_en": "Status unverified",
+    "aliases": [
+      "unverified别名"
+    ],
+    "tier": "合成等级",
+    "trigger_conditions": [
+      "合成条件"
+    ],
+    "cooldown": null,
+    "restrictions": [],
+    "tags": [
+      "合成测试"
+    ],
+    "synergies": [],
+    "conflicts": []
+  }
+]

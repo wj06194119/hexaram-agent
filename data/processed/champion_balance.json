@@ -1,0 +1,189 @@
+[
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "432",
+    "changes": [
+      "木灵法强系数50%→67%，充能间隔8→5秒，每3个调和之音的伤害成长6→10"
+    ]
+  },
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "86",
+    "changes": [
+      "W护盾额外生命值系数18%→20%，每个小兵提供的被动层数0.4→0.75"
+    ]
+  },
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "897",
+    "changes": [
+      "W减伤30%→45%，E护盾额外生命系数13.5%→15%"
+    ]
+  },
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "64",
+    "changes": [
+      "被动额外攻速40%→50%，二段Q基础伤害60–180→80–240"
+    ]
+  },
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "50",
+    "changes": [
+      "承伤105%→100%，治疗95%→100%"
+    ]
+  },
+  {
+    "server": "GLOBAL",
+    "patch": "26.20",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "riot20",
+    "champion_id": "412",
+    "changes": [
+      "灵魂掉落2→3，W各级冷却减少2秒"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.22",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t22",
+    "champion_id": "120",
+    "changes": [
+      "模式技能急速加成10→0"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "63",
+    "changes": [
+      "承伤110%→105%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "245",
+    "changes": [
+      "韧性20%→10%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "887",
+    "changes": [
+      "承伤100%→105%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "24",
+    "changes": [
+      "承伤97%→100%，输出105%→100%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "99",
+    "changes": [
+      "护盾修正80%→100%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "15",
+    "changes": [
+      "输出93%→95%，承伤105%→100%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "157",
+    "changes": [
+      "总攻速加成2.5%→0%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "777",
+    "changes": [
+      "承伤97%→100%，输出105%→100%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "904",
+    "changes": [
+      "承伤100%→105%"
+    ]
+  },
+  {
+    "server": "CN",
+    "patch": "26.23",
+    "mode": "ARAM: Mayhem",
+    "verified_at": "2026-12-15",
+    "source_id": "t23",
+    "champion_id": "115",
+    "changes": [
+      "承伤120%→110%"
+    ]
+  }
+]

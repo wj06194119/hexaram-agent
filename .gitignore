@@ -221,3 +221,69 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本地密钥和用户配置
+**/secrets.toml
+*.pem
+*.key
+
+# 项目内的 Python 解释器、虚拟环境和安装工具
+.tools/
+.python/
+.venv/
+*.py[cod]
+
+# 测试和静态检查
+.coverage*
+
+# 本地对局、截图和运行日志
+data/raw/cache/
+*.sqlite*
+*.db
+*.db-*
+uploads/
+logs/
+
+# 编辑器和操作系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 海斗助手：仅根目录的空白模板进入版本库
+.env.*
+*.env
+*.env.*
+!/.env.example
+.streamlit/*
+!/.streamlit/config.toml
+secrets.*
+*.secret
+credentials*.json
+*.p12
+*.pfx
+*.jks
+*.ppk
+id_rsa*
+id_ed25519*
+.netrc
+*.bak
+*.old
+
+# 用户上传、对局存档、截图及分发包
+screenshots/
+sessions/
+data/local/
+data/private/
+*.png
+*.jpg
+*.jpeg
+*.webp
+!/docs/images/01-augment-choice.png
+!/docs/images/02-champion-library.png
+!/docs/images/03-knowledge-search.png
+!/docs/images/04-official-notes.png
+!/docs/images/05-screenshot-import.png
+*.zip
+*.7z
+*.tar.gz

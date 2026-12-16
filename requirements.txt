@@ -1,0 +1,9 @@
+# Python 3.13，JSON 和 SQLite 由标准库提供
+streamlit>=1.68,<2
+openai>=1.68,<3
+httpx>=0.27,<1
+pydantic>=2.12,<3
+python-dotenv>=1.0,<2
+pillow>=11.3,<14
+numpy>=2.1,<3
+pytest>=8.3,<10

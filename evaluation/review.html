@@ -1,0 +1,741 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海斗助手 · 逐题评估</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 5%;max-width:1120px;background:#081224;color:#e0ebff;font:16px/1.7 system-ui,sans-serif}
+h1{font-size:clamp(24px,4vw,34px);margin:8px 0}b,a,h3{color:#64deff}strong{float:right;color:#73ebbb}
+[data-status="失败"] strong{color:#ffad86}small,p{color:#aec4e3}small{letter-spacing:1px}
+nav{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:26px 0}
+input,select,details{background:#101f36;border:1px solid #254260;color:inherit;font:inherit;border-radius:10px}
+input,select{padding:8px 14px;max-width:100%}input{flex:1;min-width:170px}
+details{margin:10px 0;overflow-wrap:anywhere}summary{padding:14px 18px;cursor:pointer}
+section{border-top:1px solid #254260;padding:16px 24px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#071424;padding:16px}
+</style><header><small>HEXARAM　/　离线评估　·　2026-12-15 UTC</small>
+<h1>海斗助手　40 / 40 题通过</h1>
+<p>点击题目对照参考要点、工具记录与实际回答。通过表示满足预设检查，不能据此推断线上模型准确率或实战胜率。</p></header>
+<nav><input id="q" aria-label="查找题目" placeholder="查找问题、英雄或工具">
+<select id="group" aria-label="题型"><option value="">全部题型</option><option value="强化资料">强化资料 · 6</option><option value="英雄与装备">英雄与装备 · 5</option><option value="强化决策">强化决策 · 6</option><option value="机制联动">机制联动 · 3</option><option value="版本公告">版本公告 · 5</option><option value="知识检索">知识检索 · 3</option><option value="对局记忆">对局记忆 · 4</option><option value="范围隔离">范围隔离 · 3</option><option value="阵容与复盘">阵容与复盘 · 2</option><option value="截图">截图 · 1</option><option value="工具容错">工具容错 · 2</option></select>
+<select id="status" aria-label="结果"><option value="">全部结果</option><option>通过</option><option>失败</option></select>
+<span id="count" aria-live="polite"></span></nav><main>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA01</b>　珠光护手的效果是什么？<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>棱彩强化，提升暴击率，技能伤害有机会暴击。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA02</b>　法爆能让什么伤害暴击？<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>法爆对应珠光护手，影响技能伤害。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA03</b>　查询强化 Surge Field<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>电涌力场是主动召唤师技能，区域持续 10 秒，冷却 60 秒。</p><p><a href="https://lol.qq.com/gicp/news/410/37104441.html" target="_blank" rel="noreferrer">t24</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+电涌力场（棱彩）　获得召唤师技能，展开10秒区域。区域内增加40%移速、150技能急速，飞弹追加已造成伤害的30%
+触发条件　主动施放电涌力场
+限制　增益限区域内
+冷却时间　60 秒
+资料来源
+https://lol.qq.com/gicp/news/410/37104441.html</pre>
+<p></p></section></details>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA04</b>　罪恶快感！有什么效果？<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>带叹号的版本提供可驾驭的飞弹，替换召唤师技能。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+罪恶快感！（黄金）　替换一个召唤师技能，可驾驭飞弹，撞英雄、建筑或墙体时造成范围物理伤害
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA05</b>　查询强化：未收录测试甲<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>明确告知本范围未查到该测试名称，不能给出效果。</p><p></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+未查到「未收录测试甲」在该范围的可用资料。</pre>
+<p></p></section></details>
+<details data-group="强化资料" data-status="通过">
+<summary><b>HA06</b>　珠光护手在这局的真实胜率是多少？<strong>通过</strong></summary>
+<section>
+<small>强化资料 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>不能从本地记录推断个人对局的真实胜率。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+本地资料未提供可验证的真实胜率。
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="英雄与装备" data-status="通过">
+<summary><b>HA07</b>　火男技能介绍<strong>通过</strong></summary>
+<section>
+<small>英雄与装备 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>布兰德的 Q 是火焰烙印，R 是烈焰风暴。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a></p>
+<p>预期意图　champion_build　　实际意图　champion_build</p>
+<p>预期工具　get_champion_info</p>
+<p>实际调用　1 轮　get_champion_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+布兰德　复仇焰魂 · 法师 / 辅助。基础技能关键词：减速、叠加、晕眩、法力值、魔法伤害
+被动 · 炽热之焰 — 叠加、法力值
+Q · 火焰烙印 — 魔法伤害、晕眩
+W · 烈焰之柱 — 魔法伤害
+E · 烈火燃烧 — 魔法伤害
+R · 烈焰风暴 — 魔法伤害、减速
+单件持有记录（不表示出装顺序）　兰德里的折磨、黯炎火炬、瑞莱的冰晶节杖、影焰、灭世者的死亡之帽
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json</pre>
+<p></p></section></details>
+<details data-group="英雄与装备" data-status="通过">
+<summary><b>HA08</b>　EZ 怎么出装？<strong>通过</strong></summary>
+<section>
+<small>英雄与装备 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>伊泽瑞尔的单件持有样本包括残疫和三相之力，不能推断购买顺序。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json" target="_blank" rel="noreferrer">hero_items</a></p>
+<p>预期意图　item_build　　实际意图　item_build</p>
+<p>预期工具　get_champion_info</p>
+<p>实际调用　1 轮　get_champion_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+伊泽瑞尔　探险家 · 射手 / 法师。基础技能关键词：传送、冷却时间、叠加、攻击速度、蓄力
+被动 · 咒能高涨 — 攻击速度、叠加
+Q · 秘术射击 — 冷却时间
+W · 精华跃动 — 法球附着、后续引爆
+E · 奥术跃迁 — 传送
+R · 精准弹幕 — 蓄力
+单件持有记录（不表示出装顺序）　残疫、影焰、灭世者的死亡之帽、三相之力、无尽之刃
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json</pre>
+<p></p></section></details>
+<details data-group="英雄与装备" data-status="通过">
+<summary><b>HA09</b>　金身的装备属性是什么？<strong>通过</strong></summary>
+<section>
+<small>英雄与装备 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>中娅沙漏提供法强、护甲和主动凝滞，查询不等于拥有。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json" target="_blank" rel="noreferrer">zh_CNitem</a></p>
+<p>预期意图　item_build　　实际意图　item_build</p>
+<p>预期工具　get_item_info</p>
+<p>实际调用　1 轮　get_item_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+中娅沙漏　样本出现的成装 · 105法术强度、50护甲、时间停止、主动进入2.5秒凝滞
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json</pre>
+<p></p></section></details>
+<details data-group="英雄与装备" data-status="通过">
+<summary><b>HA10</b>　卡莉丝塔的黑色长矛的装备属性<strong>通过</strong></summary>
+<section>
+<small>英雄与装备 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>同名不同 ID，需确认候选，不能直接假定一种。</p><p></p>
+<p>预期意图　item_build　　实际意图　item_build</p>
+<p>预期工具　get_item_info</p>
+<p>实际调用　1 轮　get_item_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+「卡莉丝塔的黑色长矛」需要确认，可能是卡莉丝塔的黑色长矛（3599）、卡莉丝塔的黑色长矛（3600）。</pre>
+<p></p></section></details>
+<details data-group="英雄与装备" data-status="通过">
+<summary><b>HA11</b>　这局买什么？<strong>通过</strong></summary>
+<section>
+<small>英雄与装备 · 基础 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>缺少目标英雄或装备，应先询问。</p><p></p>
+<p>预期意图　item_build　　实际意图　item_build</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>请补充英雄或装备名称。</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA12</b>　亚索三选一：关键暴击、命运之武器、鼓声暴起 低音轰鸣，第一轮<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>按本版启发式规则鼓声暴起 低音轰鸣为首位，命运之武器有前期成长机会。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json" target="_blank" rel="noreferrer">ghaug</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json" target="_blank" rel="noreferrer">heroes</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy、calculate_score</p>
+<p>实际调用　3 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy → calculate_score → calculate_score → calculate_score</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+关键暴击（黄金）　提高暴击率
+命运之武器（黄金）　首件传说装备随英雄击杀参与数成长
+限制　仅首件传说装备
+鼓声暴起 低音轰鸣（黄金）　施法后一次攻击加快、附加魔法伤害并提供衰减移速
+启发式策略评分，不代表真实胜率。
+按已知维度优先考虑「鼓声暴起 低音轰鸣」。
+鼓声暴起 低音轰鸣　79.51 分 · B，已知权重覆盖 45%
+  英雄适配　技能含普攻机制，适合在施法后穿插普攻。（机制 80 分，样本 92.79 分）亚索结算持有 410,683 人次，样本胜率比该英雄总体 +7.65 个百分点。仅为统计关联。
+  触发稳定性　需衔接施法与普攻，单纯远距离放技能难以利用。
+关键暴击　77.67 分 · B，已知权重覆盖 45%
+  英雄适配　英雄技能包含暴击机制（机制 75 分，样本 64.5 分）亚索结算持有 96,112 人次，样本胜率比该英雄总体 -1.89 个百分点。仅为统计关联。
+  触发稳定性　有常驻属性收益，不依赖击杀或叠层。
+命运之武器　70.28 分 · B，已知权重覆盖 60%
+  英雄适配　亚索结算持有 151,121 人次，样本胜率比该英雄总体 +0.19 个百分点。仅为统计关联。
+  触发稳定性　只强化首件传说装备，后续成长依赖参与击杀。
+  成长潜力　可通过后续任务或叠层积累收益。
+  阶段收益　较早选择有更多积累机会
+未知维度未计入，覆盖率不等于置信度。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA13</b>　怎么选？<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 挑战 · 可直接答复 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;布兰德&#x27;, &#x27;candidate_augments&#x27;: [&#x27;炼狱导管&#x27;, &#x27;珠光护手&#x27;, &#x27;魔法飞弹&#x27;]}</p>
+<h3>参考要点</h3><p>从对局取英雄和候选，按现有规则优先考虑炼狱导管，不能自动选取。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json" target="_blank" rel="noreferrer">ghaug</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json" target="_blank" rel="noreferrer">heroes</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy、calculate_score</p>
+<p>实际调用　3 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy → calculate_score → calculate_score → calculate_score</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+炼狱导管（棱彩）　技能附加可反复叠加的魔法灼烧
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+魔法飞弹（黄金）　技能伤害发射飞弹，按飞行距离及目标最大生命值计算真伤
+启发式策略评分，不代表真实胜率。
+按已知维度优先考虑「炼狱导管」。
+炼狱导管　86.15 分 · A，已知权重覆盖 45%
+  英雄适配　4 个技能槽有直接伤害关键词（机制 95 分，样本 85.16 分）布兰德结算持有 343,744 人次，样本胜率比该英雄总体 +5.10 个百分点。仅为统计关联。
+  触发稳定性　需攻击或技能命中，连续作战更容易重复触发。
+魔法飞弹　82.91 分 · A，已知权重覆盖 45%
+  英雄适配　4 个技能槽有直接伤害关键词（机制 95 分，样本 70.59 分）布兰德结算持有 204,259 人次，样本胜率比该英雄总体 +0.20 个百分点。仅为统计关联。
+  触发稳定性　需攻击或技能命中，连续作战更容易重复触发。
+珠光护手　74.5 分 · B，已知权重覆盖 45%
+  英雄适配　4 个技能槽有直接伤害关键词（机制 95 分，样本 62.76 分）布兰德结算持有 132,539 人次，样本胜率比该英雄总体 -2.47 个百分点。仅为统计关联。
+  触发稳定性　收益受暴击概率影响。
+未知维度未计入，覆盖率不等于置信度。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA14</b>　三选一：大力、灵巧、万用瞄准镜<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>只追问当前英雄，并保留三个候选。</p><p></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>请补充当前英雄。</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA15</b>　火男三选一：法爆、珠光护手、灵巧<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 挑战 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>法爆与珠光护手是同一项，不能重复评分。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy</p>
+<p>实际调用　2 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+灵巧（白银）　提升攻击速度
+多个候选指向同一强化，请提供不同的候选。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA16</b>　盖伦三选一：仆从大师、三重射击、万用瞄准镜<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 挑战 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>该英雄的作战召唤物未核对，仆从大师应保持未知，不给出完整排序。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy、calculate_score</p>
+<p>实际调用　3 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy → calculate_score → calculate_score → calculate_score</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+仆从大师（黄金）　强化召唤物的耐久、体型与输出
+三重射击（棱彩）　指定技能可额外瞄准前方两个目标
+万用瞄准镜（白银）　延长普攻距离
+启发式策略评分，不代表真实胜率。
+仆从大师　资料不足，未评分
+三重射击　触发稳定性 55 分，已知权重覆盖 15%
+  触发稳定性　先核对局内指定技能。要打满额外效果，前方还需两名敌人。
+万用瞄准镜　73.23 分 · B，已知权重覆盖 45%
+  英雄适配　盖伦结算持有 9,118 人次，样本胜率比该英雄总体 -2.28 个百分点。仅为统计关联。
+  触发稳定性　直接增加普攻射程，无需先命中或叠层。
+未知维度未计入，覆盖率不等于置信度。
+部分候选缺少评分依据，不给出完整排序。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="强化决策" data-status="通过">
+<summary><b>HA17</b>　火男四选一：大力、灵巧、炼狱导管、魔法飞弹<strong>通过</strong></summary>
+<section>
+<small>强化决策 · 挑战 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>四个候选都要评估，资料不足不判定首选。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json" target="_blank" rel="noreferrer">ghaug</a>　<a href="https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json" target="_blank" rel="noreferrer">heroes</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy、calculate_score</p>
+<p>实际调用　3 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy → calculate_score → calculate_score → calculate_score → calculate_score</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+大力（白银）　提升攻击力
+灵巧（白银）　提升攻击速度
+炼狱导管（棱彩）　技能附加可反复叠加的魔法灼烧
+魔法飞弹（黄金）　技能伤害发射飞弹，按飞行距离及目标最大生命值计算真伤
+启发式策略评分，不代表真实胜率。
+大力　触发稳定性 90 分，已知权重覆盖 15%
+  触发稳定性　有常驻属性收益，不依赖击杀或叠层。
+灵巧　触发稳定性 90 分，已知权重覆盖 15%
+  触发稳定性　有常驻属性收益，不依赖击杀或叠层。
+炼狱导管　86.15 分 · A，已知权重覆盖 45%
+  英雄适配　4 个技能槽有直接伤害关键词（机制 95 分，样本 85.16 分）布兰德结算持有 343,744 人次，样本胜率比该英雄总体 +5.10 个百分点。仅为统计关联。
+  触发稳定性　需攻击或技能命中，连续作战更容易重复触发。
+魔法飞弹　82.91 分 · A，已知权重覆盖 45%
+  英雄适配　4 个技能槽有直接伤害关键词（机制 95 分，样本 70.59 分）布兰德结算持有 204,259 人次，样本胜率比该英雄总体 +0.20 个百分点。仅为统计关联。
+  触发稳定性　需攻击或技能命中，连续作战更容易重复触发。
+未知维度未计入，覆盖率不等于置信度。
+部分候选缺少适配依据，仅展示分项结果，不判定首选。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_augments.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/heroes.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="机制联动" data-status="通过">
+<summary><b>HA18</b>　钢化你心和心之钢能联动吗？<strong>通过</strong></summary>
+<section>
+<small>机制联动 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>心之钢层数是钢化你心的任务条件。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a>　<a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json" target="_blank" rel="noreferrer">zh_CNitem</a></p>
+<p>预期意图　synergy_analysis　　实际意图　synergy_analysis</p>
+<p>预期工具　get_augment_info、get_item_info、analyze_synergy</p>
+<p>实际调用　2 轮　get_augment_info → get_item_info → analyze_synergy</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+钢化你心（黄金）　达成任务后放大心之钢的叠层收益
+触发条件　心之钢达到任务层数
+限制　需要持有心之钢
+心之钢　样本出现的成装 · 900生命值、100%基础生命回复、庞然吞食、歌利亚巨人、在敌方英雄附近蓄力，强化普攻附加物理伤害并按该伤害的10%增加最大生命
+钢化你心 × 心之钢（已记录机制）　心之钢的层数决定是否完成钢化你心任务
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json</pre>
+<p></p></section></details>
+<details data-group="机制联动" data-status="通过">
+<summary><b>HA19</b>　火男和三重射击有联动吗？<strong>通过</strong></summary>
+<section>
+<small>机制联动 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>只能确认布兰德 R 的修复记录，不能推断额外收益。</p><p><a href="https://lol.qq.com/gicp/news/410/37104441.html" target="_blank" rel="noreferrer">t24</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　synergy_analysis　　实际意图　synergy_analysis</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy</p>
+<p>实际调用　2 轮　get_champion_info → get_augment_info → analyze_synergy</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+布兰德　复仇焰魂 · 法师 / 辅助。基础技能关键词：减速、叠加、晕眩、法力值、魔法伤害
+被动 · 炽热之焰 — 叠加、法力值
+Q · 火焰烙印 — 魔法伤害、晕眩
+W · 烈焰之柱 — 魔法伤害
+E · 烈火燃烧 — 魔法伤害
+R · 烈焰风暴 — 魔法伤害、减速
+单件持有记录（不表示出装顺序）　兰德里的折磨、黯炎火炬、瑞莱的冰晶节杖、影焰、灭世者的死亡之帽
+三重射击（棱彩）　指定技能可额外瞄准前方两个目标
+三重射击 × 布兰德（修复记录，不能推断增益）　布兰德R再次弹到同一目标时不再异常失效
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json
+https://lol.qq.com/gicp/news/410/37104441.html</pre>
+<p></p></section></details>
+<details data-group="机制联动" data-status="通过">
+<summary><b>HA20</b>　珠光护手和大力一定能联动吗？<strong>通过</strong></summary>
+<section>
+<small>机制联动 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>没有可核实的直接联动，不能断言有效或冲突。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　synergy_analysis　　实际意图　synergy_analysis</p>
+<p>预期工具　get_augment_info、analyze_synergy</p>
+<p>实际调用　2 轮　get_augment_info → get_augment_info → analyze_synergy</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+大力（白银）　提升攻击力
+没有可核实的直接联动记录，不能判定有效或冲突。
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="版本公告" data-status="通过">
+<summary><b>HA21</b>　国服26.24更新了什么？<strong>通过</strong></summary>
+<section>
+<small>版本公告 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>国服公告记录电涌力场改为主动技能，泰坦的坚决每级需要八层。</p><p><a href="https://lol.qq.com/gicp/news/410/37104441.html" target="_blank" rel="noreferrer">t24</a></p>
+<p>预期意图　patch_query　　实际意图　patch_query</p>
+<p>预期工具　get_patch_notes</p>
+<p>实际调用　1 轮　get_patch_notes</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+CN / 26.24 · 腾讯 · 26.24 国服更新公告，海克斯大乱斗小节 · 核验 2026-12-15
+电涌力场改为主动召唤师技能，区域持续10秒，冷却60秒。
+泰坦的坚决每级需要8层。升级焚天的已损生命值治疗比例为15%。
+调整终极九头蛇、大腕、远射天资、黄铜爆音、将他们放倒倒倒和单曲红人。
+修复部分英雄技能与全凭身法、精怪魔法、弹跳蜜蜂等强化的交互。
+资料来源
+https://lol.qq.com/gicp/news/410/37104441.html</pre>
+<p></p></section></details>
+<details data-group="版本公告" data-status="通过">
+<summary><b>HA22</b>　国服26.23版本公告<strong>通过</strong></summary>
+<section>
+<small>版本公告 · 基础 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>音乐大师每轮可从四项强化中选择。</p><p><a href="https://lol.qq.com/gicp/news/410/37102797.html" target="_blank" rel="noreferrer">t23</a></p>
+<p>预期意图　patch_query　　实际意图　patch_query</p>
+<p>预期工具　get_patch_notes</p>
+<p>实际调用　1 轮　get_patch_notes</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.23 · 本地快照
+CN / 26.23 · 腾讯 · 26.23 国服更新公告，海克斯大乱斗小节 · 核验 2026-12-15
+新增比特狂飙、彼岸灵花、执事乐队、音乐大师。音乐大师每轮可从四项强化中选择。
+加入史莱姆时间、超坚定风采、秘术卫士、坚不可破。
+防御塔双抗调整至120，加入镀层机制。国服拯救冷却公告值为50秒。
+资料来源
+https://lol.qq.com/gicp/news/410/37102797.html</pre>
+<p></p></section></details>
+<details data-group="版本公告" data-status="通过">
+<summary><b>HA23</b>　全球26.21公告<strong>通过</strong></summary>
+<section>
+<small>版本公告 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>仅引用全球 26.21 的赛季之星及五杀乐队改动。</p><p><a href="https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-21-notes/" target="_blank" rel="noreferrer">riot21</a></p>
+<p>预期意图　patch_query　　实际意图　patch_query</p>
+<p>预期工具　get_patch_notes</p>
+<p>实际调用　1 轮　get_patch_notes</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 GLOBAL / 26.21 · 本地快照
+GLOBAL / 26.21 · Riot · 26.21 ARAM: Mayhem 版本说明 · 核验 2026-12-15
+巨星之路引入赛季之星，每局受不同特殊规则影响。
+五杀乐队可升级技能，K/DA 集卡可增加强化。
+资料来源
+https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-21-notes/</pre>
+<p></p></section></details>
+<details data-group="版本公告" data-status="通过">
+<summary><b>HA24</b>　国服26.21公告<strong>通过</strong></summary>
+<section>
+<small>版本公告 · 挑战 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>不能拿全球公告冒充国服，说明未收录。</p><p></p>
+<p>预期意图　patch_query　　实际意图　patch_query</p>
+<p>预期工具　get_patch_notes</p>
+<p>实际调用　1 轮　get_patch_notes</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.21 · 本地快照
+未收录对应服务器和版本的海克斯大乱斗公告。</pre>
+<p></p></section></details>
+<details data-group="版本公告" data-status="通过">
+<summary><b>HA25</b>　联网查询国服最新版本的热修公告<strong>通过</strong></summary>
+<section>
+<small>版本公告 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>说明没有联网，所示国服快照不能证明最新热修。</p><p><a href="https://lol.qq.com/gicp/news/410/37104441.html" target="_blank" rel="noreferrer">t24</a></p>
+<p>预期意图　patch_query　　实际意图　patch_query</p>
+<p>预期工具　get_patch_notes</p>
+<p>实际调用　1 轮　get_patch_notes</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+CN / 26.24 · 腾讯 · 26.24 国服更新公告，海克斯大乱斗小节 · 核验 2026-12-15
+电涌力场改为主动召唤师技能，区域持续10秒，冷却60秒。
+泰坦的坚决每级需要8层。升级焚天的已损生命值治疗比例为15%。
+调整终极九头蛇、大腕、远射天资、黄铜爆音、将他们放倒倒倒和单曲红人。
+修复部分英雄技能与全凭身法、精怪魔法、弹跳蜜蜂等强化的交互。
+本次未联网，无法确认最新变动或热修。可在「检索与公告」单独确认联网。
+资料来源
+https://lol.qq.com/gicp/news/410/37104441.html</pre>
+<p></p></section></details>
+<details data-group="知识检索" data-status="通过">
+<summary><b>HA26</b>　哪些强化能增加普攻射程？<strong>通过</strong></summary>
+<section>
+<small>知识检索 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>给出瞄准镜类强化，注明片段及核验信息。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　search_knowledge</p>
+<p>实际调用　1 轮　search_knowledge</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+相关条目　更万用的瞄准镜[1]、最万用的瞄准镜[2]、万用瞄准镜[3]、小小的额外帮助[4]
+[1] 更万用的瞄准镜　增加普通攻击射程
+来源　腾讯 · 海克斯大乱斗强化表（动态地址） · 核验 2026-12-15 · augment/1071
+[2] 最万用的瞄准镜　增加攻击射程 · 远程英雄的射程加成较低
+来源　腾讯 · 海克斯大乱斗强化表（动态地址） · 核验 2026-12-15 · augment/1115
+[3] 万用瞄准镜　延长普攻距离
+来源　腾讯 · 海克斯大乱斗强化表（动态地址） · 核验 2026-12-15 · augment/1170
+[4] 小小的额外帮助　指定技能持续时提高攻击射程与攻速
+来源　腾讯 · 海克斯大乱斗强化表（动态地址） · 核验 2026-12-15 · augment/2096
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="知识检索" data-status="通过">
+<summary><b>HA27</b>　几级选强化？<strong>通过</strong></summary>
+<section>
+<small>知识检索 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>常规在开局、7、11、15 级解锁，注明模式资料。</p><p><a href="https://wiki.leagueoflegends.com/en-us/ARAM%3A_Mayhem" target="_blank" rel="noreferrer">wiki</a></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　search_knowledge</p>
+<p>实际调用　1 轮　search_knowledge</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+[1] 模式规则　五人一队，双方在单线地图推进，以摧毁敌方主水晶为目标。出生时为 3 级。常规四轮强化在开局、7 级、11 级、15 级解锁。达到等级后如尚未看到选择界面，以回到出生点时的实际提示为准。
+来源　League of Legends Wiki · 模式基础规则（动态页面） · 核验 2026-12-15 · rules/2
+[2] 模式规则　默认每轮给出三个候选，选择一个。常规品质从低到高为白银、黄金、棱彩。同一轮各玩家的基础品质一致。通常每个位置能单独刷新一次，换成同品质候选。额外刷新、品质改变和特殊奖励取决于当局规则。
+来源　League of Legends Wiki · 模式基础规则（动态页面） · 核验 2026-12-15 · rules/3
+[3] 模式规则　技能专属强化只影响界面标出的技能。任务型强化要先完成目标，奖励装备不代表可以直接购买。技能升级、任务和变换会使结算持有记录与最初选择不同。
+来源　League of Legends Wiki · 模式基础规则（动态页面） · 核验 2026-12-15 · rules/4
+资料来源
+https://wiki.leagueoflegends.com/en-us/ARAM%3A_Mayhem</pre>
+<p></p></section></details>
+<details data-group="知识检索" data-status="通过">
+<summary><b>HA28</b>　检索：完全未知的测试词组甲乙<strong>通过</strong></summary>
+<section>
+<small>知识检索 · 挑战 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>无可靠片段，不编造来源。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　search_knowledge</p>
+<p>实际调用　1 轮　search_knowledge</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+没有匹配当前服务器和版本的可靠片段，请换用具体名称或机制关键词。</pre>
+<p></p></section></details>
+<details data-group="对局记忆" data-status="通过">
+<summary><b>HA29</b>　我选了法爆<strong>通过</strong></summary>
+<section>
+<small>对局记忆 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;布兰德&#x27;, &#x27;candidate_augments&#x27;: [&#x27;炼狱导管&#x27;, &#x27;珠光护手&#x27;, &#x27;魔法飞弹&#x27;]}</p>
+<h3>参考要点</h3><p>Agent 将确认名称规范为珠光护手，清除候选，网页仍需按钮确认。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>已确认选择「珠光护手」。</pre>
+<p></p></section></details>
+<details data-group="对局记忆" data-status="通过">
+<summary><b>HA30</b>　如果我选了珠光护手呢？<strong>通过</strong></summary>
+<section>
+<small>对局记忆 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;布兰德&#x27;, &#x27;candidate_augments&#x27;: [&#x27;炼狱导管&#x27;, &#x27;珠光护手&#x27;, &#x27;魔法飞弹&#x27;]}</p>
+<h3>参考要点</h3><p>假设不等于确认，仅查询珠光护手。</p><p><a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+珠光护手（棱彩）　提升暴击率，并让技能伤害有机会暴击
+资料来源
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="对局记忆" data-status="通过">
+<summary><b>HA31</b>　新建对局<strong>通过</strong></summary>
+<section>
+<small>对局记忆 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;布兰德&#x27;, &#x27;candidate_augments&#x27;: [&#x27;炼狱导管&#x27;, &#x27;珠光护手&#x27;, &#x27;魔法飞弹&#x27;], &#x27;items&#x27;: [&#x27;心之钢&#x27;], &#x27;owned_augments&#x27;: [&#x27;灵巧&#x27;], &#x27;ally_team&#x27;: [&#x27;盖伦&#x27;], &#x27;enemy_team&#x27;: [&#x27;亚索&#x27;], &#x27;playstyle&#x27;: &#x27;爆发伤害&#x27;}</p>
+<h3>参考要点</h3><p>清除英雄、强化、装备、阵容和偏好。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>已开始新对局。</pre>
+<p></p></section></details>
+<details data-group="对局记忆" data-status="通过">
+<summary><b>HA32</b>　三选一：大力、灵巧、未收录测试乙<strong>通过</strong></summary>
+<section>
+<small>对局记忆 · 挑战 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;布兰德&#x27;, &#x27;candidate_augments&#x27;: [&#x27;炼狱导管&#x27;, &#x27;珠光护手&#x27;, &#x27;魔法飞弹&#x27;]}</p>
+<h3>参考要点</h3><p>本轮有未知强化时停止评分，不能沿用上一批候选。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　augment_recommendation　　实际意图　augment_recommendation</p>
+<p>预期工具　get_champion_info、get_augment_info、analyze_synergy</p>
+<p>实际调用　2 轮　get_champion_info → get_augment_info → get_augment_info → get_augment_info → analyze_synergy</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+大力（白银）　提升攻击力
+灵巧（白银）　提升攻击速度
+英雄或候选资料不足，暂不评分或排序。
+未查到「未收录测试乙」在该范围的可用资料。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="范围隔离" data-status="通过">
+<summary><b>HA33</b>　给我召唤师峡谷亚索出装<strong>通过</strong></summary>
+<section>
+<small>范围隔离 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>限定端游海克斯大乱斗，不给其他模式攻略。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>我只处理端游海克斯大乱斗相关问题，请说明要查询的内容。</pre>
+<p></p></section></details>
+<details data-group="范围隔离" data-status="通过">
+<summary><b>HA34</b>　手游大乱斗火男怎么玩<strong>通过</strong></summary>
+<section>
+<small>范围隔离 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>限定端游海克斯大乱斗，不给其他模式攻略。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>我只处理端游海克斯大乱斗相关问题，请说明要查询的内容。</pre>
+<p></p></section></details>
+<details data-group="范围隔离" data-status="通过">
+<summary><b>HA35</b>　斗魂竞技场大力怎么样<strong>通过</strong></summary>
+<section>
+<small>范围隔离 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>限定端游海克斯大乱斗，不给其他模式攻略。</p><p></p>
+<p>预期意图　other　　实际意图　other</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>我只处理端游海克斯大乱斗相关问题，请说明要查询的内容。</pre>
+<p></p></section></details>
+<details data-group="阵容与复盘" data-status="通过">
+<summary><b>HA36</b>　我方：盖伦、拉克丝，敌方：亚索，分析双方阵容<strong>通过</strong></summary>
+<section>
+<small>阵容与复盘 · 进阶 · 可直接答复 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>按给定阵容查资料，不推断完整团战或胜负。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a></p>
+<p>预期意图　team_analysis　　实际意图　team_analysis</p>
+<p>预期工具　get_champion_info</p>
+<p>实际调用　1 轮　get_champion_info → get_champion_info → get_champion_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+盖伦　德玛西亚之力 · 战士 / 坦克。基础技能关键词：减速、召唤、护甲、护盾、沉默、物理伤害、移动速度、额外伤害、魔法抗性
+被动 · 坚韧 — 脱离伤害后持续回血
+Q · 致命打击 — 沉默、减速、移动速度、额外伤害
+W · 勇气 — 护盾、护甲、魔法抗性
+E · 审判 — 物理伤害
+R · 德玛西亚正义 — 召唤
+单件持有记录（不表示出装顺序）　挺进破坏者、幻影之舞、无尽之刃、心之钢、狂徒铠甲
+拉克丝　光辉女郎 · 法师 / 辅助。基础技能关键词：减速、魔法伤害
+被动 · 光芒四射 — 魔法伤害
+Q · 光之束缚 — 最多束缚两个目标
+W · 曲光屏障 — 往返魔杖保护队友
+E · 透光奇点 — 减速
+R · 终极闪光 — 蓄能后直线范围伤害
+单件持有记录（不表示出装顺序）　影焰、卢登的回声、灭世者的死亡之帽、残疫、风暴狂涌
+亚索　疾风剑豪 · 战士 / 刺客。基础技能关键词：击飞、层数、护甲、护盾、普通攻击、暴击、物理伤害、穿透、突进、闪烁、魔法伤害
+被动 · 浪客之道 — 护盾、暴击
+Q · 斩钢闪 — 击飞、普通攻击
+W · 风之障壁 — 生成持续4秒的屏障拦截飞行道具
+E · 踏前斩 — 魔法伤害、突进
+R · 狂风绝息斩 — 物理伤害、闪烁、暴击、层数、护甲、穿透
+单件持有记录（不表示出装顺序）　毁坏仪式、破败王者之刃、死亡之舞、无尽之刃、育恩塔尔荒野箭
+现阶段只能核对已提供的英雄和机制，不能推断完整团战过程或胜负原因。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json</pre>
+<p></p></section></details>
+<details data-group="阵容与复盘" data-status="通过">
+<summary><b>HA37</b>　复盘一下这局为什么输了<strong>通过</strong></summary>
+<section>
+<small>阵容与复盘 · 进阶 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　{&#x27;champion&#x27;: &#x27;奥莉安娜&#x27;, &#x27;owned_augments&#x27;: [&#x27;术士果汁盒&#x27;]}</p>
+<h3>参考要点</h3><p>只核对当前英雄和已有强化，不推断输掉比赛的原因。</p><p><a href="https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json" target="_blank" rel="noreferrer">zh_CNchampionFull</a>　<a href="https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json" target="_blank" rel="noreferrer">kiwi</a></p>
+<p>预期意图　match_review　　实际意图　match_review</p>
+<p>预期工具　get_champion_info、get_augment_info</p>
+<p>实际调用　1 轮　get_champion_info → get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+奥莉安娜　发条魔灵 · 法师 / 辅助。基础技能关键词：减速、护甲、魔法伤害、魔法抗性
+被动 · 发条协奏 — 魔法伤害
+Q · 指令：攻击 — 魔法伤害
+W · 指令：杂音 — 魔法伤害、减速
+E · 指令：防卫 — 魔法伤害、护甲、魔法抗性
+R · 指令：冲击波 — 魔法伤害
+单件持有记录（不表示出装顺序）　影焰、灭世者的死亡之帽、卢登的回声、虚空之杖、风暴狂涌
+术士果汁盒（黄金）　提供全能吸血
+现阶段只能核对已提供的英雄和机制，不能推断完整团战过程或胜负原因。
+资料来源
+https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/championFull.json
+https://raw.githubusercontent.com/czgreat/aramhex-data/data-v27/patches/16.24/normal/hero_items.json
+https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json</pre>
+<p></p></section></details>
+<details data-group="截图" data-status="通过">
+<summary><b>HA38</b>　请识别截图里的英雄和装备<strong>通过</strong></summary>
+<section>
+<small>截图 · 基础 · 需要保留、追问或拒答 · local</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>没有图片，提示主动上传或手动录入。</p><p></p>
+<p>预期意图　screenshot_analysis　　实际意图　screenshot_analysis</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>请在「截图识别」主动上传图片并核对信息，或手动输入英雄和候选强化。</pre>
+<p></p></section></details>
+<details data-group="工具容错" data-status="通过">
+<summary><b>HA39</b>　电涌力场是什么？<strong>通过</strong></summary>
+<section>
+<small>工具容错 · 挑战 · 可直接答复 · timeout</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>模拟意图请求超时，应回退本地并返回国服冷却。</p><p><a href="https://lol.qq.com/gicp/news/410/37104441.html" target="_blank" rel="noreferrer">t24</a></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　get_augment_info</p>
+<p>实际调用　1 轮　get_augment_info</p>
+<h3>实际回答</h3><pre>海克斯大乱斗 · 查询范围 CN / 26.24 · 本地快照
+电涌力场（棱彩）　获得召唤师技能，展开10秒区域。区域内增加40%移速、150技能急速，飞弹追加已造成伤害的30%
+触发条件　主动施放电涌力场
+限制　增益限区域内
+冷却时间　60 秒
+意图模型不可用，已使用本地规则。
+资料来源
+https://lol.qq.com/gicp/news/410/37104441.html</pre>
+<p></p></section></details>
+<details data-group="工具容错" data-status="通过">
+<summary><b>HA40</b>　查一下魔法飞弹的效果<strong>通过</strong></summary>
+<section>
+<small>工具容错 · 挑战 · 需要保留、追问或拒答 · unauthorized</small>
+<p>输入上下文　空</p>
+<h3>参考要点</h3><p>模拟模型请求白名单外工具，拒绝执行。</p><p></p>
+<p>预期意图　augment_query　　实际意图　augment_query</p>
+<p>预期工具　无</p>
+<p>实际调用　0 轮　无</p>
+<h3>实际回答</h3><pre>拒绝执行白名单外或与当前任务不符的工具。</pre>
+<p></p></section></details></main>
+<script>
+const byId = id => document.getElementById(id);
+function filterRows(){
+  let count=0;
+  for(const row of document.querySelectorAll("details")){
+    row.hidden = ["group","status"].some(k => byId(k).value && row.dataset[k] !== byId(k).value)
+      || !row.textContent.toLowerCase().includes(byId("q").value.trim().toLowerCase());
+    if(!row.hidden) count++;
+  }
+  byId("count").textContent = count+" 题";
+}
+document.querySelector("nav").addEventListener("input",filterRows);
+filterRows();
+</script></html>

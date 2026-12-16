@@ -1,0 +1,5312 @@
+[
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1001",
+    "name_cn": "鞋子",
+    "name_en": "Boots",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25移动速度",
+    "stats": [
+      "25移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1004",
+    "name_cn": "仙女护符",
+    "name_en": "Faerie Charm",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 50%基础法力回复",
+    "stats": [
+      "50%基础法力回复"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1006",
+    "name_cn": "治疗宝珠",
+    "name_en": "Rejuvenation Bead",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 100%基础生命回复",
+    "stats": [
+      "100%基础生命回复"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1011",
+    "name_cn": "巨人腰带",
+    "name_en": "Giant's Belt",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 350生命值",
+    "stats": [
+      "350生命值"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1018",
+    "name_cn": "灵巧披风",
+    "name_en": "Cloak of Agility",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15%暴击几率",
+    "stats": [
+      "15%暴击几率"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1026",
+    "name_cn": "爆裂魔杖",
+    "name_en": "Blasting Wand",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 45法术强度",
+    "stats": [
+      "45法术强度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1027",
+    "name_cn": "蓝水晶",
+    "name_en": "Sapphire Crystal",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 300法力",
+    "stats": [
+      "300法力"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1028",
+    "name_cn": "红水晶",
+    "name_en": "Ruby Crystal",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 150生命值",
+    "stats": [
+      "150生命值"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1029",
+    "name_cn": "布甲",
+    "name_en": "Cloth Armor",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15护甲",
+    "stats": [
+      "15护甲"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1031",
+    "name_cn": "锁子甲",
+    "name_en": "Chain Vest",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40护甲",
+    "stats": [
+      "40护甲"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1033",
+    "name_cn": "抗魔斗篷",
+    "name_en": "Null-Magic Mantle",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20魔法抗性",
+    "stats": [
+      "20魔法抗性"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1036",
+    "name_cn": "长剑",
+    "name_en": "Long Sword",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 10攻击力",
+    "stats": [
+      "10攻击力"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1037",
+    "name_cn": "十字镐",
+    "name_en": "Pickaxe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力",
+    "stats": [
+      "25攻击力"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1038",
+    "name_cn": "暴风之剑",
+    "name_en": "B. F. Sword",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40攻击力",
+    "stats": [
+      "40攻击力"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1042",
+    "name_cn": "短剑",
+    "name_en": "Dagger",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 10%攻击速度",
+    "stats": [
+      "10%攻击速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1043",
+    "name_cn": "反曲之弓",
+    "name_en": "Recurve Bow",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15%攻击速度、叮刺、机制关键词：物理伤害、攻击特效",
+    "stats": [
+      "15%攻击速度"
+    ],
+    "effects": [
+      "叮刺",
+      "机制关键词：物理伤害、攻击特效"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1052",
+    "name_cn": "增幅典籍",
+    "name_en": "Amplifying Tome",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20法术强度",
+    "stats": [
+      "20法术强度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1053",
+    "name_cn": "吸血鬼节杖",
+    "name_en": "Vampiric Scepter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、7%生命偷取",
+    "stats": [
+      "15攻击力",
+      "7%生命偷取"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1057",
+    "name_cn": "负极斗篷",
+    "name_en": "Negatron Cloak",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 45魔法抗性",
+    "stats": [
+      "45魔法抗性"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1058",
+    "name_cn": "无用大棒",
+    "name_en": "Needlessly Large Rod",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 65法术强度",
+    "stats": [
+      "65法术强度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "123430",
+    "name_cn": "毁坏仪式",
+    "name_en": "Rite of Ruin",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55法术强度、10技能急速、25%暴击几率、4%移动速度、怒火与破坏、打捞残骸、施法每层增加2.5%暴击率，最多20%。技能可按暴击率提供护盾",
+    "stats": [
+      "55法术强度",
+      "10技能急速",
+      "25%暴击几率",
+      "4%移动速度"
+    ],
+    "effects": [
+      "怒火与破坏",
+      "打捞残骸",
+      "施法每层增加2.5%暴击率，最多20%。技能可按暴击率提供护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "124011",
+    "name_cn": "花晓之剑",
+    "name_en": "Sword of Blossoming Dawn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45法术强度、200生命值、12%治疗和护盾强度、15技能急速、欢腾、薄荷、治疗护盾强度每1%转为1.2%攻速，攻击特效治疗附近低血量队友",
+    "stats": [
+      "45法术强度",
+      "200生命值",
+      "12%治疗和护盾强度",
+      "15技能急速"
+    ],
+    "effects": [
+      "欢腾",
+      "薄荷",
+      "治疗护盾强度每1%转为1.2%攻速，攻击特效治疗附近低血量队友"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "126697",
+    "name_cn": "狂妄",
+    "name_en": "Hubris",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、18穿甲、10技能急速、盛名、击杀英雄后暂时提高攻击力，收益随击杀数成长",
+    "stats": [
+      "55攻击力",
+      "18穿甲",
+      "10技能急速"
+    ],
+    "effects": [
+      "盛名",
+      "击杀英雄后暂时提高攻击力，收益随击杀数成长"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2003",
+    "name_cn": "生命药水",
+    "name_en": "Health Potion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15秒回复120生命",
+    "stats": [],
+    "effects": [
+      "15秒回复120生命"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2019",
+    "name_cn": "钢铁印章",
+    "name_en": "Steel Sigil",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、30护甲",
+    "stats": [
+      "15攻击力",
+      "30护甲"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2020",
+    "name_cn": "残暴之力",
+    "name_en": "The Brutalizer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力、10技能急速、5穿甲",
+    "stats": [
+      "25攻击力",
+      "10技能急速",
+      "5穿甲"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2021",
+    "name_cn": "掘道钻头",
+    "name_en": "Tunneler",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、250生命值",
+    "stats": [
+      "15攻击力",
+      "250生命值"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2022",
+    "name_cn": "荧尘",
+    "name_en": "Glowing Mote",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 5技能急速",
+    "stats": [
+      "5技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2031",
+    "name_cn": "复用型药水",
+    "name_en": "Refillable Potion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 每次12秒回复100生命，商店补充",
+    "stats": [],
+    "effects": [
+      "每次12秒回复100生命，商店补充"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2051",
+    "name_cn": "守护者号角",
+    "name_en": "Guardian's Horn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 150生命值、复原力：、不屈不挠：、机制关键词：持续伤害",
+    "stats": [
+      "150生命值"
+    ],
+    "effects": [
+      "复原力：",
+      "不屈不挠：",
+      "机制关键词：持续伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2065",
+    "name_cn": "舒瑞娅的战歌",
+    "name_en": "Shurelya's Battlesong",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50法术强度、15技能急速、4%移动速度、125%基础法力回复、鼓舞演讲、主动为附近队友加速30%，持续4秒",
+    "stats": [
+      "50法术强度",
+      "15技能急速",
+      "4%移动速度",
+      "125%基础法力回复"
+    ],
+    "effects": [
+      "鼓舞演讲",
+      "主动为附近队友加速30%，持续4秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2138",
+    "name_cn": "钢铁合剂",
+    "name_en": "Elixir of Iron",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 3分钟获得300生命、25%韧性和体型加成",
+    "stats": [],
+    "effects": [
+      "3分钟获得300生命、25%韧性和体型加成"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2139",
+    "name_cn": "巫术合剂",
+    "name_en": "Elixir of Sorcery",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 3分钟获得50法强和15%法力回复",
+    "stats": [],
+    "effects": [
+      "3分钟获得50法强和15%法力回复"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2140",
+    "name_cn": "愤怒合剂",
+    "name_en": "Elixir of Wrath",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 3分钟获得30攻击力和对英雄的12%物理吸血",
+    "stats": [],
+    "effects": [
+      "3分钟获得30攻击力和对英雄的12%物理吸血"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "223069",
+    "name_cn": "虚空献祭",
+    "name_en": "Void Immolation",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "任务奖励 · 1000生命值、100护甲、80魔法抗性、25技能急速、200%基础生命回复、献祭、荒弃、造成或承受伤害后持续灼烧5秒，杀敌时在目标周围造成魔法伤害",
+    "stats": [
+      "1000生命值",
+      "100护甲",
+      "80魔法抗性",
+      "25技能急速",
+      "200%基础生命回复"
+    ],
+    "effects": [
+      "献祭",
+      "荒弃",
+      "造成或承受伤害后持续灼烧5秒，杀敌时在目标周围造成魔法伤害"
+    ],
+    "availability": "任务奖励"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "226668",
+    "name_cn": "终极九头蛇",
+    "name_en": "Ultra Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata",
+      "t24"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "任务奖励 · 200攻击力、25技能急速、25穿甲、1000生命值、15%全能吸血、终极九头蛇、机制关键词：物理伤害、26.24 主动对主目标与其他目标分别按最大生命值的4%和7%计算，被动按60%攻击力加2%最大生命值计算",
+    "stats": [
+      "200攻击力",
+      "25技能急速",
+      "25穿甲",
+      "1000生命值",
+      "15%全能吸血"
+    ],
+    "effects": [
+      "终极九头蛇",
+      "机制关键词：物理伤害",
+      "26.24 主动对主目标与其他目标分别按最大生命值的4%和7%计算，被动按60%攻击力加2%最大生命值计算"
+    ],
+    "availability": "任务奖励"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "228002",
+    "name_cn": "沃格勒特的巫师帽",
+    "name_en": "Wooglet's Witchcap",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "任务奖励 · 300法术强度、50护甲、20技能急速、魔法乐章：、时间停止、总法强提高50%，主动可进入2.5秒凝滞",
+    "stats": [
+      "300法术强度",
+      "50护甲",
+      "20技能急速"
+    ],
+    "effects": [
+      "魔法乐章：",
+      "时间停止",
+      "总法强提高50%，主动可进入2.5秒凝滞"
+    ],
+    "availability": "任务奖励"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2420",
+    "name_cn": "探索者的护臂",
+    "name_en": "Seeker's Armguard",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40法术强度、25护甲、时间停止",
+    "stats": [
+      "40法术强度",
+      "25护甲"
+    ],
+    "effects": [
+      "时间停止"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2421",
+    "name_cn": "碎裂的护臂",
+    "name_en": "Shattered Armguard",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使用后形态 · 40法术强度、25护甲、支离破碎的时间",
+    "stats": [
+      "40法术强度",
+      "25护甲"
+    ],
+    "effects": [
+      "支离破碎的时间"
+    ],
+    "availability": "使用后形态"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2501",
+    "name_cn": "霸王血铠",
+    "name_en": "Overlord's Bloodmail",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、550生命值、专横、报复、额外生命值的2.5%转为攻击力，残血进一步提升攻击力",
+    "stats": [
+      "40攻击力",
+      "550生命值"
+    ],
+    "effects": [
+      "专横",
+      "报复",
+      "额外生命值的2.5%转为攻击力，残血进一步提升攻击力"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2502",
+    "name_cn": "无终恨意",
+    "name_en": "Unending Despair",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、50护甲、15技能急速、苦楚、与英雄交战时每4秒伤害附近敌人，按伤害的250%回复自身",
+    "stats": [
+      "400生命值",
+      "50护甲",
+      "15技能急速"
+    ],
+    "effects": [
+      "苦楚",
+      "与英雄交战时每4秒伤害附近敌人，按伤害的250%回复自身"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2503",
+    "name_cn": "黯炎火炬",
+    "name_en": "Blackfire Torch",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 80法术强度、600法力、20技能急速、邪焰、黯炎、技能灼烧3秒，每名受灼烧的敌方英雄带来4%法强增益",
+    "stats": [
+      "80法术强度",
+      "600法力",
+      "20技能急速"
+    ],
+    "effects": [
+      "邪焰",
+      "黯炎",
+      "技能灼烧3秒，每名受灼烧的敌方英雄带来4%法强增益"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2504",
+    "name_cn": "败魔",
+    "name_en": "Kaenic Rookern",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、80魔法抗性、100%基础生命回复、法师之祸、连续15秒没有受到魔法伤害后获得魔法护盾",
+    "stats": [
+      "400生命值",
+      "80魔法抗性",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "法师之祸",
+      "连续15秒没有受到魔法伤害后获得魔法护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2508",
+    "name_cn": "命定灰烬",
+    "name_en": "Fated Ashes",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30法术强度、激燃、机制关键词：魔法伤害",
+    "stats": [
+      "30法术强度"
+    ],
+    "effects": [
+      "激燃",
+      "机制关键词：魔法伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2510",
+    "name_cn": "黄昏与黎明",
+    "name_en": "Dusk and Dawn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 300生命值、60法术强度、20技能急速、20%攻击速度、咒刃、施法强化下一击，附加魔伤、回复自身并额外触发一次攻击特效",
+    "stats": [
+      "300生命值",
+      "60法术强度",
+      "20技能急速",
+      "20%攻击速度"
+    ],
+    "effects": [
+      "咒刃",
+      "施法强化下一击，附加魔伤、回复自身并额外触发一次攻击特效"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2512",
+    "name_cn": "猎魔人弩箭",
+    "name_en": "Fiendhunter Bolts",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45%攻击速度、25%暴击几率、4%移动速度、守夜、开战弹幕、增加30大招急速。开大后8秒内的下三击提高攻速并触发特殊暴击",
+    "stats": [
+      "45%攻击速度",
+      "25%暴击几率",
+      "4%移动速度"
+    ],
+    "effects": [
+      "守夜",
+      "开战弹幕",
+      "增加30大招急速。开大后8秒内的下三击提高攻速并触发特殊暴击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2517",
+    "name_cn": "无穷饥渴",
+    "name_en": "Endless Hunger",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 65攻击力、5%全能吸血、20%韧性、饥馑、盛宴、额外攻击力提供技能急速，近期受你伤害的敌人阵亡可带来全能吸血",
+    "stats": [
+      "65攻击力",
+      "5%全能吸血",
+      "20%韧性"
+    ],
+    "effects": [
+      "饥馑",
+      "盛宴",
+      "额外攻击力提供技能急速，近期受你伤害的敌人阵亡可带来全能吸血"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2522",
+    "name_cn": "实现器",
+    "name_en": "Actualizer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 90法术强度、300法力、10技能急速、法力成真、开启8秒法力强化，耗蓝翻倍，基础技能冷却转速提高30%",
+    "stats": [
+      "90法术强度",
+      "300法力",
+      "10技能急速"
+    ],
+    "effects": [
+      "法力成真",
+      "开启8秒法力强化，耗蓝翻倍，基础技能冷却转速提高30%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2523",
+    "name_cn": "海克斯镜片 C44",
+    "name_en": "Hexoptics C44",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、25%暴击几率、高倍望远镜、奥术瞄准、随攻击距离提升伤害，最多提高10%",
+    "stats": [
+      "55攻击力",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "高倍望远镜",
+      "奥术瞄准",
+      "随攻击距离提升伤害，最多提高10%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2524",
+    "name_cn": "班德尔音管",
+    "name_en": "Bandlepipes",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 200生命值、15技能急速、20护甲、20魔法抗性、嘹亮旋律、对英雄施加减速或定身后加速，并为附近队友和自身提供攻速",
+    "stats": [
+      "200生命值",
+      "15技能急速",
+      "20护甲",
+      "20魔法抗性"
+    ],
+    "effects": [
+      "嘹亮旋律",
+      "对英雄施加减速或定身后加速，并为附近队友和自身提供攻速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2525",
+    "name_cn": "原生质护带",
+    "name_en": "Protoplasm Harness",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 600生命值、20技能急速、救主灵刃、即将跌破30%生命时暂时获得额外生命和回复，同时提高体型、移速和韧性",
+    "stats": [
+      "600生命值",
+      "20技能急速"
+    ],
+    "effects": [
+      "救主灵刃",
+      "即将跌破30%生命时暂时获得额外生命和回复，同时提高体型、移速和韧性"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2526",
+    "name_cn": "耳语头环",
+    "name_en": "Whispering Circlet",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 200生命值、8%治疗和护盾强度、75%基础法力回复、300法力、和谐、法力流、技能命中积攒最大法力，达到360点后转为歌之权冠",
+    "stats": [
+      "200生命值",
+      "8%治疗和护盾强度",
+      "75%基础法力回复",
+      "300法力"
+    ],
+    "effects": [
+      "和谐",
+      "法力流",
+      "技能命中积攒最大法力，达到360点后转为歌之权冠"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2530",
+    "name_cn": "歌之权冠",
+    "name_en": "Diadem of Songs",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "转化形态 · 200生命值、8%治疗和护盾强度、1000法力、100%基础法力回复、和谐、和音、自身或受支援队友进入英雄战斗时，每秒治疗附近生命最低的队友",
+    "stats": [
+      "200生命值",
+      "8%治疗和护盾强度",
+      "1000法力",
+      "100%基础法力回复"
+    ],
+    "effects": [
+      "和谐",
+      "和音",
+      "自身或受支援队友进入英雄战斗时，每秒治疗附近生命最低的队友"
+    ],
+    "availability": "转化形态"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3003",
+    "name_cn": "大天使之杖",
+    "name_en": "Archangel's Staff",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 70法术强度、600法力、25技能急速、敬畏、法力流、部分额外法力值转为法强，技能命中可积累法力",
+    "stats": [
+      "70法术强度",
+      "600法力",
+      "25技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "法力流",
+      "部分额外法力值转为法强，技能命中可积累法力"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3004",
+    "name_cn": "魔宗",
+    "name_en": "Manamune",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35攻击力、500法力、15技能急速、敬畏、法力流、叠加法力并提升攻击力，普攻和技能命中均可积累",
+    "stats": [
+      "35攻击力",
+      "500法力",
+      "15技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "法力流",
+      "叠加法力并提升攻击力，普攻和技能命中均可积累"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3006",
+    "name_cn": "狂战士胫甲",
+    "name_en": "Berserker's Greaves",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30%攻击速度、45移动速度",
+    "stats": [
+      "30%攻击速度",
+      "45移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3008",
+    "name_cn": "暴食胫甲",
+    "name_en": "Gluttonous Greaves",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 45移动速度、4%全能吸血、杀戮、机制关键词：叠加",
+    "stats": [
+      "45移动速度",
+      "4%全能吸血"
+    ],
+    "effects": [
+      "杀戮",
+      "机制关键词：叠加"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3009",
+    "name_cn": "轻灵之靴",
+    "name_en": "Boots of Swiftness",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 55移动速度、迅捷步、机制关键词：减速",
+    "stats": [
+      "55移动速度"
+    ],
+    "effects": [
+      "迅捷步",
+      "机制关键词：减速"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3020",
+    "name_cn": "法师之靴",
+    "name_en": "Sorcerer's Shoes",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 12法术穿透、45移动速度",
+    "stats": [
+      "12法术穿透",
+      "45移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3024",
+    "name_cn": "冰川圆盾",
+    "name_en": "Glacial Buckler",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25护甲、300法力、10技能急速",
+    "stats": [
+      "25护甲",
+      "300法力",
+      "10技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3031",
+    "name_cn": "无尽之刃",
+    "name_en": "Infinity Edge",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 75攻击力、25%暴击几率、30%暴击伤害、常驻攻击力、暴击率与暴击伤害",
+    "stats": [
+      "75攻击力",
+      "25%暴击几率",
+      "30%暴击伤害"
+    ],
+    "effects": [
+      "常驻攻击力、暴击率与暴击伤害"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3032",
+    "name_cn": "育恩塔尔荒野箭",
+    "name_en": "Yun Tal Wildarrows",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、45%攻击速度、0%暴击几率、熟能生巧、疾风骤雨、攻击永久积累暴击率，上限25%。攻击英雄后短时加攻速",
+    "stats": [
+      "50攻击力",
+      "45%攻击速度",
+      "0%暴击几率"
+    ],
+    "effects": [
+      "熟能生巧",
+      "疾风骤雨",
+      "攻击永久积累暴击率，上限25%。攻击英雄后短时加攻速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3033",
+    "name_cn": "凡性的提醒",
+    "name_en": "Mortal Reminder",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35攻击力、30%护甲穿透、25%暴击几率、重伤、物理伤害对英雄施加3秒40%重伤",
+    "stats": [
+      "35攻击力",
+      "30%护甲穿透",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "重伤",
+      "物理伤害对英雄施加3秒40%重伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3035",
+    "name_cn": "最后的轻语",
+    "name_en": "Last Whisper",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20攻击力、18%护甲穿透",
+    "stats": [
+      "20攻击力",
+      "18%护甲穿透"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3036",
+    "name_cn": "多米尼克领主的致意",
+    "name_en": "Lord Dominik's Regards",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35攻击力、35%护甲穿透、25%暴击几率、巨人杀手、根据敌方英雄额外生命值增伤，上限15%",
+    "stats": [
+      "35攻击力",
+      "35%护甲穿透",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "巨人杀手",
+      "根据敌方英雄额外生命值增伤，上限15%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3039",
+    "name_cn": "阿塔玛的清算",
+    "name_en": "Atma's Reckoning",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 700生命值、20%暴击几率、10技能急速、大手、额外生命值可提供至多30%额外暴击率",
+    "stats": [
+      "700生命值",
+      "20%暴击几率",
+      "10技能急速"
+    ],
+    "effects": [
+      "大手",
+      "额外生命值可提供至多30%额外暴击率"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3040",
+    "name_cn": "炽天使之拥",
+    "name_en": "Seraph's Embrace",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "叠层转化 · 70法术强度、1000法力、25技能急速、敬畏、救主灵刃、即将跌破30%生命时获得3秒护盾",
+    "stats": [
+      "70法术强度",
+      "1000法力",
+      "25技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "救主灵刃",
+      "即将跌破30%生命时获得3秒护盾"
+    ],
+    "availability": "叠层转化"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3042",
+    "name_cn": "魔切",
+    "name_en": "Muramana",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "叠层转化 · 35攻击力、1000法力、15技能急速、敬畏、冲击、最大法力值提供攻击力，攻击和技能对英雄附加法力值相关物伤",
+    "stats": [
+      "35攻击力",
+      "1000法力",
+      "15技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "冲击",
+      "最大法力值提供攻击力，攻击和技能对英雄附加法力值相关物伤"
+    ],
+    "availability": "叠层转化"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3044",
+    "name_cn": "净蚀",
+    "name_en": "Phage",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、200生命值、狂怒、机制关键词：移动速度",
+    "stats": [
+      "15攻击力",
+      "200生命值"
+    ],
+    "effects": [
+      "狂怒",
+      "机制关键词：移动速度"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3046",
+    "name_cn": "幻影之舞",
+    "name_en": "Phantom Dancer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 65%攻击速度、25%暴击几率、10%移动速度、幽影华尔兹、获得幽灵状态，可穿过单位",
+    "stats": [
+      "65%攻击速度",
+      "25%暴击几率",
+      "10%移动速度"
+    ],
+    "effects": [
+      "幽影华尔兹",
+      "获得幽灵状态，可穿过单位"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3047",
+    "name_cn": "铁板靴",
+    "name_en": "Plated Steelcaps",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25护甲、45移动速度、镀板",
+    "stats": [
+      "25护甲",
+      "45移动速度"
+    ],
+    "effects": [
+      "镀板"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3050",
+    "name_cn": "基克的聚合",
+    "name_en": "Zeke's Convergence",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 300生命值、25护甲、25魔法抗性、10技能急速、霜火风暴、开大后在身边产生持续5秒的风暴",
+    "stats": [
+      "300生命值",
+      "25护甲",
+      "25魔法抗性",
+      "10技能急速"
+    ],
+    "effects": [
+      "霜火风暴",
+      "开大后在身边产生持续5秒的风暴"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3051",
+    "name_cn": "缚炉之斧",
+    "name_en": "Hearthbound Axe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20攻击力、20%攻击速度",
+    "stats": [
+      "20攻击力",
+      "20%攻击速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3053",
+    "name_cn": "斯特拉克的挑战护手",
+    "name_en": "Sterak's Gage",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、20%韧性、抓人双爪、救主灵刃、提高攻击力，在危急血线触发救主灵刃",
+    "stats": [
+      "400生命值",
+      "20%韧性"
+    ],
+    "effects": [
+      "抓人双爪",
+      "救主灵刃",
+      "提高攻击力，在危急血线触发救主灵刃"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3057",
+    "name_cn": "耀光",
+    "name_en": "Sheen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 10技能急速、咒刃、机制关键词：物理伤害、攻击特效、普通攻击",
+    "stats": [
+      "10技能急速"
+    ],
+    "effects": [
+      "咒刃",
+      "机制关键词：物理伤害、攻击特效、普通攻击"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3065",
+    "name_cn": "振奋盔甲",
+    "name_en": "Spirit Visage",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、50魔法抗性、10技能急速、100%基础生命回复、无拘活力、自己受到的治疗与护盾效果增强25%",
+    "stats": [
+      "400生命值",
+      "50魔法抗性",
+      "10技能急速",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "无拘活力",
+      "自己受到的治疗与护盾效果增强25%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3066",
+    "name_cn": "带翼的月板甲",
+    "name_en": "Winged Moonplate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 200生命值、4%移动速度",
+    "stats": [
+      "200生命值",
+      "4%移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3067",
+    "name_cn": "燃烧宝石",
+    "name_en": "Kindlegem",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 200生命值、10技能急速",
+    "stats": [
+      "200生命值",
+      "10技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3068",
+    "name_cn": "日炎圣盾",
+    "name_en": "Sunfire Aegis",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 350生命值、50护甲、10技能急速、献祭、受伤或造成伤害后对身边目标持续灼烧3秒",
+    "stats": [
+      "350生命值",
+      "50护甲",
+      "10技能急速"
+    ],
+    "effects": [
+      "献祭",
+      "受伤或造成伤害后对身边目标持续灼烧3秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3070",
+    "name_cn": "女神之泪",
+    "name_en": "Tear of the Goddess",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 240法力、法力流、帮助之手、技能命中叠加最大法力值，上限360",
+    "stats": [
+      "240法力"
+    ],
+    "effects": [
+      "法力流",
+      "帮助之手",
+      "技能命中叠加最大法力值，上限360"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3071",
+    "name_cn": "黑色切割者",
+    "name_en": "Black Cleaver",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、400生命值、20技能急速、切割、热烈、物理伤害对英雄每层削减6%护甲，6秒内最多叠5层",
+    "stats": [
+      "45攻击力",
+      "400生命值",
+      "20技能急速"
+    ],
+    "effects": [
+      "切割",
+      "热烈",
+      "物理伤害对英雄每层削减6%护甲，6秒内最多叠5层"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3072",
+    "name_cn": "饮血剑",
+    "name_en": "Bloodthirster",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 80攻击力、15%生命偷取、灵液护盾、生命偷取造成的过量回复转化为护盾",
+    "stats": [
+      "80攻击力",
+      "15%生命偷取"
+    ],
+    "effects": [
+      "灵液护盾",
+      "生命偷取造成的过量回复转化为护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3073",
+    "name_cn": "海克斯注力刚壁",
+    "name_en": "Experimental Hexplate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、20%攻击速度、450生命值、海克斯充能、过载、提供30大招急速，施放大招后8秒内加攻速和移速",
+    "stats": [
+      "40攻击力",
+      "20%攻击速度",
+      "450生命值"
+    ],
+    "effects": [
+      "海克斯充能",
+      "过载",
+      "提供30大招急速，施放大招后8秒内加攻速和移速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3074",
+    "name_cn": "贪欲九头蛇",
+    "name_en": "Ravenous Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 65攻击力、15技能急速、12%生命偷取、顺劈、血斩、攻击附带顺劈，主动对周围敌人造成物理伤害",
+    "stats": [
+      "65攻击力",
+      "15技能急速",
+      "12%生命偷取"
+    ],
+    "effects": [
+      "顺劈",
+      "血斩",
+      "攻击附带顺劈，主动对周围敌人造成物理伤害"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3075",
+    "name_cn": "荆棘之甲",
+    "name_en": "Thornmail",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 150生命值、75护甲、荆棘、被普攻击中会反弹魔伤，若攻击者为英雄则附加3秒40%重伤",
+    "stats": [
+      "150生命值",
+      "75护甲"
+    ],
+    "effects": [
+      "荆棘",
+      "被普攻击中会反弹魔伤，若攻击者为英雄则附加3秒40%重伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3076",
+    "name_cn": "棘刺背心",
+    "name_en": "Bramble Vest",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30护甲、荆棘、机制关键词：魔法伤害",
+    "stats": [
+      "30护甲"
+    ],
+    "effects": [
+      "荆棘",
+      "机制关键词：魔法伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3077",
+    "name_cn": "提亚马特",
+    "name_en": "Tiamat",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力、顺劈、新月、机制关键词：物理伤害",
+    "stats": [
+      "25攻击力"
+    ],
+    "effects": [
+      "顺劈",
+      "新月",
+      "机制关键词：物理伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3078",
+    "name_cn": "三相之力",
+    "name_en": "Trinity Force",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 36攻击力、30%攻击速度、333生命值、15技能急速、咒刃、加快、施法后下一击附加物伤，攻击单位后加速2秒",
+    "stats": [
+      "36攻击力",
+      "30%攻击速度",
+      "333生命值",
+      "15技能急速"
+    ],
+    "effects": [
+      "咒刃",
+      "加快",
+      "施法后下一击附加物伤，攻击单位后加速2秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3082",
+    "name_cn": "守望者铠甲",
+    "name_en": "Warden's Mail",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40护甲、坚如磐石",
+    "stats": [
+      "40护甲"
+    ],
+    "effects": [
+      "坚如磐石"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3083",
+    "name_cn": "狂徒铠甲",
+    "name_en": "Warmog's Armor",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 1000生命值、100%基础生命回复、狂徒之心、狂徒之活力、额外生命达到2000且8秒未受伤时持续回血，装备生命值提供12%额外收益",
+    "stats": [
+      "1000生命值",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "狂徒之心",
+      "狂徒之活力",
+      "额外生命达到2000且8秒未受伤时持续回血，装备生命值提供12%额外收益"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3084",
+    "name_cn": "心之钢",
+    "name_en": "Heartsteel",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 900生命值、100%基础生命回复、庞然吞食、歌利亚巨人、在敌方英雄附近蓄力，强化普攻附加物理伤害并按该伤害的10%增加最大生命",
+    "stats": [
+      "900生命值",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "庞然吞食",
+      "歌利亚巨人",
+      "在敌方英雄附近蓄力，强化普攻附加物理伤害并按该伤害的10%增加最大生命"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3085",
+    "name_cn": "卢安娜的飓风",
+    "name_en": "Runaan's Hurricane",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40%攻击速度、25%暴击几率、5%移动速度、风怒、普攻额外分射两名敌人，弩箭可触发攻击特效",
+    "stats": [
+      "40%攻击速度",
+      "25%暴击几率",
+      "5%移动速度"
+    ],
+    "effects": [
+      "风怒",
+      "普攻额外分射两名敌人，弩箭可触发攻击特效"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3086",
+    "name_cn": "狂热",
+    "name_en": "Zeal",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15%攻击速度、15%暴击几率、4%移动速度",
+    "stats": [
+      "15%攻击速度",
+      "15%暴击几率",
+      "4%移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3087",
+    "name_cn": "斯塔缇克电刃",
+    "name_en": "Statikk Shiv",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、45法术强度、30%攻击速度、4%移动速度、电火花、电疗、盈能攻击引发连锁闪电，普攻加快充能",
+    "stats": [
+      "45攻击力",
+      "45法术强度",
+      "30%攻击速度",
+      "4%移动速度"
+    ],
+    "effects": [
+      "电火花",
+      "电疗",
+      "盈能攻击引发连锁闪电，普攻加快充能"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3089",
+    "name_cn": "灭世者的死亡之帽",
+    "name_en": "Rabadon's Deathcap",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 130法术强度、魔法乐章、总法术强度增加30%",
+    "stats": [
+      "130法术强度"
+    ],
+    "effects": [
+      "魔法乐章",
+      "总法术强度增加30%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3091",
+    "name_cn": "智慧末刃",
+    "name_en": "Wit's End",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50%攻击速度、45魔法抗性、20%韧性、喧争、攻击特效附加魔法伤害",
+    "stats": [
+      "50%攻击速度",
+      "45魔法抗性",
+      "20%韧性"
+    ],
+    "effects": [
+      "喧争",
+      "攻击特效附加魔法伤害"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3094",
+    "name_cn": "疾射火炮",
+    "name_en": "Rapid Firecannon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35%攻击速度、25%暴击几率、4%移动速度、神射手、盈能攻击提高35%射程并附加40魔伤",
+    "stats": [
+      "35%攻击速度",
+      "25%暴击几率",
+      "4%移动速度"
+    ],
+    "effects": [
+      "神射手",
+      "盈能攻击提高35%射程并附加40魔伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3095",
+    "name_cn": "岚切",
+    "name_en": "Stormrazor",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、25%攻击速度、25%暴击几率、盈能、弩箭、盈能攻击附加魔伤并加速45%，持续1.5秒",
+    "stats": [
+      "50攻击力",
+      "25%攻击速度",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "盈能",
+      "弩箭",
+      "盈能攻击附加魔伤并加速45%，持续1.5秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3100",
+    "name_cn": "巫妖之祸",
+    "name_en": "Lich Bane",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 100法术强度、6%移动速度、10技能急速、咒刃、施法后下次攻击附加魔伤",
+    "stats": [
+      "100法术强度",
+      "6%移动速度",
+      "10技能急速"
+    ],
+    "effects": [
+      "咒刃",
+      "施法后下次攻击附加魔伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3102",
+    "name_cn": "女妖面纱",
+    "name_en": "Banshee's Veil",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 105法术强度、40魔法抗性、废除、法术盾挡下一次敌方技能",
+    "stats": [
+      "105法术强度",
+      "40魔法抗性"
+    ],
+    "effects": [
+      "废除",
+      "法术盾挡下一次敌方技能"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3107",
+    "name_cn": "救赎",
+    "name_en": "Redemption",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 30法术强度、15技能急速、100%基础法力回复、10%治疗和护盾强度、干涉、主动延迟2.5秒治疗友方并对敌方英雄造成10%最大生命值真伤",
+    "stats": [
+      "30法术强度",
+      "15技能急速",
+      "100%基础法力回复",
+      "10%治疗和护盾强度"
+    ],
+    "effects": [
+      "干涉",
+      "主动延迟2.5秒治疗友方并对敌方英雄造成10%最大生命值真伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3108",
+    "name_cn": "恶魔法典",
+    "name_en": "Fiendish Codex",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25法术强度、10技能急速",
+    "stats": [
+      "25法术强度",
+      "10技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3109",
+    "name_cn": "骑士之誓",
+    "name_en": "Knight's Vow",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 200生命值、40护甲、10技能急速、100%基础生命回复、牺牲、立誓、在誓约者附近分担其14%伤害，其对英雄输出可回复自身",
+    "stats": [
+      "200生命值",
+      "40护甲",
+      "10技能急速",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "牺牲",
+      "立誓",
+      "在誓约者附近分担其14%伤害，其对英雄输出可回复自身"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3110",
+    "name_cn": "冰霜之心",
+    "name_en": "Frozen Heart",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 75护甲、400法力、20技能急速、凛冬之抚、附近敌方英雄攻速降低20%",
+    "stats": [
+      "75护甲",
+      "400法力",
+      "20技能急速"
+    ],
+    "effects": [
+      "凛冬之抚",
+      "附近敌方英雄攻速降低20%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3111",
+    "name_cn": "水银之靴",
+    "name_en": "Mercury's Treads",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20魔法抗性、45移动速度、30%韧性",
+    "stats": [
+      "20魔法抗性",
+      "45移动速度",
+      "30%韧性"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3112",
+    "name_cn": "守护者法球",
+    "name_en": "Guardian's Orb",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 50法术强度、150生命值、复原力：、机制关键词：法力值",
+    "stats": [
+      "50法术强度",
+      "150生命值"
+    ],
+    "effects": [
+      "复原力：",
+      "机制关键词：法力值"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3113",
+    "name_cn": "以太精魂",
+    "name_en": "Aether Wisp",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30法术强度、4%移动速度",
+    "stats": [
+      "30法术强度",
+      "4%移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3114",
+    "name_cn": "禁忌雕像",
+    "name_en": "Forbidden Idol",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 50%基础法力回复、8%治疗和护盾强度",
+    "stats": [
+      "50%基础法力回复",
+      "8%治疗和护盾强度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3115",
+    "name_cn": "纳什之牙",
+    "name_en": "Nashor's Tooth",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 80法术强度、50%攻击速度、15技能急速、艾卡西亚之咬、普攻可附加魔法攻击特效",
+    "stats": [
+      "80法术强度",
+      "50%攻击速度",
+      "15技能急速"
+    ],
+    "effects": [
+      "艾卡西亚之咬",
+      "普攻可附加魔法攻击特效"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3116",
+    "name_cn": "瑞莱的冰晶节杖",
+    "name_en": "Rylai's Crystal Scepter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 65法术强度、400生命值、凝霜、伤害技能施加持续1秒的30%减速",
+    "stats": [
+      "65法术强度",
+      "400生命值"
+    ],
+    "effects": [
+      "凝霜",
+      "伤害技能施加持续1秒的30%减速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3118",
+    "name_cn": "残疫",
+    "name_en": "Malignance",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 90法术强度、600法力、15技能急速、蔑视、憎恨之雾、提供20大招急速，大招伤害英雄后造成3秒地面灼烧和魔抗削减",
+    "stats": [
+      "90法术强度",
+      "600法力",
+      "15技能急速"
+    ],
+    "effects": [
+      "蔑视",
+      "憎恨之雾",
+      "提供20大招急速，大招伤害英雄后造成3秒地面灼烧和魔抗削减"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3119",
+    "name_cn": "凛冬之临",
+    "name_en": "Winter's Approach",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 550生命值、500法力、15技能急速、敬畏、法力流、攻击与技能命中叠法力，达到360点后转化成末日寒冬",
+    "stats": [
+      "550生命值",
+      "500法力",
+      "15技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "法力流",
+      "攻击与技能命中叠法力，达到360点后转化成末日寒冬"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3121",
+    "name_cn": "末日寒冬",
+    "name_en": "Fimbulwinter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "叠层转化 · 550生命值、1000法力、15技能急速、敬畏、永续、定身英雄可获得3秒护盾，近战还可用减速触发，附近敌人多时护盾更厚",
+    "stats": [
+      "550生命值",
+      "1000法力",
+      "15技能急速"
+    ],
+    "effects": [
+      "敬畏",
+      "永续",
+      "定身英雄可获得3秒护盾，近战还可用减速触发，附近敌人多时护盾更厚"
+    ],
+    "availability": "叠层转化"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3123",
+    "name_cn": "死刑宣告",
+    "name_en": "Executioner's Calling",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、重伤、机制关键词：物理伤害",
+    "stats": [
+      "15攻击力"
+    ],
+    "effects": [
+      "重伤",
+      "机制关键词：物理伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3124",
+    "name_cn": "鬼索的狂暴之刃",
+    "name_en": "Guinsoo's Rageblade",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 30攻击力、30法术强度、25%攻击速度、怨怒、沸腾打击、攻击叠攻速，满4层后每第三次攻击触发两次攻击特效",
+    "stats": [
+      "30攻击力",
+      "30法术强度",
+      "25%攻击速度"
+    ],
+    "effects": [
+      "怨怒",
+      "沸腾打击",
+      "攻击叠攻速，满4层后每第三次攻击触发两次攻击特效"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3133",
+    "name_cn": "考尔菲德的战锤",
+    "name_en": "Caulfield's Warhammer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20攻击力、10技能急速",
+    "stats": [
+      "20攻击力",
+      "10技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3134",
+    "name_cn": "锯齿短匕",
+    "name_en": "Serrated Dirk",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20攻击力、10穿甲",
+    "stats": [
+      "20攻击力",
+      "10穿甲"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3135",
+    "name_cn": "虚空之杖",
+    "name_en": "Void Staff",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 95法术强度、40%法术穿透、提供百分比法术穿透",
+    "stats": [
+      "95法术强度",
+      "40%法术穿透"
+    ],
+    "effects": [
+      "提供百分比法术穿透"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3137",
+    "name_cn": "蜕生",
+    "name_en": "Cryptbloom",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 75法术强度、30%法术穿透、20技能急速、死中焕生、敌人在受到你伤害后3秒内阵亡，会在当地生成治疗友军的新星",
+    "stats": [
+      "75法术强度",
+      "30%法术穿透",
+      "20技能急速"
+    ],
+    "effects": [
+      "死中焕生",
+      "敌人在受到你伤害后3秒内阵亡，会在当地生成治疗友军的新星"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3139",
+    "name_cn": "水银弯刀",
+    "name_en": "Mercurial Scimitar",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、35魔法抗性、10%生命偷取、主动、水银、主动解除除浮空外的控制并加速",
+    "stats": [
+      "50攻击力",
+      "35魔法抗性",
+      "10%生命偷取"
+    ],
+    "effects": [
+      "主动",
+      "水银",
+      "主动解除除浮空外的控制并加速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3140",
+    "name_cn": "水银饰带",
+    "name_en": "Quicksilver Sash",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30魔法抗性、水银",
+    "stats": [
+      "30魔法抗性"
+    ],
+    "effects": [
+      "水银"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3142",
+    "name_cn": "幽梦之灵",
+    "name_en": "Youmuu's Ghostblade",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、18穿甲、4%移动速度、鬼影萦绕、鬼魂步伐、脱战时加速，主动提供加速和幽灵状态",
+    "stats": [
+      "55攻击力",
+      "18穿甲",
+      "4%移动速度"
+    ],
+    "effects": [
+      "鬼影萦绕",
+      "鬼魂步伐",
+      "脱战时加速，主动提供加速和幽灵状态"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3143",
+    "name_cn": "兰顿之兆",
+    "name_en": "Randuin's Omen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 350生命值、75护甲、复原力、谦卑、降低30%所受暴击伤害，主动对周围施加2秒70%减速",
+    "stats": [
+      "350生命值",
+      "75护甲"
+    ],
+    "effects": [
+      "复原力",
+      "谦卑",
+      "降低30%所受暴击伤害，主动对周围施加2秒70%减速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3144",
+    "name_cn": "斥候弹弓",
+    "name_en": "Scout's Slingshot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20%攻击速度、靶心、机制关键词：魔法伤害、冷却时间",
+    "stats": [
+      "20%攻击速度"
+    ],
+    "effects": [
+      "靶心",
+      "机制关键词：魔法伤害、冷却时间"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3145",
+    "name_cn": "海克斯科技发电机",
+    "name_en": "Hextech Alternator",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 45法术强度、转速加快、机制关键词：魔法伤害",
+    "stats": [
+      "45法术强度"
+    ],
+    "effects": [
+      "转速加快",
+      "机制关键词：魔法伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3146",
+    "name_cn": "海克斯科技枪刃",
+    "name_en": "Hextech Gunblade",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 80法术强度、40攻击力、10%全能吸血、主动、闪电弹、主动打出单体魔伤并减速25%，持续1.5秒",
+    "stats": [
+      "80法术强度",
+      "40攻击力",
+      "10%全能吸血"
+    ],
+    "effects": [
+      "主动",
+      "闪电弹",
+      "主动打出单体魔伤并减速25%，持续1.5秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3147",
+    "name_cn": "幽魂面具",
+    "name_en": "Haunting Guise",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30法术强度、200生命值、癫狂、机制关键词：额外伤害",
+    "stats": [
+      "30法术强度",
+      "200生命值"
+    ],
+    "effects": [
+      "癫狂",
+      "机制关键词：额外伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3152",
+    "name_cn": "海克斯科技火箭腰带",
+    "name_en": "Hextech Rocketbelt",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60法术强度、350生命值、10技能急速、超音速、向指定方向位移并射出魔法弹",
+    "stats": [
+      "60法术强度",
+      "350生命值",
+      "10技能急速"
+    ],
+    "effects": [
+      "超音速",
+      "向指定方向位移并射出魔法弹"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3153",
+    "name_cn": "破败王者之刃",
+    "name_en": "Blade of The Ruined King",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、25%攻击速度、10%生命偷取、雾之锋、抓挠之影、普攻附加与目标当前生命相关的物伤，攻击英雄三次后减速",
+    "stats": [
+      "40攻击力",
+      "25%攻击速度",
+      "10%生命偷取"
+    ],
+    "effects": [
+      "雾之锋",
+      "抓挠之影",
+      "普攻附加与目标当前生命相关的物伤，攻击英雄三次后减速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3155",
+    "name_cn": "海克斯饮魔刀",
+    "name_en": "Hexdrinker",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力、25魔法抗性、救主灵刃、机制关键词：魔法伤害、护盾",
+    "stats": [
+      "25攻击力",
+      "25魔法抗性"
+    ],
+    "effects": [
+      "救主灵刃",
+      "机制关键词：魔法伤害、护盾"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3156",
+    "name_cn": "玛莫提乌斯之噬",
+    "name_en": "Maw of Malmortius",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60攻击力、15技能急速、40魔法抗性、救主灵刃、魔伤将生命压到30%以下时提供魔法盾与全能吸血",
+    "stats": [
+      "60攻击力",
+      "15技能急速",
+      "40魔法抗性"
+    ],
+    "effects": [
+      "救主灵刃",
+      "魔伤将生命压到30%以下时提供魔法盾与全能吸血"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3157",
+    "name_cn": "中娅沙漏",
+    "name_en": "Zhonya's Hourglass",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 105法术强度、50护甲、时间停止、主动进入2.5秒凝滞",
+    "stats": [
+      "105法术强度",
+      "50护甲"
+    ],
+    "effects": [
+      "时间停止",
+      "主动进入2.5秒凝滞"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3158",
+    "name_cn": "明朗之靴",
+    "name_en": "Ionian Boots of Lucidity",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 10技能急速、45移动速度、艾欧尼亚的洞悉、机制关键词：召唤",
+    "stats": [
+      "10技能急速",
+      "45移动速度"
+    ],
+    "effects": [
+      "艾欧尼亚的洞悉",
+      "机制关键词：召唤"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3161",
+    "name_cn": "朔极之矛",
+    "name_en": "Spear of Shojin",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、450生命值、龙之力量、专注意志、增加25基础技能急速。技能伤害可叠加提高技能和被动输出，最多4层",
+    "stats": [
+      "45攻击力",
+      "450生命值"
+    ],
+    "effects": [
+      "龙之力量",
+      "专注意志",
+      "增加25基础技能急速。技能伤害可叠加提高技能和被动输出，最多4层"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3165",
+    "name_cn": "莫雷洛秘典",
+    "name_en": "Morellonomicon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 75法术强度、350生命值、15技能急速、重伤、魔伤对英雄附加持续3秒的40%重伤",
+    "stats": [
+      "75法术强度",
+      "350生命值",
+      "15技能急速"
+    ],
+    "effects": [
+      "重伤",
+      "魔伤对英雄附加持续3秒的40%重伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3177",
+    "name_cn": "守护者之刃",
+    "name_en": "Guardian's Blade",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 30攻击力、150生命值、15技能急速",
+    "stats": [
+      "30攻击力",
+      "150生命值",
+      "15技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3179",
+    "name_cn": "黯影阔剑",
+    "name_en": "Umbral Glaive",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60攻击力、18穿甲、15技能急速、夜行者、封锁、离开敌方视野一段时间后强化对英雄的下一击",
+    "stats": [
+      "60攻击力",
+      "18穿甲",
+      "15技能急速"
+    ],
+    "effects": [
+      "夜行者",
+      "封锁",
+      "离开敌方视野一段时间后强化对英雄的下一击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3181",
+    "name_cn": "破舰者",
+    "name_en": "Hullbreaker",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、500生命值、4%移动速度、船长、登舰小组、连续攻击累积强化，对英雄的第五击追加物伤",
+    "stats": [
+      "40攻击力",
+      "500生命值",
+      "4%移动速度"
+    ],
+    "effects": [
+      "船长",
+      "登舰小组",
+      "连续攻击累积强化，对英雄的第五击追加物伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3184",
+    "name_cn": "守护者战锤",
+    "name_en": "Guardian's Hammer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力、150生命值、5%生命偷取",
+    "stats": [
+      "25攻击力",
+      "150生命值",
+      "5%生命偷取"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3190",
+    "name_cn": "钢铁烈阳之匣",
+    "name_en": "Locket of the Iron Solari",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 200生命值、30护甲、30魔法抗性、10技能急速、虔诚、主动给周围友军施加逐渐衰减的护盾",
+    "stats": [
+      "200生命值",
+      "30护甲",
+      "30魔法抗性",
+      "10技能急速"
+    ],
+    "effects": [
+      "虔诚",
+      "主动给周围友军施加逐渐衰减的护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3211",
+    "name_cn": "幽魂斗篷",
+    "name_en": "Spectre's Cowl",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 200生命值、35魔法抗性、100%基础生命回复",
+    "stats": [
+      "200生命值",
+      "35魔法抗性",
+      "100%基础生命回复"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3222",
+    "name_cn": "米凯尔的祝福",
+    "name_en": "Mikael's Blessing",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 250生命值、100%基础法力回复、12%治疗和护盾强度、15技能急速、纯化、为一名队友解除控制，浮空和压制除外",
+    "stats": [
+      "250生命值",
+      "100%基础法力回复",
+      "12%治疗和护盾强度",
+      "15技能急速"
+    ],
+    "effects": [
+      "纯化",
+      "为一名队友解除控制，浮空和压制除外"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3302",
+    "name_cn": "界弓",
+    "name_en": "Terminus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 30攻击力、35%攻击速度、晦影、交相、对英雄攻击时交替获得双抗和双穿，普攻附带魔伤",
+    "stats": [
+      "30攻击力",
+      "35%攻击速度"
+    ],
+    "effects": [
+      "晦影",
+      "交相",
+      "对英雄攻击时交替获得双抗和双穿，普攻附带魔伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3400",
+    "name_cn": "你也有份",
+    "name_en": "Your Cut",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "派克处决分金 · 与派克大招处决相关的金币凭证",
+    "stats": [],
+    "effects": [
+      "与派克大招处决相关的金币凭证"
+    ],
+    "availability": "派克处决分金"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3504",
+    "name_cn": "炽热香炉",
+    "name_en": "Ardent Censer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45法术强度、10%治疗和护盾强度、125%基础法力回复、4%移动速度、圣洁化、治疗或护盾可同时强化自身和受益队友的攻击",
+    "stats": [
+      "45法术强度",
+      "10%治疗和护盾强度",
+      "125%基础法力回复",
+      "4%移动速度"
+    ],
+    "effects": [
+      "圣洁化",
+      "治疗或护盾可同时强化自身和受益队友的攻击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3508",
+    "name_cn": "夺萃之镰",
+    "name_en": "Essence Reaver",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、20技能急速、25%暴击几率、咒刃、施法强化下次普攻，追加物伤并回蓝",
+    "stats": [
+      "50攻击力",
+      "20技能急速",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "咒刃",
+      "施法强化下次普攻，追加物伤并回蓝"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3599",
+    "name_cn": "卡莉丝塔的黑色长矛",
+    "name_en": "Kalista's Black Spear",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "誓约绑定 · 指定一位友军作为誓约者",
+    "stats": [],
+    "effects": [
+      "指定一位友军作为誓约者"
+    ],
+    "availability": "誓约绑定"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3600",
+    "name_cn": "卡莉丝塔的黑色长矛",
+    "name_en": "Kalista's Black Spear",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "誓约绑定 · 绑定友军，需要卡莉丝塔终极技能",
+    "stats": [],
+    "effects": [
+      "绑定友军，需要卡莉丝塔终极技能"
+    ],
+    "availability": "誓约绑定"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3742",
+    "name_cn": "亡者的板甲",
+    "name_en": "Dead Man's Plate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 350生命值、55护甲、4%移动速度、沉船者、永不沉没、移动积蓄移速并强化下次攻击",
+    "stats": [
+      "350生命值",
+      "55护甲",
+      "4%移动速度"
+    ],
+    "effects": [
+      "沉船者",
+      "永不沉没",
+      "移动积蓄移速并强化下次攻击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3748",
+    "name_cn": "巨型九头蛇",
+    "name_en": "Titanic Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、600生命值、顺劈、刚斩、顺劈波及目标后方，可主动强化攻击",
+    "stats": [
+      "40攻击力",
+      "600生命值"
+    ],
+    "effects": [
+      "顺劈",
+      "刚斩",
+      "顺劈波及目标后方，可主动强化攻击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3801",
+    "name_cn": "晶体护腕",
+    "name_en": "Crystalline Bracer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 200生命值、100%基础生命回复",
+    "stats": [
+      "200生命值",
+      "100%基础生命回复"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3802",
+    "name_cn": "遗失的章节",
+    "name_en": "Lost Chapter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40法术强度、300法力、10技能急速、启蒙、机制关键词：法力值",
+    "stats": [
+      "40法术强度",
+      "300法力",
+      "10技能急速"
+    ],
+    "effects": [
+      "启蒙",
+      "机制关键词：法力值"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3803",
+    "name_cn": "万世催化石",
+    "name_en": "Catalyst of Aeons",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 300生命值、375法力、永恒、机制关键词：治疗、法力值",
+    "stats": [
+      "300生命值",
+      "375法力"
+    ],
+    "effects": [
+      "永恒",
+      "机制关键词：治疗、法力值"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3814",
+    "name_cn": "夜之锋刃",
+    "name_en": "Edge of Night",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、15穿甲、250生命值、废除、获得可抵挡一次敌方技能的法术盾",
+    "stats": [
+      "50攻击力",
+      "15穿甲",
+      "250生命值"
+    ],
+    "effects": [
+      "废除",
+      "获得可抵挡一次敌方技能的法术盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3916",
+    "name_cn": "湮灭宝珠",
+    "name_en": "Oblivion Orb",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25法术强度、重伤、机制关键词：魔法伤害",
+    "stats": [
+      "25法术强度"
+    ],
+    "effects": [
+      "重伤",
+      "机制关键词：魔法伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4003",
+    "name_cn": "救生索",
+    "name_en": "Lifeline",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25攻击力、5穿甲、4%移动速度、主动 -、灵魂之锚、机制关键词：标记",
+    "stats": [
+      "25攻击力",
+      "5穿甲",
+      "4%移动速度"
+    ],
+    "effects": [
+      "主动 -",
+      "灵魂之锚",
+      "机制关键词：标记"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4004",
+    "name_cn": "幽魂弯刀",
+    "name_en": "Spectral Cutlass",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、15穿甲、4%移动速度、主动 -、灵魂之锚、记录位置并在4秒后返回，也可主动提前返回",
+    "stats": [
+      "50攻击力",
+      "15穿甲",
+      "4%移动速度"
+    ],
+    "effects": [
+      "主动 -",
+      "灵魂之锚",
+      "记录位置并在4秒后返回，也可主动提前返回"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4005",
+    "name_cn": "帝国指令",
+    "name_en": "Imperial Mandate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60法术强度、15技能急速、150%基础法力回复、控制、命令、定身类技能获得20急速，定身英雄附带4秒7%易损",
+    "stats": [
+      "60法术强度",
+      "15技能急速",
+      "150%基础法力回复"
+    ],
+    "effects": [
+      "控制",
+      "命令",
+      "定身类技能获得20急速，定身英雄附带4秒7%易损"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4401",
+    "name_cn": "自然之力",
+    "name_en": "Force of Nature",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、55魔法抗性、4%移动速度、坚定、累计承受8次英雄魔伤后增加70魔抗和6%移速",
+    "stats": [
+      "400生命值",
+      "55魔法抗性",
+      "4%移动速度"
+    ],
+    "effects": [
+      "坚定",
+      "累计承受8次英雄魔伤后增加70魔抗和6%移速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4628",
+    "name_cn": "视界专注",
+    "name_en": "Horizon Focus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 75法术强度、25技能急速、高能射击、专注、对距离至少600的英雄造成技能伤害可使其显形",
+    "stats": [
+      "75法术强度",
+      "25技能急速"
+    ],
+    "effects": [
+      "高能射击",
+      "专注",
+      "对距离至少600的英雄造成技能伤害可使其显形"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4629",
+    "name_cn": "星界驱驰",
+    "name_en": "Cosmic Drive",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 70法术强度、350生命值、25技能急速、4%移动速度、咒舞、对英雄造成魔伤或真伤后加速4秒",
+    "stats": [
+      "70法术强度",
+      "350生命值",
+      "25技能急速",
+      "4%移动速度"
+    ],
+    "effects": [
+      "咒舞",
+      "对英雄造成魔伤或真伤后加速4秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4630",
+    "name_cn": "枯萎珠宝",
+    "name_en": "Blighting Jewel",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 25法术强度、13%法术穿透",
+    "stats": [
+      "25法术强度",
+      "13%法术穿透"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4632",
+    "name_cn": "翠绿屏障",
+    "name_en": "Verdant Barrier",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 40法术强度、25魔法抗性、废除、机制关键词：护盾",
+    "stats": [
+      "40法术强度",
+      "25魔法抗性"
+    ],
+    "effects": [
+      "废除",
+      "机制关键词：护盾"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4633",
+    "name_cn": "裂隙制造者",
+    "name_en": "Riftmaker",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 70法术强度、350生命值、15技能急速、虚空腐蚀、虚空灌注、对英雄持续战斗每秒增伤2%，最多8%，满层获得全能吸血",
+    "stats": [
+      "70法术强度",
+      "350生命值",
+      "15技能急速"
+    ],
+    "effects": [
+      "虚空腐蚀",
+      "虚空灌注",
+      "对英雄持续战斗每秒增伤2%，最多8%，满层获得全能吸血"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4642",
+    "name_cn": "班德尔玻璃镜",
+    "name_en": "Bandleglass Mirror",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 20法术强度、100%基础法力回复、10技能急速",
+    "stats": [
+      "20法术强度",
+      "100%基础法力回复",
+      "10技能急速"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4645",
+    "name_cn": "影焰",
+    "name_en": "Shadowflame",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 110法术强度、15法术穿透、余烬绽放、目标生命低于40%时魔伤和真伤可暴击",
+    "stats": [
+      "110法术强度",
+      "15法术穿透"
+    ],
+    "effects": [
+      "余烬绽放",
+      "目标生命低于40%时魔伤和真伤可暴击"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "4646",
+    "name_cn": "风暴狂涌",
+    "name_en": "Stormsurge",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 90法术强度、15法术穿透、6%移动速度、风暴掠袭、风啸、在2.5秒内打掉目标25%最大生命可触发风啸",
+    "stats": [
+      "90法术强度",
+      "15法术穿透",
+      "6%移动速度"
+    ],
+    "effects": [
+      "风暴掠袭",
+      "风啸",
+      "在2.5秒内打掉目标25%最大生命可触发风啸"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6333",
+    "name_cn": "死亡之舞",
+    "name_en": "Death's Dance",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60攻击力、50护甲、15技能急速、无视痛苦、蔑视、部分伤害延后至3秒内结算",
+    "stats": [
+      "60攻击力",
+      "50护甲",
+      "15技能急速"
+    ],
+    "effects": [
+      "无视痛苦",
+      "蔑视",
+      "部分伤害延后至3秒内结算"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6609",
+    "name_cn": "炼金朋克链锯剑",
+    "name_en": "Chempunk Chainsword",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、450生命值、15技能急速、劈削、对英雄造成物伤可附加3秒40%重伤",
+    "stats": [
+      "45攻击力",
+      "450生命值",
+      "15技能急速"
+    ],
+    "effects": [
+      "劈削",
+      "对英雄造成物伤可附加3秒40%重伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6610",
+    "name_cn": "焚天",
+    "name_en": "Sundered Sky",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、400生命值、10技能急速、光盾打击、首次攻击每名英雄时触发暴击并治疗自身",
+    "stats": [
+      "40攻击力",
+      "400生命值",
+      "10技能急速"
+    ],
+    "effects": [
+      "光盾打击",
+      "首次攻击每名英雄时触发暴击并治疗自身"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6616",
+    "name_cn": "流水法杖",
+    "name_en": "Staff of Flowing Water",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35法术强度、10%治疗和护盾强度、125%基础法力回复、10技能急速、湍流、支援友军后双方获得6秒40法强及15技能急速",
+    "stats": [
+      "35法术强度",
+      "10%治疗和护盾强度",
+      "125%基础法力回复",
+      "10技能急速"
+    ],
+    "effects": [
+      "湍流",
+      "支援友军后双方获得6秒40法强及15技能急速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6617",
+    "name_cn": "月石再生器",
+    "name_en": "Moonstone Renewer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 25法术强度、200生命值、20技能急速、125%基础法力回复、星光恩典、对队友的治疗或护盾可传递到另一队友",
+    "stats": [
+      "25法术强度",
+      "200生命值",
+      "20技能急速",
+      "125%基础法力回复"
+    ],
+    "effects": [
+      "星光恩典",
+      "对队友的治疗或护盾可传递到另一队友"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6620",
+    "name_cn": "海力亚的回响",
+    "name_en": "Echoes of Helia",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 35法术强度、200生命值、20技能急速、125%基础法力回复、灵魂吸取、灵魂充能、对英雄造成伤害可储存充能，支援队友时用于治疗",
+    "stats": [
+      "35法术强度",
+      "200生命值",
+      "20技能急速",
+      "125%基础法力回复"
+    ],
+    "effects": [
+      "灵魂吸取",
+      "灵魂充能",
+      "对英雄造成伤害可储存充能，支援队友时用于治疗"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6621",
+    "name_cn": "黎明核心",
+    "name_en": "Dawncore",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45法术强度、16%治疗和护盾强度、100%基础法力回复、最初之光、每100%基础法力回复提供2%治疗护盾强度及15法强",
+    "stats": [
+      "45法术强度",
+      "16%治疗和护盾强度",
+      "100%基础法力回复"
+    ],
+    "effects": [
+      "最初之光",
+      "每100%基础法力回复提供2%治疗护盾强度及15法强"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6631",
+    "name_cn": "挺进破坏者",
+    "name_en": "Stridebreaker",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40攻击力、25%攻击速度、450生命值、顺劈、破阵冲击波、普攻带有顺劈，主动攻击周围敌人",
+    "stats": [
+      "40攻击力",
+      "25%攻击速度",
+      "450生命值"
+    ],
+    "effects": [
+      "顺劈",
+      "破阵冲击波",
+      "普攻带有顺劈，主动攻击周围敌人"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6653",
+    "name_cn": "兰德里的折磨",
+    "name_en": "Liandry's Torment",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60法术强度、300生命值、折磨、受苦、技能灼烧每秒造成目标最大生命值2%的魔伤",
+    "stats": [
+      "60法术强度",
+      "300生命值"
+    ],
+    "effects": [
+      "折磨",
+      "受苦",
+      "技能灼烧每秒造成目标最大生命值2%的魔伤"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6655",
+    "name_cn": "卢登的回声",
+    "name_en": "Luden's Echo",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 100法术强度、600法力、10技能急速、回声、技能伤害触发六道回声，波及周围目标",
+    "stats": [
+      "100法术强度",
+      "600法力",
+      "10技能急速"
+    ],
+    "effects": [
+      "回声",
+      "技能伤害触发六道回声，波及周围目标"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6657",
+    "name_cn": "时光之杖",
+    "name_en": "Rod of Ages",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45法术强度、350生命值、500法力、时无限、永恒、每分钟增加生命、法力和法强，叠满十层后提升一级",
+    "stats": [
+      "45法术强度",
+      "350生命值",
+      "500法力"
+    ],
+    "effects": [
+      "时无限",
+      "永恒",
+      "每分钟增加生命、法力和法强，叠满十层后提升一级"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6660",
+    "name_cn": "斑比的熔渣",
+    "name_en": "Bami's Cinder",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 150生命值、5技能急速、献祭、机制关键词：魔法伤害",
+    "stats": [
+      "150生命值",
+      "5技能急速"
+    ],
+    "effects": [
+      "献祭",
+      "机制关键词：魔法伤害"
+    ],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6662",
+    "name_cn": "冰脉护手",
+    "name_en": "Iceborn Gauntlet",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 300生命值、50护甲、20技能急速、咒刃、施法后强化下一击，附加物理伤害并触发减速区域",
+    "stats": [
+      "300生命值",
+      "50护甲",
+      "20技能急速"
+    ],
+    "effects": [
+      "咒刃",
+      "施法后强化下一击，附加物理伤害并触发减速区域"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6664",
+    "name_cn": "璀璨回响",
+    "name_en": "Hollow Radiance",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 400生命值、40魔法抗性、10技能急速、100%基础生命回复、献祭、荒弃、造成或承受伤害时灼烧附近敌人，持续3秒",
+    "stats": [
+      "400生命值",
+      "40魔法抗性",
+      "10技能急速",
+      "100%基础生命回复"
+    ],
+    "effects": [
+      "献祭",
+      "荒弃",
+      "造成或承受伤害时灼烧附近敌人，持续3秒"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6665",
+    "name_cn": "千变者贾修",
+    "name_en": "Jak'Sho, The Protean",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 350生命值、45护甲、45魔法抗性、虚空生物的复原力、与英雄交战5秒后提升30%额外双抗，持续至脱战",
+    "stats": [
+      "350生命值",
+      "45护甲",
+      "45魔法抗性"
+    ],
+    "effects": [
+      "虚空生物的复原力",
+      "与英雄交战5秒后提升30%额外双抗，持续至脱战"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6670",
+    "name_cn": "正午箭袋",
+    "name_en": "Noonquiver",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、20%暴击几率",
+    "stats": [
+      "15攻击力",
+      "20%暴击几率"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6672",
+    "name_cn": "海妖杀手",
+    "name_en": "Kraken Slayer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、40%攻击速度、4%移动速度、放倒它、每第三击附加物伤，目标已损生命越多伤害越高",
+    "stats": [
+      "45攻击力",
+      "40%攻击速度",
+      "4%移动速度"
+    ],
+    "effects": [
+      "放倒它",
+      "每第三击附加物伤，目标已损生命越多伤害越高"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6673",
+    "name_cn": "不朽盾弓",
+    "name_en": "Immortal Shieldbow",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、25%暴击几率、救主灵刃、即将跌破30%生命时获得护盾",
+    "stats": [
+      "55攻击力",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "救主灵刃",
+      "即将跌破30%生命时获得护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6675",
+    "name_cn": "纳沃利烁刃",
+    "name_en": "Navori Flickerblade",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 40%攻击速度、25%暴击几率、4%移动速度、超凡入圣、攻击返还各基础技能剩余冷却的15%",
+    "stats": [
+      "40%攻击速度",
+      "25%暴击几率",
+      "4%移动速度"
+    ],
+    "effects": [
+      "超凡入圣",
+      "攻击返还各基础技能剩余冷却的15%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6676",
+    "name_cn": "收集者",
+    "name_en": "The Collector",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 50攻击力、10穿甲、25%暴击几率、死、税、处决生命低于5%的英雄，击杀英雄额外获得25金币",
+    "stats": [
+      "50攻击力",
+      "10穿甲",
+      "25%暴击几率"
+    ],
+    "effects": [
+      "死",
+      "税",
+      "处决生命低于5%的英雄，击杀英雄额外获得25金币"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6690",
+    "name_cn": "剑翎",
+    "name_en": "Rectrix",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本持有物品 · 15攻击力、4%移动速度",
+    "stats": [
+      "15攻击力",
+      "4%移动速度"
+    ],
+    "effects": [],
+    "availability": "样本持有物品"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6692",
+    "name_cn": "星蚀",
+    "name_en": "Eclipse",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 60攻击力、15技能急速、永升之月、2秒内以两次独立攻击或技能命中同一英雄时获得护盾",
+    "stats": [
+      "60攻击力",
+      "15技能急速"
+    ],
+    "effects": [
+      "永升之月",
+      "2秒内以两次独立攻击或技能命中同一英雄时获得护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6694",
+    "name_cn": "赛瑞尔达的怨恨",
+    "name_en": "Serylda's Grudge",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 45攻击力、35%护甲穿透、15技能急速、严寒、伤害技能对半血以下目标施加1秒30%减速",
+    "stats": [
+      "45攻击力",
+      "35%护甲穿透",
+      "15技能急速"
+    ],
+    "effects": [
+      "严寒",
+      "伤害技能对半血以下目标施加1秒30%减速"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6695",
+    "name_cn": "巨蛇之牙",
+    "name_en": "Serpent's Fang",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、15穿甲、掠盾者、伤害英雄后削弱其获得的护盾",
+    "stats": [
+      "55攻击力",
+      "15穿甲"
+    ],
+    "effects": [
+      "掠盾者",
+      "伤害英雄后削弱其获得的护盾"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6696",
+    "name_cn": "公理圆弧",
+    "name_en": "Axiom Arc",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、18穿甲、20技能急速、涌动、伤害过的英雄在3秒内死亡会返还大招冷却",
+    "stats": [
+      "55攻击力",
+      "18穿甲",
+      "20技能急速"
+    ],
+    "effects": [
+      "涌动",
+      "伤害过的英雄在3秒内死亡会返还大招冷却"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6698",
+    "name_cn": "亵渎九头蛇",
+    "name_en": "Profane Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、18穿甲、10技能急速、顺劈、邪斩、普攻顺劈，主动攻击邻近目标",
+    "stats": [
+      "55攻击力",
+      "18穿甲",
+      "10技能急速"
+    ],
+    "effects": [
+      "顺劈",
+      "邪斩",
+      "普攻顺劈，主动攻击邻近目标"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "6699",
+    "name_cn": "电震涡流剑",
+    "name_en": "Voltaic Cyclosword",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 55攻击力、10穿甲、10技能急速、通电、苍穹、充能完毕可由技能伤害触发盈能，追加当前生命值相关物伤并获得穿甲",
+    "stats": [
+      "55攻击力",
+      "10穿甲",
+      "10技能急速"
+    ],
+    "effects": [
+      "通电",
+      "苍穹",
+      "充能完毕可由技能伤害触发盈能，追加当前生命值相关物伤并获得穿甲"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "8010",
+    "name_cn": "放血者的诅咒",
+    "name_en": "Bloodletter's Curse",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 65法术强度、400生命值、15技能急速、恶劣衰朽、技能或被动魔伤每层削减英雄7.5%魔抗，持续6秒，最多4层",
+    "stats": [
+      "65法术强度",
+      "400生命值",
+      "15技能急速"
+    ],
+    "effects": [
+      "恶劣衰朽",
+      "技能或被动魔伤每层削减英雄7.5%魔抗，持续6秒，最多4层"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "8020",
+    "name_cn": "深渊面具",
+    "name_en": "Abyssal Mask",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "样本出现的成装 · 350生命值、45魔法抗性、15技能急速、损毁、附近敌方英雄所受魔法伤害提高12%",
+    "stats": [
+      "350生命值",
+      "45魔法抗性",
+      "15技能急速"
+    ],
+    "effects": [
+      "损毁",
+      "附近敌方英雄所受魔法伤害提高12%"
+    ],
+    "availability": "样本出现的成装"
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "994403",
+    "name_cn": "金铲铲",
+    "name_en": "Golden Spatula",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/zh_CN/item.json",
+    "evidence_ids": [
+      "en_USitem",
+      "hero_item_holdings",
+      "item_metadata"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "任务奖励 · 90攻击力、110法术强度、40%攻击速度、15%暴击几率、200生命值、20护甲、20魔法抗性、200法力、20技能急速、10%移动速度、10%生命偷取、50%基础生命回复、100%基础法力回复、正在搞事、获得持续的火力全开效果",
+    "stats": [
+      "90攻击力",
+      "110法术强度",
+      "40%攻击速度",
+      "15%暴击几率",
+      "200生命值",
+      "20护甲",
+      "20魔法抗性",
+      "200法力",
+      "20技能急速",
+      "10%移动速度",
+      "10%生命偷取",
+      "50%基础生命回复",
+      "100%基础法力回复"
+    ],
+    "effects": [
+      "正在搞事",
+      "获得持续的火力全开效果"
+    ],
+    "availability": "任务奖励"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "kind": "augment",
+    "target_id": "synthetic-a",
+    "alias": "外部甲"
+  },
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "kind": "item",
+    "target_id": "synthetic-d",
+    "alias": "外部丁"
+  }
+]

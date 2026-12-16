@@ -1,0 +1,6927 @@
+[
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1001",
+    "name_cn": "泰坦的坚决",
+    "name_en": "Titan's Resolve",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "叠满8层提升适应之力、双抗、韧性和体型",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "造成或承受伤害"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "双抗",
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1002",
+    "name_cn": "尖端发明家",
+    "name_en": "Apex Inventor",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高装备急速，缩短装备效果的冷却",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1004",
+    "name_cn": "回归基本功",
+    "name_en": "Back To Basics",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "强化技能伤害、治疗、护盾和技能急速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "封印终极技能"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1005",
+    "name_cn": "喂呜喂呜",
+    "name_en": "Wee Woo Wee Woo",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "朝残血队友加速，目标越缺血，治疗和护盾增益越高",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1006",
+    "name_cn": "利刃华尔兹",
+    "name_en": "Blade Waltz",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "连续突进并打出物理伤害，期间无法被选中",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "突进"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1007",
+    "name_cn": "大力",
+    "name_en": "Blunt Force",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升攻击力",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1011",
+    "name_cn": "你摸不到",
+    "name_en": "Can't Touch This",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "短暂免疫伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "免疫"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1013",
+    "name_cn": "星界躯体",
+    "name_en": "Celestial Body",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "用输出换取额外生命",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "伤害降低"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1015",
+    "name_cn": "死亡之环",
+    "name_en": "Circle of Death",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "治疗和生命回复能转为对最近敌方英雄的魔法伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "产生治疗或回复"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1018",
+    "name_cn": "巨像的勇气",
+    "name_en": "Courage of the Colossus",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "自身获得护盾",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "定身或缚地敌方英雄"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1019",
+    "name_cn": "全凭身法",
+    "name_en": "Dashing",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "位移技能获得额外急速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "适用于冲刺、跳跃、闪烁或传送类技能"
+    ],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "位移"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1020",
+    "name_cn": "黎明使者的坚决",
+    "name_en": "Dawnbringer's Resolve",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "低血量时在3秒内按最大生命值回血",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "生命值跌破触发线"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1022",
+    "name_cn": "灵巧",
+    "name_en": "Deft",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升攻击速度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击速度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1025",
+    "name_cn": "俯冲轰炸",
+    "name_en": "Dive Bomber",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "在身边引爆，按敌人最大生命值造成真实伤害",
+    "tier": "白银",
+    "trigger_conditions": [
+      "阵亡"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "真实伤害",
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1026",
+    "name_cn": "唯快不破",
+    "name_en": "Don't Blink",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "每领先对手10点移速，进一步增伤",
+    "tier": "白银",
+    "trigger_conditions": [
+      "移速高于目标"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1027",
+    "name_cn": "大地苏醒",
+    "name_en": "Earthwake",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "位移路径会延迟爆炸",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "冲刺、闪烁或传送"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "位移"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1028",
+    "name_cn": "侵蚀",
+    "name_en": "Erosion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "连续伤害可叠加削减目标双抗",
+    "tier": "白银",
+    "trigger_conditions": [
+      "造成伤害"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1029",
+    "name_cn": "虚幻武器",
+    "name_en": "Ethereal Weapon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能可以附带攻击特效",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "技能命中"
+    ],
+    "restrictions": [
+      "各目标独立计时"
+    ],
+    "cooldown": 1,
+    "tags": [
+      "攻击特效"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1030",
+    "name_cn": "尤里卡",
+    "name_en": "Eureka",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "法术强度提供额外技能急速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "法术强度",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1034",
+    "name_cn": "防护面纱",
+    "name_en": "Veil of Warding",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "用法术护盾拦截一次敌方技能",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1036",
+    "name_cn": "火上浇油",
+    "name_en": "Firebrand",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "普攻附加可持续叠加的百分比生命魔法灼烧",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "攻击命中"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "灼烧",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1037",
+    "name_cn": "急救用具",
+    "name_en": "First-Aid Kit",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增强治疗和护盾效果",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1038",
+    "name_cn": "有始有终",
+    "name_en": "From Beginning To End",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "同时获得先攻与黑暗收割，兼顾抢先出手和收割",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1041",
+    "name_cn": "歌利亚巨人",
+    "name_en": "Goliath",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增大体型并提高生命值与适应之力",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1044",
+    "name_cn": "冰寒",
+    "name_en": "Ice Cold",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增强减速幅度",
+    "tier": "白银",
+    "trigger_conditions": [
+      "施加减速"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1045",
+    "name_cn": "炼狱导管",
+    "name_en": "Infernal Conduit",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能附加可反复叠加的魔法灼烧",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "技能命中"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "灼烧"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1046",
+    "name_cn": "炼狱龙魂",
+    "name_en": "Infernal Soul",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击或技能命中会触发炼狱龙魂的额外伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "额外伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1047",
+    "name_cn": "关键暴击",
+    "name_en": "It's Critical",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高暴击率",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1048",
+    "name_cn": "珠光护手",
+    "name_en": "Jeweled Gauntlet",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升暴击率，并让技能伤害有机会暴击",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1051",
+    "name_cn": "点亮他们！",
+    "name_en": "Light 'Em Up!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "第四次攻击射出四枚魔法飞弹",
+    "tier": "白银",
+    "trigger_conditions": [
+      "每4次攻击"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1053",
+    "name_cn": "科学狂人",
+    "name_en": "Mad Scientist",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "随机改变体型，大体型偏向生命与适应之力，小体型偏向急速与移速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "移速",
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1054",
+    "name_cn": "物法皆修",
+    "name_en": "Master of Duality",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击叠加法强，施法叠加攻击力",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "攻击力",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1056",
+    "name_cn": "由心及物",
+    "name_en": "Mind to Matter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "将法力值的一半作为额外最大生命值",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "法力值",
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1057",
+    "name_cn": "山脉龙魂",
+    "name_en": "Mountain Soul",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "山脉龙魂在脱战后提供护盾",
+    "tier": "白银",
+    "trigger_conditions": [
+      "脱离战斗"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1058",
+    "name_cn": "秘术冲拳",
+    "name_en": "Mystic Punch",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击特效可缩短基础技能的剩余冷却",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "触发攻击特效"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击特效"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1060",
+    "name_cn": "海洋龙魂",
+    "name_en": "Ocean Soul",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "海洋龙魂让你伤害敌方英雄后回复生命与法力",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "回复生命"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1061",
+    "name_cn": "回力OK镖",
+    "name_en": "Ok Boomerang",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期向附近敌人投掷回力镖，沿途造成自适应伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1062",
+    "name_cn": "全能龙魂",
+    "name_en": "Omni Soul",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "随机授予三种龙魂",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1063",
+    "name_cn": "狂徒豪气",
+    "name_en": "Outlaw's Grit",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "位移可叠加双抗，层数会周期重置",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "施放位移技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "层数",
+      "位移",
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1067",
+    "name_cn": "活力焕发",
+    "name_en": "Rejuvenation",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "通过施法恢复生命",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "施放技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "恢复生命"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1068",
+    "name_cn": "循环往复",
+    "name_en": "Recursion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "命中任务升级后提高指定技能的急速",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "指定技能命中敌方英雄"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "任务"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1071",
+    "name_cn": "更万用的瞄准镜",
+    "name_en": "Scopier Weapons",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加普通攻击射程",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "普通攻击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1072",
+    "name_cn": "炽烈黎明",
+    "name_en": "Searing Dawn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能挂标记，队友后续命中引爆额外魔法伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "标记"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1073",
+    "name_cn": "暗影疾奔",
+    "name_en": "Shadow Runner",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "短时间获得移速加成",
+    "tier": "白银",
+    "trigger_conditions": [
+      "完成位移或结束潜行"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1074",
+    "name_cn": "缩小射线",
+    "name_en": "Shrink Ray",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "普攻降低对手的伤害输出，持续3秒",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "攻击命中"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1076",
+    "name_cn": "天音爆",
+    "name_en": "Sonic Boom",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "支援友军后在其周围造成真实伤害和减速",
+    "tier": "白银",
+    "trigger_conditions": [
+      "为友军增益、治疗或施盾"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "真实伤害",
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1077",
+    "name_cn": "灵魂虹吸",
+    "name_en": "Soul Siphon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加暴击率，暴击时享受额外生命偷取",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击",
+      "生命偷取"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1079",
+    "name_cn": "战争交响乐",
+    "name_en": "Symphony of War",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "同时获得致命节奏和征服者，持续作战可叠攻速与适应之力",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速",
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1080",
+    "name_cn": "会心防御",
+    "name_en": "Tank It Or Leave It",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升暴击率，并用暴击率判定能否减免来袭伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1081",
+    "name_cn": "踢踏舞",
+    "name_en": "Tap Dancer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升攻速，攻击还可加快移动",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1084",
+    "name_cn": "穿针引线",
+    "name_en": "Thread the Needle",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "同时增强物理穿透和法术穿透",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "穿透"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1087",
+    "name_cn": "台风",
+    "name_en": "Typhoon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击向另一目标分射，伤害衰减但可触发攻击特效",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击特效"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1088",
+    "name_cn": "终极刷新",
+    "name_en": "Ultimate Revolution",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施放大招后可刷新大招，阵亡重置该效果",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1092",
+    "name_cn": "易损",
+    "name_en": "Vulnerability",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升暴击率，让持续伤害与装备效果也能暴击",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "持续伤害",
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1095",
+    "name_cn": "风语者的祝福",
+    "name_en": "Windspeaker's Blessing",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "给治疗或护盾的受益者附加3秒双抗",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "治疗或施盾"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1097",
+    "name_cn": "巫师式思考",
+    "name_en": "Witchful Thinking",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高法术强度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "法术强度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1098",
+    "name_cn": "急急小子",
+    "name_en": "With Haste",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "从技能急速中获得移动速度",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "移动速度",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1103",
+    "name_cn": "面包和黄油",
+    "name_en": "Bread And Butter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高Q槽位技能的急速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1104",
+    "name_cn": "仆从大师",
+    "name_en": "Minionmancer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "强化召唤物的耐久、体型与输出",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "召唤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1105",
+    "name_cn": "家园卫士",
+    "name_en": "Homeguard",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高移动速度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [
+      "受伤后一段时间内失效"
+    ],
+    "cooldown": null,
+    "tags": [
+      "移动速度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1112",
+    "name_cn": "终极不可阻挡",
+    "name_en": "Ultimate Unstoppable",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施放大招后短暂免控",
+    "tier": "白银",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1113",
+    "name_cn": "老练狙神",
+    "name_en": "Skilled Sniper",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "远距离命中可返还该技能的冷却",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "远距离技能命中"
+    ],
+    "restrictions": [
+      "不含终极技能"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1115",
+    "name_cn": "最万用的瞄准镜",
+    "name_en": "Scopiest Weapons",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加攻击射程",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "远程英雄的射程加成较低"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1116",
+    "name_cn": "闪现向前",
+    "name_en": "Flashy",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使闪现可储存充能并改变其冷却",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1118",
+    "name_cn": "会心治疗",
+    "name_en": "Critical Healing",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升暴击率，治疗和护盾可暴击",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1129",
+    "name_cn": "神射法师",
+    "name_en": "Marksmage",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "普攻附带由法强决定的物理伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "法强",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1133",
+    "name_cn": "魔法飞弹",
+    "name_en": "Magic Missile",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能伤害发射飞弹，按飞行距离及目标最大生命值计算真伤",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "最大生命值",
+      "真伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1134",
+    "name_cn": "亮出你的剑",
+    "name_en": "Draw Your Sword",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "牺牲射程换取攻击、生命、攻速、吸血和移速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "转为近战"
+    ],
+    "cooldown": null,
+    "tags": [
+      "攻速",
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1136",
+    "name_cn": "扇巴掌",
+    "name_en": "Slap Around",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "控制敌人可叠加适应之力",
+    "tier": "白银",
+    "trigger_conditions": [
+      "定身或缚地"
+    ],
+    "restrictions": [
+      "阵亡损失层数"
+    ],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1138",
+    "name_cn": "渴血",
+    "name_en": "Goredrink",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加全能吸血",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1141",
+    "name_cn": "全心为你",
+    "name_en": "All For You",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "强化对队友的治疗和护盾",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "作用对象为友军"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1149",
+    "name_cn": "不动如山",
+    "name_en": "Impassable",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "同时获得余震和冰川增幅，定身后增强防御并限制敌人",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "定身"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1150",
+    "name_cn": "面包和果酱",
+    "name_en": "Bread And Jam",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高W槽位技能的急速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1151",
+    "name_cn": "面包和奶酪",
+    "name_en": "Bread and Cheese",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高E槽位技能的急速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1152",
+    "name_cn": "钢化你心",
+    "name_en": "Steel Your Heart",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "达成任务后放大心之钢的叠层收益",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "心之钢达到任务层数"
+    ],
+    "restrictions": [
+      "需要持有心之钢"
+    ],
+    "cooldown": null,
+    "tags": [
+      "任务"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1154",
+    "name_cn": "海牛阿福的勇士",
+    "name_en": "Urf's Champion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "完成参与击杀任务后获得金铲铲",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "参与击杀达到任务要求"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "任务",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1156",
+    "name_cn": "沃格勒特的巫师帽",
+    "name_en": "Wooglet's Witchcap",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "先获得无用大棒，达标后获得沃格勒特的巫师帽",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "集齐灭世者的死亡之帽和中娅沙漏"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1170",
+    "name_cn": "万用瞄准镜",
+    "name_en": "Scoped Weapons",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "延长普攻距离",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1180",
+    "name_cn": "超强大脑",
+    "name_en": "Big Brain",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得护盾，阵亡后重置",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1181",
+    "name_cn": "重量级打击手",
+    "name_en": "Heavy Hitter",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "最大生命值为攻击附加物理伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1187",
+    "name_cn": "闪光弹",
+    "name_en": "Flashbang",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "闪现伴随伤害和减速，阵亡会刷新闪现",
+    "tier": "白银",
+    "trigger_conditions": [
+      "使用闪现"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1194",
+    "name_cn": "精怪魔法",
+    "name_en": "Fey Magic",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使受到大招伤害的敌人变形",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "终极技能造成伤害"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1195",
+    "name_cn": "巨人杀手",
+    "name_en": "Giant Slayer",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "缩小并加速，对体型更大的敌人有额外伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "额外伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1204",
+    "name_cn": "叠角龙",
+    "name_en": "Stackosaurus Rex",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "放大技能、装备和强化获得的永久层数",
+    "tier": "白银",
+    "trigger_conditions": [
+      "获得永久层数"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "层数"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1205",
+    "name_cn": "物理转魔法",
+    "name_en": "ADAPt",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "将额外攻击力转为法强，并提升法强",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击力",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1206",
+    "name_cn": "魔法转物理",
+    "name_en": "escAPADe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "将法强转为额外攻击力，并提高攻击力",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击力",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1211",
+    "name_cn": "杀戮时间到了",
+    "name_en": "It's Killing Time",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "大招给敌方挂上延迟引爆的标记，爆炸取决于期间积累的伤害",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "标记",
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1214",
+    "name_cn": "旋转至胜",
+    "name_en": "Spin To Win",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高旋转技能的急速与伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [
+      "仅适用于旋转类技能"
+    ],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1225",
+    "name_cn": "双刀流",
+    "name_en": "Dual Wield",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高总攻速，攻击追加一发效能较低的弩箭",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "12317",
+    "name_cn": "潘朵拉的盒子",
+    "name_en": "Pandora's Box",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "把已有强化全部替换成随机棱彩强化",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "原有强化会被替换"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1237",
+    "name_cn": "质变：黄金阶",
+    "name_en": "Transmute: Gold",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "随机补充一项黄金强化",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1238",
+    "name_cn": "质变：棱彩阶",
+    "name_en": "Transmute: Prismatic",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "随机补充一项棱彩强化",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1243",
+    "name_cn": "质变：混沌",
+    "name_en": "Transmute: Chaos",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "随机补充两项强化",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1301",
+    "name_cn": "神圣干预",
+    "name_en": "Divine Intervention",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "星体周期落下，落地时令自身及周围队友短暂免伤",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1305",
+    "name_cn": "练腿日",
+    "name_en": "Leg Day",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-20-notes/",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高移动速度与减速抗性",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速",
+      "移动速度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1308",
+    "name_cn": "火狐",
+    "name_en": "FireFox",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期加速并生成三道追踪附近可见英雄的火焰",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1310",
+    "name_cn": "小丑学院",
+    "name_en": "Clown College",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "从背后攻击可追加物理伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "从目标背后命中"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1311",
+    "name_cn": "溢流",
+    "name_en": "Overflow",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "最大法力值增强技能的输出、治疗和护盾",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "法力消耗翻倍"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "法力值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1314",
+    "name_cn": "强力护盾",
+    "name_en": "Mighty Shield",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "短暂获得适应之力",
+    "tier": "白银",
+    "trigger_conditions": [
+      "获得护盾"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1315",
+    "name_cn": "快中求稳",
+    "name_en": "Swift and Safe",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "位移后短暂获得护盾",
+    "tier": "白银",
+    "trigger_conditions": [
+      "冲刺或闪烁"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "位移"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1318",
+    "name_cn": "升级：中娅",
+    "name_en": "Upgrade Zhonya's",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "缩短中娅沙漏冷却，允许在中娅、探索者护臂或沃格勒特巫师帽的主动期间移动",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1319",
+    "name_cn": "升级：献祭",
+    "name_en": "Upgrade Immolate",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得金币，日炎圣盾或璀璨回响的献祭可持续赚取金币",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1320",
+    "name_cn": "升级：收集者",
+    "name_en": "Upgrade Collector",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高收集者的处决线及金币收益",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [
+      "需要收集者"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1322",
+    "name_cn": "罪恶快感",
+    "name_en": "Get Excited!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "击杀参与提供短时攻速与移速",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "参与击杀"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速",
+      "移速",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1323",
+    "name_cn": "残忍",
+    "name_en": "Cruelty",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "控制触发延迟落地的范围魔法彗星",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "定身或缚地敌方英雄"
+    ],
+    "restrictions": [
+      "同次施法和同目标受冷却限制"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1324",
+    "name_cn": "蛋白粉奶昔",
+    "name_en": "Protein Shake",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "额外双抗转化为治疗与护盾强度",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1325",
+    "name_cn": "玻璃大炮",
+    "name_en": "Glass Cannon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "以降低最大生命值为代价追加真实伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "降低最大生命值"
+    ],
+    "cooldown": null,
+    "tags": [
+      "真实伤害",
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1326",
+    "name_cn": "夜狩",
+    "name_en": "Nightstalking",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "近期伤害过的目标被击杀后可短暂隐身",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "限时参与击杀"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "隐身",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1328",
+    "name_cn": "暴击律动",
+    "name_en": "Critical Rhythm",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升暴击率，普攻暴击可叠加攻速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击",
+      "叠加",
+      "攻速",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1329",
+    "name_cn": "史上最大雪球",
+    "name_en": "Biggest Snowball Ever",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "雪球更大、更快冷却，可穿小兵，命中时减速、击飞并追加魔法伤害",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "击飞",
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1331",
+    "name_cn": "至高天诺言",
+    "name_en": "Empyrean Promise",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "传送到队友位置并在落地时提供护盾",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "传送"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1332",
+    "name_cn": "不祥契约",
+    "name_en": "Ominous Pact",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "残血增强法强、移速和全能吸血",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "施法消耗当前生命"
+    ],
+    "cooldown": null,
+    "tags": [
+      "移速",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1333",
+    "name_cn": "逃跑计划",
+    "name_en": "Escape Plan",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "濒危时获得逐渐衰减的护盾、加速与缩小效果",
+    "tier": "白银",
+    "trigger_conditions": [
+      "生命值降至触发线"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1335",
+    "name_cn": "夺金",
+    "name_en": "Goldrend",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击或技能伤害英雄可追加魔法伤害、移速和金币",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "按敌方英雄分别计时"
+    ],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1336",
+    "name_cn": "升级：无尽之刃",
+    "name_en": "Upgrade Infinity Edge",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加暴击率并获得500金币，装备无尽之刃后暴击有随机增伤",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1344",
+    "name_cn": "最终形态",
+    "name_en": "Final Form",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "大招提供按最大生命计算的护盾、全能吸血与移速",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "大招",
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1347",
+    "name_cn": "吵闹鬼",
+    "name_en": "Poltergeist",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得同时产生屏障和幽灵疾步效果的召唤师技能",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1348",
+    "name_cn": "闪闪现现",
+    "name_en": "Flash 2",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加一个闪现并获得召唤师技能急速",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1349",
+    "name_cn": "终极唤醒",
+    "name_en": "Ultimate Awakening",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施放大招刷新所有基础技能",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1353",
+    "name_cn": "坦克引擎",
+    "name_en": "Tank Engine",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "通过击杀参与叠加体型和最大生命值",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "参与击杀"
+    ],
+    "restrictions": [
+      "阵亡损失层数"
+    ],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "最大生命值",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1358",
+    "name_cn": "弹球",
+    "name_en": "Pinball",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升雪球急速和真伤，弹墙可使其增大、增伤并缩短冷却",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "真伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1361",
+    "name_cn": "艾卡西亚的陷落",
+    "name_en": "Icathia's Fall",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得斑比的熔渣，集齐两件献祭装备后合成虚空献祭",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "持有日炎圣盾和璀璨回响"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1373",
+    "name_cn": "缩小引擎",
+    "name_en": "Shrink Engine",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "参与击杀后缩小体型，提高急速与移速",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "参与击杀"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "移速",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1375",
+    "name_cn": "吞噬灵魂",
+    "name_en": "Soul Eater",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "控制敌方英雄积累最大生命值",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "定身敌方英雄"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1379",
+    "name_cn": "升级：花晓之剑",
+    "name_en": "Upgrade Sword of Blossoming Dawn",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升攻速与花晓之剑的治疗",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "攻击伤害降低"
+    ],
+    "cooldown": null,
+    "tags": [
+      "治疗",
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1384",
+    "name_cn": "捐赠",
+    "name_en": "Donation",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "立即补充金币",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1386",
+    "name_cn": "转得我眩晕了",
+    "name_en": "Spin Me Right Round",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "将一个召唤师技能换为骄行荡寇",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1388",
+    "name_cn": "无限循环往复",
+    "name_en": "Infinite Recursion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得技能急速，参与击杀后进一步提高",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1389",
+    "name_cn": "男爵之手",
+    "name_en": "Hand of Baron",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升适应之力，并强化附近友方小兵",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "适应之力"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1390",
+    "name_cn": "超凡邪恶",
+    "name_en": "Phenomenal Evil",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能命中可永久叠加法强",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "技能命中敌人"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1392",
+    "name_cn": "神圣雪球",
+    "name_en": "Holy Snowball",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "加快雪球冷却，雪球突进后短暂免伤；没有雪球时补发",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "突进"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1401",
+    "name_cn": "生机迸发",
+    "name_en": "Growth Spurt",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "召唤师技能使自身变大、增加最大生命值并击飞附近敌人",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击飞",
+      "最大生命值",
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1402",
+    "name_cn": "属性叠属性叠属性！",
+    "name_en": "Stats on Stats on Stats!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得4个属性锻造器",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1403",
+    "name_cn": "属性叠属性！",
+    "name_en": "Stats on Stats!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得3个属性锻造器",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1404",
+    "name_cn": "属性！",
+    "name_en": "Stats!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得2个属性锻造器",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1413",
+    "name_cn": "和我一起困在这里",
+    "name_en": "Stuck In Here With Me",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "大招触发周围群体嘲讽并暂时减伤",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "施放终极技能"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "嘲讽",
+      "减伤",
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1415",
+    "name_cn": "双生火焰",
+    "name_en": "Twin Fire",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能伤害触发额外魔法飞弹",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1416",
+    "name_cn": "海克斯科技龙魂",
+    "name_en": "Hextech Soul",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期充能，下一次攻击或伤害技能引发连锁闪电并减速",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1420",
+    "name_cn": "咏叹奏鸣",
+    "name_en": "Sonata",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "在两种自动效果间交替，分别提供坚毅咏叹调和迅捷奏鸣曲",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1421",
+    "name_cn": "舞会女王",
+    "name_en": "Prom Queen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期聚光灯落下后可用身体接触魅惑敌人",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魅惑"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "1996",
+    "name_cn": "升级：耀光",
+    "name_en": "Upgrade Sheen",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得250金币，咒刃追加基于目标最大生命值的物理伤害并回血",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "触发咒刃"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2004",
+    "name_cn": "信念者的强化",
+    "name_en": "Empowered By The Faithful",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "支援队友积攒虔诚，蓄满后冲击波可处决残血敌人",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "为队友治疗或施盾"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2005",
+    "name_cn": "扳机炼狱",
+    "name_en": "Triggered Inferno",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "交替使用不同攻击或技能提高评价并加速，到S级自动释放范围弹幕",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2009",
+    "name_cn": "狂热者",
+    "name_en": "Zealot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击额外分射一个目标，分射伤害较低，可附带攻击特效",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击特效"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2010",
+    "name_cn": "双发快射",
+    "name_en": "Double Tap",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加暴击率，暴击再触发一次攻击特效",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击特效",
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2016",
+    "name_cn": "注魔",
+    "name_en": "Juiced",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-20-notes/",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "按法力值为攻击特效附加可暴击的魔法伤害，远程收益降低",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "攻击特效",
+      "暴击",
+      "法力值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2018",
+    "name_cn": "纯粹主义者 - 术师",
+    "name_en": "Purist - Caster",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提供百分比冷却缩减，并把全部攻速转成技能急速",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2026",
+    "name_cn": "杀意翻涌",
+    "name_en": "Kill Secured",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "向低血量敌人移动时加速",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2032",
+    "name_cn": "鲨鱼诱饵",
+    "name_en": "Shark Bait",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "阵亡后还能短暂移动，决定鲨鱼的范围攻击位置",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "阵亡"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2043",
+    "name_cn": "自然即是治愈",
+    "name_en": "Nature is Healing",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "在草丛内持续按最大生命值回复",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "处于草丛"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "最大生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2054",
+    "name_cn": "三重射击",
+    "name_en": "Tripleshot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能可额外瞄准前方两个目标",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2055",
+    "name_cn": "多重射击",
+    "name_en": "Multishot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "完成指定技能命中任务可增加飞弹数",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "指定技能命中敌方英雄"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "任务"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2062",
+    "name_cn": "回响施放",
+    "name_en": "Echo Cast",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "向指针方向生成复制体，重复释放指定技能",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2064",
+    "name_cn": "快步",
+    "name_en": "Quickstep",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使用指定技能时向指针突进",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "突进"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2065",
+    "name_cn": "惊惧",
+    "name_en": "Terror",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施放指定技能会恐惧附近敌人",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "恐惧"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2072",
+    "name_cn": "咒语裂变",
+    "name_en": "Spell Split",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-20-notes/",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定飞弹在到达终点或再次施放时分裂成两枚",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2073",
+    "name_cn": "虹吸",
+    "name_en": "Siphon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能伤害英雄时为自己回血",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2076",
+    "name_cn": "保持坚定",
+    "name_en": "Stay Resolute",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能对英雄造成伤害后提高双抗",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2077",
+    "name_cn": "贪欲束缚",
+    "name_en": "Ravenous Bind",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能控制敌方英雄时额外伤害并回血",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "定身或缚地"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "额外伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2078",
+    "name_cn": "连锁反应",
+    "name_en": "Chain Reaction",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "击退碰撞另一英雄会使双方受伤并浮空，碰墙能延长控制和增伤",
+    "tier": "黄金",
+    "trigger_conditions": [
+      "指定击退产生碰撞"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击退"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2083",
+    "name_cn": "牙仙子",
+    "name_en": "Tooth Fairy",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "敌人掉落的牙齿可拾取，永久增加穿甲和法穿",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2087",
+    "name_cn": "大法师",
+    "name_en": "Archmage",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施法时为另一随机技能返还冷却时间",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "冷却时间"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2088",
+    "name_cn": "下雪天",
+    "name_en": "Snowday",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得雪球及100雪球急速，命中追加魔法伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2091",
+    "name_cn": "无尽大杀四方",
+    "name_en": "Endless Decimation",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "战斗中自动挥斧，外圈命中增伤并治疗自己",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2096",
+    "name_cn": "小小的额外帮助",
+    "name_en": "Lil' Extra Help",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能持续时提高攻击射程与攻速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2098",
+    "name_cn": "吃过路兵",
+    "name_en": "En Passant",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期标出破绽，命中可造成百分比真伤、回血和加速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "真伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2099",
+    "name_cn": "飞升仪式",
+    "name_en": "Rite of Ascension",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "击杀参与生成精华，攻击精华可以加速并刷新基础技能",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "攻击击杀后留下的精华"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2100",
+    "name_cn": "急速之追求",
+    "name_en": "Pursuit of Haste",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能命中敌方英雄可积累技能急速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2102",
+    "name_cn": "高压锅",
+    "name_en": "Pressure Cooker",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "每秒对附近英雄附加可反复叠加的魔法灼烧",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "灼烧"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2103",
+    "name_cn": "狙神飞星",
+    "name_en": "From Downtown",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "完成狙击任务后，远距离命中可召唤范围魔法流星",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "召唤",
+      "任务"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2104",
+    "name_cn": "灵魄炸弹",
+    "name_en": "Spirit Bomb",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "治疗或护盾积蓄能量，满层后向最低血队友投出范围治疗和护盾",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2107",
+    "name_cn": "濒死悟道",
+    "name_en": "Hellbent",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "对英雄造成伤害攒层，满层后下次死亡时强化复活",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "复活"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2111",
+    "name_cn": "邦！",
+    "name_en": "BONK!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "受指定技能强化的攻击或技能可造成额外范围伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "范围伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2115",
+    "name_cn": "软弹啪叽抓",
+    "name_en": "Squishy Slappy Grab",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期连住附近英雄，下次攻击将被连接者拉近",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2116",
+    "name_cn": "威能之追求",
+    "name_en": "Pursuit of Power",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "完成指定技能命中任务后永久提高该技能伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "任务"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2119",
+    "name_cn": "过量延伸者",
+    "name_en": "Overextender",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "回城进入强化加农炮，增加射程、飞行速度与伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2123",
+    "name_cn": "超负荷",
+    "name_en": "Overloaded",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使用另一技能可刷新指定技能",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2125",
+    "name_cn": "前进时间到",
+    "name_en": "It's Go Time",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能生效期间提高移动速度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "移动速度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2127",
+    "name_cn": "大师铸就",
+    "name_en": "Forged By The Master",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "放大装备和强化本身造成的伤害",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2129",
+    "name_cn": "地形专家",
+    "name_en": "Terrain'd",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能能在其周围产生范围伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "范围伤害"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2131",
+    "name_cn": "别停止引导",
+    "name_en": "Don't Change the Channel",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "引导期间每秒获得护盾",
+    "tier": "白银",
+    "trigger_conditions": [
+      "持续引导"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "引导"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2132",
+    "name_cn": "术士果汁盒",
+    "name_en": "Warlock Juicebox",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提供全能吸血",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2133",
+    "name_cn": "仁慈打击",
+    "name_en": "Mercy's Strike",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能后下次攻击提高射程、攻速并追加最大生命值相关魔伤",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "最大生命值",
+      "攻速",
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2134",
+    "name_cn": "电涌力场",
+    "name_en": "Surge Field",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得召唤师技能，展开10秒区域。区域内增加40%移速、150技能急速，飞弹追加已造成伤害的30%",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "主动施放电涌力场"
+    ],
+    "restrictions": [
+      "增益限区域内"
+    ],
+    "cooldown": 60,
+    "tags": [
+      "急速",
+      "召唤师技能",
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2135",
+    "name_cn": "针插垫",
+    "name_en": "Pin Cushion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能期间攻击叠标记，结束时引爆并加速",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "标记"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2136",
+    "name_cn": "可靠武器",
+    "name_en": "Trusty Weapon",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能命中英雄提升友谊等级，等级影响该技能的临时增伤",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2138",
+    "name_cn": "自适应防护",
+    "name_en": "Adaptive Ward",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能命中英雄后，按伤害类型叠加临时护甲或魔抗",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "护甲"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2139",
+    "name_cn": "豪猪",
+    "name_en": "Porcupine",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "受到英雄伤害充能，放出尖针造成范围伤害与减速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "范围伤害",
+      "减速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2140",
+    "name_cn": "升级：贪欲九头蛇",
+    "name_en": "Upgrade Ravenous Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://raw.communitydragon.org/16.24/game/zh_cn/data/menu/en_us/lol.stringtable.json",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "技能命中触发顺劈，提高贪欲九头蛇的生命偷取并获得金币",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "升级对象为贪欲九头蛇"
+    ],
+    "cooldown": null,
+    "tags": [
+      "生命偷取"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2141",
+    "name_cn": "终极九头蛇",
+    "name_en": "Ultra Hydra",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "完成九头蛇装备会提供提亚马特，集齐三件可获终极九头蛇",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "集齐巨型、贪欲及亵渎九头蛇"
+    ],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2143",
+    "name_cn": "升级：焚天",
+    "name_en": "Upgrade Sundered Sky",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "strings",
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "缩短焚天对单个目标的冷却，回复已损失生命值的15%并获得金币",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "升级对象为焚天"
+    ],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2144",
+    "name_cn": "加固护盾",
+    "name_en": "Bolstered",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能提供的护盾增强，并随受益者已损生命提升",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "2157",
+    "name_cn": "升级：死亡之舞",
+    "name_en": "Upgrade Death's Dance",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得250金币，增强死亡之舞的延迟承伤与击杀回复",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3004",
+    "name_cn": "罪恶快感！",
+    "name_en": "Get Jinxed",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "替换一个召唤师技能，可驾驭飞弹，撞英雄、建筑或墙体时造成范围物理伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3016",
+    "name_cn": "伤不过三",
+    "name_en": "Third Times the Harm",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "连打同一英雄三次触发真伤，并永久提升这项真伤",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "真伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3018",
+    "name_cn": "大腕",
+    "name_en": "Big Shot",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻速转为暴击伤害，攻击力加成为40加额外攻击力的10%",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击",
+      "攻击力",
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3025",
+    "name_cn": "音之屏障",
+    "name_en": "Sound Barrier",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "给队友套盾时附加衰减移速和幽灵状态",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3036",
+    "name_cn": "翻倍时间",
+    "name_en": "Double Time",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "短时间用两种技能伤害同一英雄，追加魔伤并增加最大法力",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3039",
+    "name_cn": "拯救",
+    "name_en": "Salvation",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "残血时冲击波击退并伤害周围敌人，同时治疗范围内友军",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击退",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3048",
+    "name_cn": "弹跳蜜蜂",
+    "name_en": "Bouncing Bees",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施法后下次普攻弹射，弹到英雄积累任务进度，升级增加攻击力和弹射次数",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击力",
+      "弹射",
+      "任务",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3049",
+    "name_cn": "装甲冲击",
+    "name_en": "Armored Impact",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施法后下一次普攻产生范围物理伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3051",
+    "name_cn": "蓝色屏障",
+    "name_en": "Blue Barrier",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "消耗的法力值可转为临时护盾",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "法力值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3052",
+    "name_cn": "远射天资",
+    "name_en": "Hands off the Talent",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "接近射程上限的攻击附加物理伤害，最远处按22%额外攻击力和20%法强计算",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "物理伤害",
+      "攻击力",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3053",
+    "name_cn": "热舞怪兽",
+    "name_en": "Mosh Monster",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能期间加生命并减速周围敌人，击杀参与永久增强效果",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3055",
+    "name_cn": "终极循环往复",
+    "name_en": "Ultimate Recursion",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "增加大招急速",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "急速",
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3058",
+    "name_cn": "嗡嗡怪兽",
+    "name_en": "Tickle Monster",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击力换成攻速，普攻附加魔法攻击特效",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击特效",
+      "攻击力",
+      "攻速",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3059",
+    "name_cn": "没法力，没问题",
+    "name_en": "No Mana, No Problem",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "装备法力值转成法强，额外放大总法强",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "法力值",
+      "法强"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3060",
+    "name_cn": "单曲红人",
+    "name_en": "One Hit Wonder",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "t22"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能将常规与槽位急速转为伤害",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "该技能不再从急速缩短冷却"
+    ],
+    "cooldown": null,
+    "tags": [
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3063",
+    "name_cn": "溺水之赠礼",
+    "name_en": "Gift of the Drowned",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得穿甲，并将额外生命值转成穿甲",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "额外生命值"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3071",
+    "name_cn": "黄铜爆音",
+    "name_en": "Brass Blast",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "获得蓄力吹奏的召唤师技能，造成魔法伤害并击退敌人",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "击退",
+      "蓄力",
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3075",
+    "name_cn": "反冲",
+    "name_en": "Recoil",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能增伤并使自身向后位移",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "位移"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3078",
+    "name_cn": "鼓声暴起 低音轰鸣",
+    "name_en": "The Boom and the Bass",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施法后一次攻击加快、附加魔法伤害并提供衰减移速",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔法伤害",
+      "移速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3079",
+    "name_cn": "死之舞",
+    "name_en": "Totentanz",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "替换召唤师技能，向前闪烁并短时免死",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [
+      "限时内未参与英雄击杀会阵亡"
+    ],
+    "cooldown": null,
+    "tags": [
+      "闪烁",
+      "召唤师技能"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3081",
+    "name_cn": "命运之武器",
+    "name_en": "Weapon of Destiny",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "首件传说装备随英雄击杀参与数成长",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "仅首件传说装备"
+    ],
+    "cooldown": null,
+    "tags": [
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3085",
+    "name_cn": "灵魂乐流",
+    "name_en": "Flow of Spirit",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "施放指定技能后短暂提升攻击速度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻击速度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3086",
+    "name_cn": "小蜜蜂！！！",
+    "name_en": "BEES!!!",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期强化下一次技能命中，蜂巢爆炸造成持续魔伤与减速，小蜜蜂可触发攻击特效",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "减速",
+      "攻击特效",
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3088",
+    "name_cn": "深红钴蓝闪光",
+    "name_en": "CRIMSON COBALT",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能伤害标记英雄，攻击标记者追加魔伤并缩短该技能冷却",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "标记",
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3094",
+    "name_cn": "巫妖大脑",
+    "name_en": "Lich Brain",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提升法术强度",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "法术强度"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3116",
+    "name_cn": "将他们放倒倒倒",
+    "name_en": "Take'em Down Down Down",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37104441.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "普攻及技能叠层并附加魔伤，满层触发75至275加10%已损生命值的伤害并回血",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔伤",
+      "普攻"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3118",
+    "name_cn": "奥术公理",
+    "name_en": "Arcane Axiom",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "近期伤害的敌方英雄死亡时返还大招部分总冷却",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "大招"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3121",
+    "name_cn": "水果化",
+    "name_en": "Fruitify",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "击杀参与会生成可补充生命和法力的水果",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3123",
+    "name_cn": "珠光手镯",
+    "name_en": "Jeweled Bracelet",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能允许暴击，并增加暴击率",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "暴击"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3129",
+    "name_cn": "吸元秘术",
+    "name_en": "Sap Magic",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周期强化下一次攻击，追加物伤并治疗自身，施法可缩短等待时间",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3131",
+    "name_cn": "屹立不倒",
+    "name_en": "Still Here",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "生命损失越多，攻速和吸血加成越高",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3132",
+    "name_cn": "王冠之重",
+    "name_en": "Heavy Is The Crown",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "攻击力、法强与攻速提高，击杀参与继续叠加",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "移速降低，阵亡丢失一半层数"
+    ],
+    "cooldown": null,
+    "tags": [
+      "叠加",
+      "攻击力",
+      "攻速",
+      "法强",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3134",
+    "name_cn": "孤勇者",
+    "name_en": "Lonely Warrior",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "周围敌方英雄越多，攻速与双抗越高",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "攻速",
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3149",
+    "name_cn": "一起抱抱",
+    "name_en": "Group Hug",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "指定技能给友军治疗或护盾时，还会向附近其他队友重复施放",
+    "tier": "棱彩",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3150",
+    "name_cn": "升级：风暴狂涌",
+    "name_en": "Upgrade Stormsurge",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "风暴狂涌的风啸改为范围爆炸，按最大生命值造成魔伤，并标记受击英雄",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "标记",
+      "最大生命值",
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3159",
+    "name_cn": "登峰造极境",
+    "name_en": "RISE",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "t22"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "使用大招击杀敌方英雄可刷新大招",
+    "tier": "棱彩",
+    "trigger_conditions": [
+      "终极技能击杀敌方英雄"
+    ],
+    "restrictions": [
+      "最多触发两次"
+    ],
+    "cooldown": null,
+    "tags": [
+      "大招",
+      "击杀"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3163",
+    "name_cn": "迷人蝴蝶",
+    "name_en": "Enchanting Butterflies",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "给队友治疗或护盾积攒蝴蝶，蓄满后伤害敌方英雄时释放并追加魔伤",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3170",
+    "name_cn": "重型",
+    "name_en": "HEAVY",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "riot21"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "Q槽位强化，增加20技能急速、10%伤害与10%治疗护盾效果",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "五杀乐队赛季之星技能升级"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3171",
+    "name_cn": "力量",
+    "name_en": "POWER",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "riot21"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "W槽位强化，增加20技能急速、10%伤害与10%治疗护盾效果",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "五杀乐队赛季之星技能升级"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3172",
+    "name_cn": "鞭挞",
+    "name_en": "THRASH",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "riot21"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "E槽位强化，增加20技能急速、10%伤害与10%治疗护盾效果",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "五杀乐队赛季之星技能升级"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3173",
+    "name_cn": "厄运",
+    "name_en": "DOOM",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://game.gtimg.cn/images/lol/act/img/js/kiwi/kiwi_augments.json",
+    "evidence_ids": [
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments",
+      "riot21"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "R槽位强化，增加20技能急速、10%伤害与10%治疗护盾效果",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [
+      "五杀乐队赛季之星技能升级"
+    ],
+    "cooldown": null,
+    "tags": [
+      "护盾",
+      "治疗",
+      "急速"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3262",
+    "name_cn": "史莱姆时间",
+    "name_en": "Slime Time",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37102797.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "自动发射黏液造成周围魔伤，命中英雄后可拾取液团回血",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "魔伤"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3263",
+    "name_cn": "超坚定风采",
+    "name_en": "Steadfaster Presence",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37102797.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "提高双抗与韧性，生命低于40%时增益加强",
+    "tier": "黄金",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "双抗"
+    ],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3264",
+    "name_cn": "秘术卫士",
+    "name_en": "Mystic Guard",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37102797.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "先加20魔抗，再提高25%额外魔抗",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [],
+    "synergies": [],
+    "conflicts": []
+  },
+  {
+    "server": "CN",
+    "mode": "ARAM: Mayhem",
+    "patch": "26.24",
+    "id": "3265",
+    "name_cn": "坚不可破",
+    "name_en": "Fortified",
+    "aliases": [],
+    "status": "active",
+    "source_url": "https://lol.qq.com/gicp/news/410/37102797.html",
+    "evidence_ids": [
+      "kiwi",
+      "augments",
+      "ghaug",
+      "defaultcherry-augments",
+      "zh_cncherry-augments"
+    ],
+    "verified_at": "2026-12-15",
+    "description": "先加20护甲，再提高25%额外护甲",
+    "tier": "白银",
+    "trigger_conditions": [],
+    "restrictions": [],
+    "cooldown": null,
+    "tags": [
+      "护甲"
+    ],
+    "synergies": [],
+    "conflicts": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "mode": "ARAM: Mayhem",
+    "server": "TEST-A",
+    "patch": "test-1.10",
+    "status": "active",
+    "source_url": "https://fixtures.invalid/test",
+    "verified_at": "2020-01-01",
+    "description": "仅用于离线测试的合成记录，无游戏含义。",
+    "id": "synthetic-d",
+    "name_cn": "测试物件丁",
+    "name_en": "Test Object Delta",
+    "aliases": [
+      "物件丁"
+    ],
+    "stats": [
+      "合成属性"
+    ],
+    "effects": [
+      "合成效果"
+    ]
+  }
+]

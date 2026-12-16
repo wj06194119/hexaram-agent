@@ -16,7 +16,9 @@
 
 **本地快照**　国服 26.24，收录 238 条强化、173 位英雄和 197 条物品记录。快照有明确的时间范围，当前版本请以正式服为准。
 
-**仓库内容**　当前提供项目介绍和五张实机界面截图。应用源码、知识库和测试集尚未上传。下方运行与开发说明适用于持有完整项目文件的用户。
+**首次运行无需密钥。** 克隆仓库并安装依赖后，即可在本机使用强化推荐、资料查询、单局对话记忆和截图图标比对。模型对话与联网搜索均为可选功能。
+
+[安装并启动](#安装说明) · [产品需求](docs/PRD.md) · [Agent 与评分](docs/agent.md) · [数据来源](docs/snapshot.md) · [测试与评估](#测试与评估)
 
 **开发状态**　V1.0 核心功能已在本地实现，V1.5 联网增强正在验证。以上为迭代规划，尚未发布正式版本。核心技术包括 Python 3.13、Streamlit、Pydantic 和可选的 DeepSeek 服务。
 
@@ -68,7 +70,7 @@
 
 ## 功能状态
 
-开发与验收按以下 14 项能力跟踪。已完成指所列范围的代码及对应测试通过。部分完成表示有明确缺口，待验证表示仍缺关键运行证据。完整项目中的 `docs/PRD.md` 和 `docs/document_review.md` 分别记录验收标准与审查结果。
+开发与验收按以下 14 项能力跟踪。已完成指所列范围的代码及对应测试通过。部分完成表示有明确缺口，待验证表示仍缺关键运行证据。详见[产品需求与验收标准](docs/PRD.md)和[文档审查记录](docs/document_review.md)。
 
 | 编号 | 模块 | 状态 | 已支持的操作与限制 |
 | --- | --- | --- | --- |
@@ -89,7 +91,7 @@
 
 ## 快速开始
 
-**已安装依赖**　双击 `启动海斗助手.cmd`，或在项目根目录运行以下命令。首次使用请先看[安装说明](#安装说明)。
+**已安装依赖**　双击 [启动海斗助手.cmd](启动海斗助手.cmd)，或在项目根目录运行以下命令。首次使用请先看[安装说明](#安装说明)。
 
 ```powershell
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501
@@ -110,7 +112,7 @@
 
 ### 获取项目
 
-项目主页为 [wj06194119/hexaram-agent](https://github.com/wj06194119/hexaram-agent)。要在本地浏览仓库中的说明和截图，可在 PowerShell 中执行以下命令。
+在 PowerShell 中进入存放项目的父目录，执行以下命令。使用 ZIP 包的用户可直接解压并进入包含 `app.py` 的目录。
 
 ```powershell
 git --version
@@ -118,11 +120,11 @@ git clone https://github.com/wj06194119/hexaram-agent.git
 Set-Location -LiteralPath .\hexaram-agent
 ```
 
-**运行前请检查文件。** 仅克隆当前展示仓库无法启动应用。已有完整工程的用户可跳过克隆，直接在包含 `app.py`、`requirements.txt`、`src/` 和 `data/` 的项目根目录打开 PowerShell。
+仓库包含 [Streamlit 入口](app.py)、[Agent 源码](src/)、[正式知识库](data/processed/)、[图标索引](data/vision/hud.json)、[提示词](prompts/)、[自动化测试](tests/)与[评估题库](evaluation/questions.jsonl)。首次启动无需下载原始数据或重建快照。
 
 ### 创建环境并启动
 
-先检查 `python --version`。多版本环境可用 `py -3.13 -m venv .venv` 替代创建环境的命令。已有可用的 `.venv` 可以直接激活。
+先确认 `python --version` 为 3.13.x。多版本环境可用 `py -3.13 -m venv .venv` 创建环境。已有可用的 `.venv` 可跳过创建步骤。
 
 ```powershell
 python --version
@@ -138,7 +140,9 @@ python -m streamlit run app.py --server.address=127.0.0.1 --server.port=8501
 
 ## 配置与授权
 
-默认值取自 `.env.example`。可选功能只在本机 `.env` 填写，进程环境变量优先。使用 UTF-8 保存，重启服务使配置生效。不要将真实密钥写进示例、日志、截图或 Git。
+默认值取自 [.env.example](.env.example)，模板中的密钥为空。需要外部服务时只在本机 `.env` 填写，进程环境变量优先。使用 UTF-8 保存后重启服务。离线使用可以跳过复制模板。
+
+仓库不包含 `.env`、虚拟环境、私人对局截图、下载缓存、数据库或日志。提交前请检查暂存区，避免把密钥写入代码、模板、文档或截图。
 
 ```dotenv
 LLM_BASE_URL=
@@ -161,7 +165,7 @@ VISION_MODEL=
 | 官方公告直连 | `ENABLE_SEARCH=true`、`SEARCH_PROVIDER=official` | 在「检索与公告 → 联网搜索」确认，或对话中逐题确认。访问腾讯或 Riot，关键词在本机匹配，不需要 API Key |
 | DeepSeek 对话 | `LLM_BASE_URL=https://api.deepseek.com`、`LLM_MODEL=deepseek-flash`、`LLM_API_KEY` 填本机密钥 | 打开「AI 对话 → 使用 DeepSeek Flash」。提交问题或点击示例可能发送问题、结构化对局及工具结果 |
 | DeepSeek 全网搜索 | 上述官方对话配置，另设 `ENABLE_SEARCH=true` | 侧边栏打开「全网搜索」后，对话按需发送公开关键词及待提取的结果 URL。对话模型关闭时由本地规则判断，两项都开时模型也可参与判断与分析 |
-| 第三方搜索接口 | `ENABLE_SEARCH=true`、`SEARCH_PROVIDER=api`、`SEARCH_API_URL` 填兼容接口的完整 HTTPS 地址、`SEARCH_API_KEY` 填其密钥 | 手动确认后发送关键词、服务器及版本。需兼容现有请求和结果结构，见`src/tools/extensions.py` |
+| 第三方搜索接口 | `ENABLE_SEARCH=true`、`SEARCH_PROVIDER=api`、`SEARCH_API_URL` 填兼容接口的完整 HTTPS 地址、`SEARCH_API_KEY` 填其密钥 | 手动确认后发送关键词、服务器及版本。需兼容现有请求和结果结构，见[扩展实现](src/tools/extensions.py) |
 | 云端截图识别 | `ENABLE_VISION=true`、`VISION_MODEL` 填支持图像的模型，如 `deepseek-flash`。复用 `LLM_BASE_URL` 与 `LLM_API_KEY` | 只有点击「确认发送并识别」才会把图片发送给视觉服务。请先遮挡昵称与聊天内容 |
 
 搜索服务配置与对话全网搜索开关相互独立。可保留 `SEARCH_PROVIDER=official`，同时在对话中启用 DeepSeek 搜索。无需第二把 DeepSeek 密钥。模型、搜索和网页提取可能分别收费，配置非空不能证明账号有调用权限。只想离线使用时关闭两个对话开关并避免点击外部服务的确认按钮。
@@ -197,7 +201,7 @@ VISION_MODEL=
 - **应用**　Python 3.13、Streamlit、Pydantic 和 python-dotenv 负责页面、数据验证及配置。Pillow 与 NumPy 处理截图和本地图标比对。
 - **Agent**　Python 实现 Function Calling 风格的工具选择和执行。OpenAI 兼容 SDK 获取结构化 JSON，应用校验待选工具、绑定参数并执行。当前没有依赖模型原生 `tool_calls` 协议。
 - **知识与联网**　正式资料使用 JSON 和 Markdown，加载后在内存中做精确查询和词项检索。HTTPX 直连公告及 DeepSeek Search / Fetch。会话状态由 Streamlit 保存，当前运行路径未使用 SQLite 或向量数据库。
-- **测试**　pytest、HTTPX MockTransport 和 Streamlit AppTest。版本约束见 `requirements.txt`。
+- **测试**　pytest、HTTPX MockTransport 和 Streamlit AppTest。版本约束见 [requirements.txt](requirements.txt)。
 
 ```mermaid
 flowchart TB
@@ -216,11 +220,11 @@ flowchart TB
     R --> V["回答、评分卡、来源与确认操作"]
 ```
 
-普通推荐可跳过模型。联网资料只补充回答，不改写正式知识库、Python 评分或已选强化。完整项目中的 `docs/agent.md`、`prompts/system_prompt.md` 和 `docs/PRD.md` 记录了评分边界、工具权限与联网决策规则。
+普通推荐可跳过模型。联网资料只补充回答，不改写正式知识库、Python 评分或已选强化。详见 [Agent 说明](docs/agent.md)、[系统提示词](prompts/system_prompt.md)和[联网与本地检索规则](docs/PRD.md#联网与本地检索规则)。
 
 ## 项目结构
 
-以下是本地完整工程的主要路径，供理解模块分工。当前 GitHub 展示仓库仅包含其中的说明和展示资源。
+以下为仓库的主要目录和文件，省略部分子目录。
 
 ```text
 .
@@ -259,9 +263,9 @@ flowchart TB
 
 ## 知识库维护
 
-国服快照于 2026-12-15 核对。公告版本 26.24 对应客户端资料 16.24。当前正式库含 238 条强化、173 位英雄、197 条物品记录、1,319 个额外别名及 27 项来源。物品包含组件、消耗品和转化物。强化记录包含特殊升级，不能全部视为普通候选。
+[国服快照](docs/snapshot.md)于 2026-12-15 核对。公告版本 26.24 对应客户端资料 16.24。当前正式库含 238 条强化、173 位英雄、197 条物品记录、1,319 个额外别名及 27 项来源。物品包含组件、消耗品和转化物。强化记录包含特殊升级，不能全部视为普通候选。
 
-1. 先读完整项目中的 `docs/knowledge.md`。把腾讯或 Riot 公告、Data Dragon、CommunityDragon、AramHex 等资料登记到 `data/processed/sources.json`，保留地址、版本、核验日期及可取得的摘要值。
+1. 先读[知识库字段与导入说明](docs/knowledge.md)。把腾讯或 Riot 公告、Data Dragon、CommunityDragon、AramHex 等资料登记到 [sources.json](data/processed/sources.json)，保留地址、版本、核验日期及可取得的摘要值。
 2. 按 `mode + server + patch` 将实体、别名和关系分开。`patch` 使用字符串。默认查询 `active`，其他状态为 `disabled`、`removed`、`unverified`。已出现过的条目仍可能在热修后变化。
 3. 手工导入时核对 ID、引用及来源。重建既有快照时可在原始缓存齐备的条件下运行 `python scripts/rebuild_snapshot.py`，缺失时加 `--download` 会联网下载并核对摘要。预览写入 `data/raw/cache/preview/`，仅生成六张表，不会自动升级版本或覆盖正式库。
 4. 人工比较差异，单独核实公告、平衡、联动和规则后再更新正式目录。保留旧版归属。使用下方命令校验可用范围并跑回归。合成资料只放在 `tests/fixtures/knowledge/`，正式库禁止载入。
@@ -282,7 +286,7 @@ flowchart TB
 
 激活虚拟环境后，用 `python -m pytest tests/ -v` 逐项查看。测试涉及数据隔离、评分遍历、越权拦截、模型与搜索失败、对话记忆、图片和界面。`python -m evaluation.run` 会重新写入评估结果和 HTML，如需保留既有报告请先备份。
 
-完整项目的 `evaluation/report.md` 保留第七阶段的 290 项回归基线。`evaluation/review.html` 支持逐题回看，最近一次文档审查见 `docs/document_review.md`。
+[第七阶段报告](evaluation/report.md)保留当时 290 项回归的历史基线。[逐题查看页](evaluation/review.html)可下载后在本机浏览器打开，查看各题的实际回答、工具记录和来源。
 
 ## 常见问题
 
@@ -307,8 +311,8 @@ flowchart TB
 
 ## 贡献与许可
 
-参与完整工程开发前先读 `AGENTS.md` 和 `docs/plan.md`。在独立分支上修改，使用中文说明容易误用的逻辑。数据变更附适用版本、服务器和出处。新工具需白名单、参数模型和异常测试。提交评审前执行全量测试、依赖检查与 `git status --short --untracked-files=all`，附复现步骤和结果。排除密钥、缓存、私人对局和未授权截图。
+参与开发前先读 [AGENTS.md](AGENTS.md) 和[开发计划](docs/plan.md)。在独立分支上修改，使用中文说明容易误用的逻辑。数据变更附适用版本、服务器和出处。新工具需白名单、参数模型和异常测试。提交前执行全量测试、依赖检查、`git status --short --untracked-files=all` 和 `git diff --cached --name-only`，附复现步骤和结果。
 
-**代码许可证待确定。** 统计资料来自 [AramHex 数据集](https://github.com/czgreat/aramhex-data)，按本地 `docs/snapshot.md` 的来源记录标注 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。该说明不涵盖全部代码、游戏素材或截图，分发前应分别核对。
+**代码许可证待确定。** 统计资料来自 [AramHex 数据集](https://github.com/czgreat/aramhex-data)，按[快照说明](docs/snapshot.md)标注 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。该说明不涵盖全部代码、游戏素材或截图，分发前应分别核对。
 
 海斗助手是独立开发的 AI 游戏辅助分析工具，与《英雄联盟》官方无隶属关系。仅服务端游海克斯大乱斗，不提供召唤师峡谷分路、对线、符文、打野或排位攻略。不开发外挂、游戏脚本、进程读取、代选强化或自动操作。机制和版本会变化，最终以对应服务器正式服实际内容为准。

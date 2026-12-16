@@ -1,0 +1,8 @@
+[
+  {
+    "id": "fixture-source",
+    "url": "https://fixtures.invalid/test",
+    "title": "合成测试来源，非真实资料",
+    "synthetic": true
+  }
+]
